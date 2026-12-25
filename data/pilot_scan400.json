@@ -1,0 +1,9065 @@
+[
+ {
+  "system_id": "careem_bike",
+  "name": "Careem BIKE",
+  "country": "AE",
+  "versions": "1.1 ; 2.3 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:01:07Z",
+  "ttl": 12,
+  "n_stations": 217,
+  "eligible": 217,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "dott-dubai-hills",
+  "name": "Dott Dubai Hills",
+  "country": "AE",
+  "versions": "2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153267,
+  "ttl": 0,
+  "n_stations": 7,
+  "eligible": 7,
+  "arith_diff": 7,
+  "flip": 7,
+  "examples": [
+   {
+    "station_id": "512d7db2-96e8-4be5-8962-ac4deb409d44",
+    "name": "P4-Dubai Hills",
+    "is_virtual_station": true,
+    "total": 0,
+    "type_sum": 20,
+    "types": [
+     {
+      "count": 10,
+      "vehicle_type_id": "dott_scooter"
+     },
+     {
+      "count": 10,
+      "vehicle_type_id": "dott_bicycle"
+     }
+    ],
+    "last_reported": 1798113863
+   },
+   {
+    "station_id": "0058d8ec-0b73-4b62-a43a-2585771a29c0",
+    "name": "P3-Dubai Hills",
+    "is_virtual_station": true,
+    "total": 0,
+    "type_sum": 20,
+    "types": [
+     {
+      "count": 10,
+      "vehicle_type_id": "dott_scooter"
+     },
+     {
+      "count": 10,
+      "vehicle_type_id": "dott_bicycle"
+     }
+    ],
+    "last_reported": 1797081869
+   },
+   {
+    "station_id": "4700de36-3a55-4f61-a17f-d850e65d104c",
+    "name": "P5-Dubai Hills",
+    "is_virtual_station": true,
+    "total": 0,
+    "type_sum": 20,
+    "types": [
+     {
+      "count": 10,
+      "vehicle_type_id": "dott_scooter"
+     },
+     {
+      "count": 10,
+      "vehicle_type_id": "dott_bicycle"
+     }
+    ],
+    "last_reported": 1798140684
+   }
+  ]
+ },
+ {
+  "system_id": "bike_nordelta",
+  "name": "Bike Nordelta",
+  "country": "AR",
+  "versions": "1.1 ; 2.3 ; 3.0",
+  "status": "error",
+  "error": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "system_id": "bird-wiener neustadt",
+  "name": "Bird Wiener Neustadt",
+  "country": "AT",
+  "versions": "1.1 ; 2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153266,
+  "ttl": 60,
+  "n_stations": 0,
+  "eligible": 0,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "getaround_graz",
+  "name": "Getaround Graz",
+  "country": "AT",
+  "versions": "3.0",
+  "status": "no_station_status",
+  "feeds": [
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "nextbike_ka",
+  "name": "nextbike Klagenfurt Austria",
+  "country": "AT",
+  "versions": "2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_hours",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153222,
+  "ttl": 60,
+  "n_stations": 47,
+  "eligible": 43,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "nextbike_vo",
+  "name": "VMOBIL Rad",
+  "country": "AT",
+  "versions": "2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_hours",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153229,
+  "ttl": 60,
+  "n_stations": 26,
+  "eligible": 25,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "flamingo_sydney",
+  "name": "Flamingo Sydney",
+  "country": "AU",
+  "versions": "2.3 ; 3.1",
+  "status": "ok",
+  "feeds": [
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_alerts",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:01:08+00:00",
+  "ttl": 60,
+  "n_stations": 0,
+  "eligible": 0,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "nextbike_bz",
+  "name": "Zenica",
+  "country": "BA",
+  "versions": "2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_hours",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153216,
+  "ttl": 60,
+  "n_stations": 15,
+  "eligible": 9,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "BoltEU_Brussels",
+  "name": "Bolt Technology O\u00dc",
+  "country": "BE",
+  "versions": "1.0 ; 2.3 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:01:07Z",
+  "ttl": 0,
+  "n_stations": 3237,
+  "eligible": 1612,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "donkey_kortrijk_leiedal",
+  "name": "Donkey Republic Kortrijk & Leiedal",
+  "country": "BE",
+  "versions": "1.0 ; 2.3 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "gbfs_versions",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:00:41Z",
+  "ttl": 60,
+  "n_stations": 0,
+  "eligible": 0,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "dott-charleroi",
+  "name": "Dott Charleroi",
+  "country": "BE",
+  "versions": "2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153266,
+  "ttl": 0,
+  "n_stations": 970,
+  "eligible": 970,
+  "arith_diff": 970,
+  "flip": 970,
+  "examples": [
+   {
+    "station_id": "ca0e49a7-0f70-42c6-91ca-e8dc6f313a84",
+    "name": "Point 51",
+    "is_virtual_station": true,
+    "total": 0,
+    "type_sum": 5,
+    "types": [
+     {
+      "count": 5,
+      "vehicle_type_id": "dott_scooter"
+     }
+    ],
+    "last_reported": 1798136471
+   },
+   {
+    "station_id": "2c60a4dd-6125-41f4-bcb3-bed05555cab0",
+    "name": "Centre 24",
+    "is_virtual_station": true,
+    "total": 0,
+    "type_sum": 6,
+    "types": [
+     {
+      "count": 6,
+      "vehicle_type_id": "dott_scooter"
+     }
+    ],
+    "last_reported": 1798149707
+   },
+   {
+    "station_id": "a7adde86-fcc7-4996-8682-b3f386d53b5c",
+    "name": "parking",
+    "is_virtual_station": true,
+    "total": 0,
+    "type_sum": 4,
+    "types": [
+     {
+      "count": 4,
+      "vehicle_type_id": "dott_scooter"
+     }
+    ],
+    "last_reported": 1796829473
+   }
+  ]
+ },
+ {
+  "system_id": "dott-mons",
+  "name": "Dott Mons",
+  "country": "BE",
+  "versions": "2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153202,
+  "ttl": 0,
+  "n_stations": 127,
+  "eligible": 127,
+  "arith_diff": 111,
+  "flip": 111,
+  "examples": [
+   {
+    "station_id": "a2953625-4ad2-4c16-a84e-4b6447a9dd68",
+    "name": "Mons 111 - Arceaux",
+    "is_virtual_station": true,
+    "total": 0,
+    "type_sum": 5,
+    "types": [
+     {
+      "count": 5,
+      "vehicle_type_id": "dott_bicycle"
+     }
+    ],
+    "last_reported": 1797736615
+   },
+   {
+    "station_id": "a4836b39-a0ad-4738-ba0d-fa3cc76ef630",
+    "name": "Mons 164 - Arceaux",
+    "is_virtual_station": true,
+    "total": 0,
+    "type_sum": 5,
+    "types": [
+     {
+      "count": 5,
+      "vehicle_type_id": "dott_bicycle"
+     }
+    ],
+    "last_reported": 1797005660
+   },
+   {
+    "station_id": "64e10455-aaca-44c3-8e01-07e8b83e3b70",
+    "name": "Mons 21 - Nids",
+    "is_virtual_station": true,
+    "total": 0,
+    "type_sum": 5,
+    "types": [
+     {
+      "count": 5,
+      "vehicle_type_id": "dott_bicycle"
+     }
+    ],
+    "last_reported": 1797782916
+   }
+  ]
+ },
+ {
+  "system_id": "getaround_aalst",
+  "name": "Getaround Aalst",
+  "country": "BE",
+  "versions": "3.0",
+  "status": "no_station_status",
+  "feeds": [
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "getaround_gent",
+  "name": "Getaround Gent",
+  "country": "BE",
+  "versions": "3.0",
+  "status": "no_station_status",
+  "feeds": [
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "getaround_mechelen",
+  "name": "Getaround Mechelen",
+  "country": "BE",
+  "versions": "3.0",
+  "status": "no_station_status",
+  "feeds": [
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "namur",
+  "name": "Li Bia Velo",
+  "country": "BE",
+  "versions": "2.3 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "gbfs_versions",
+   "station_information",
+   "station_status",
+   "system_information",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:01:06.379Z",
+  "ttl": 5,
+  "n_stations": 29,
+  "eligible": 26,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "lime_kortrijk",
+  "name": "Lime Kortrijk",
+  "country": "BE",
+  "versions": "2.2",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153271,
+  "ttl": 0,
+  "n_stations": 480,
+  "eligible": 132,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "pony_Charleroi",
+  "name": "Pony Charleroi",
+  "country": "BE",
+  "versions": "2.2",
+  "status": "error",
+  "error": "HTTPError: HTTP Error 401: UNAUTHORIZED"
+ },
+ {
+  "system_id": "bruxelles",
+  "name": "Villo",
+  "country": "BE",
+  "versions": "2.3 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "gbfs_versions",
+   "station_information",
+   "station_status",
+   "system_information",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:00:58.02Z",
+  "ttl": 5,
+  "n_stations": 360,
+  "eligible": 330,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "voi_Brussels",
+  "name": "Voi Brussels",
+  "country": "BE",
+  "versions": "2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "gbfs",
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_alerts",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153272,
+  "ttl": 0,
+  "n_stations": 2482,
+  "eligible": 2482,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "bike_pe",
+  "name": "Bike Ita\u00fa - Pernambuco",
+  "country": "BR",
+  "versions": "1.1 ; 2.3 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:01:14Z",
+  "ttl": 25,
+  "n_stations": 116,
+  "eligible": 116,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "bike_sampa",
+  "name": "Bike Ita\u00fa - Sampa",
+  "country": "BR",
+  "versions": "1.1 ; 2.3 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:01:14Z",
+  "ttl": 13,
+  "n_stations": 240,
+  "eligible": 240,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "saguenay_bike",
+  "name": "Acc\u00e8s V\u00e9lo",
+  "country": "CA",
+  "versions": "1.1 ; 2.3 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:01:14Z",
+  "ttl": 0,
+  "n_stations": 23,
+  "eligible": 0,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "bird-edmonton",
+  "name": "Bird Edmonton",
+  "country": "CA",
+  "versions": "1.1 ; 2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153273,
+  "ttl": 60,
+  "n_stations": 0,
+  "eligible": 0,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "bird-leduc",
+  "name": "Bird Leduc",
+  "country": "CA",
+  "versions": "1.1 ; 2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153274,
+  "ttl": 60,
+  "n_stations": 0,
+  "eligible": 0,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "bird-vaughan",
+  "name": "Bird Vaughan",
+  "country": "CA",
+  "versions": "1.1 ; 2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153274,
+  "ttl": 60,
+  "n_stations": 492,
+  "eligible": 492,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "lime_edmonton",
+  "name": "Lime Edmonton",
+  "country": "CA",
+  "versions": "2.2",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153274,
+  "ttl": 0,
+  "n_stations": 547,
+  "eligible": 1,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "lime_ottawa",
+  "name": "Lime Ottawa",
+  "country": "CA",
+  "versions": "2.2",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153276,
+  "ttl": 0,
+  "n_stations": 578,
+  "eligible": 0,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "locomotion_sherbrooke",
+  "name": "LocoMotion Sherbrooke",
+  "country": "CA",
+  "versions": "3.0",
+  "status": "no_station_status",
+  "feeds": [
+   "system_information",
+   "vehicle_status",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "sobi_hamilton",
+  "name": "Sobi Hamilton",
+  "country": "CA",
+  "versions": "1.0",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "gbfs",
+   "station_information",
+   "station_status",
+   "system_alerts",
+   "system_calendar",
+   "system_hours",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions"
+  ],
+  "last_updated": 1798151250,
+  "ttl": 180,
+  "n_stations": 201,
+  "eligible": 0,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "bird-basel",
+  "name": "Bird Basel",
+  "country": "CH",
+  "versions": "1.1 ; 2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153278,
+  "ttl": 60,
+  "n_stations": 0,
+  "eligible": 0,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "bird-grenchen",
+  "name": "Bird Grenchen",
+  "country": "CH",
+  "versions": "1.1 ; 2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153278,
+  "ttl": 60,
+  "n_stations": 0,
+  "eligible": 0,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "bird-uster",
+  "name": "Bird Uster",
+  "country": "CH",
+  "versions": "1.1 ; 2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153278,
+  "ttl": 60,
+  "n_stations": 0,
+  "eligible": 0,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "bolt_basel",
+  "name": "Bolt Technology O\u00dc",
+  "country": "CH",
+  "versions": "2.3 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "gbfs",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T22:15:11Z",
+  "ttl": 0,
+  "n_stations": 5,
+  "eligible": 0,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "epfl_lausanne",
+  "name": "Donkey EPFL - Lausanne",
+  "country": "CH",
+  "versions": "1.0 ; 2.3 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "gbfs_versions",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:01:01Z",
+  "ttl": 60,
+  "n_stations": 6,
+  "eligible": 6,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "donkey_neuchatel",
+  "name": "Donkey Republic Neuch\u00e2tel",
+  "country": "CH",
+  "versions": "1.0 ; 2.3 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "gbfs_versions",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:00:38Z",
+  "ttl": 60,
+  "n_stations": 70,
+  "eligible": 70,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "donkey_yverdon-les-bains",
+  "name": "Donkey Republic Yverdon-les-Bains",
+  "country": "CH",
+  "versions": "1.0 ; 2.3 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "gbfs_versions",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:00:38Z",
+  "ttl": 60,
+  "n_stations": 81,
+  "eligible": 81,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "dott-rorschach",
+  "name": "Dott Rorschach",
+  "country": "CH",
+  "versions": "2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153284,
+  "ttl": 0,
+  "n_stations": 140,
+  "eligible": 140,
+  "arith_diff": 140,
+  "flip": 140,
+  "examples": [
+   {
+    "station_id": "56e44257-b0e6-45f8-973f-088442d98d10",
+    "name": "PZ Rorschach 6",
+    "is_virtual_station": true,
+    "total": 0,
+    "type_sum": 4,
+    "types": [
+     {
+      "count": 3,
+      "vehicle_type_id": "dott_scooter"
+     },
+     {
+      "count": 1,
+      "vehicle_type_id": "dott_bicycle"
+     }
+    ],
+    "last_reported": 1798141272
+   },
+   {
+    "station_id": "065d9d6e-fcaa-4426-82dd-7b95257af190",
+    "name": "PZ Dammweg",
+    "is_virtual_station": true,
+    "total": 0,
+    "type_sum": 2,
+    "types": [
+     {
+      "count": 1,
+      "vehicle_type_id": "dott_scooter"
+     },
+     {
+      "count": 1,
+      "vehicle_type_id": "dott_bicycle"
+     }
+    ],
+    "last_reported": 1797974358
+   },
+   {
+    "station_id": "30c77cd2-28b5-482b-ac21-a0038d49c62c",
+    "name": "PZ In der Weid Goldach",
+    "is_virtual_station": true,
+    "total": 0,
+    "type_sum": 5,
+    "types": [
+     {
+      "count": 4,
+      "vehicle_type_id": "dott_scooter"
+     },
+     {
+      "count": 1,
+      "vehicle_type_id": "dott_bicycle"
+     }
+    ],
+    "last_reported": 1798038971
+   }
+  ]
+ },
+ {
+  "system_id": "edrivecarsharing_ch",
+  "name": "edrive carsharing",
+  "country": "CH",
+  "versions": "2.3 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "gbfs",
+   "station_information",
+   "station_status",
+   "system_information",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T22:59:14Z",
+  "ttl": 300,
+  "n_stations": 81,
+  "eligible": 81,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "lime_opfikon",
+  "name": "Lime Opfikon",
+  "country": "CH",
+  "versions": "2.2",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153280,
+  "ttl": 0,
+  "n_stations": 8,
+  "eligible": 3,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "lime_winterthur",
+  "name": "Lime Winterthur",
+  "country": "CH",
+  "versions": "2.3",
+  "status": "error",
+  "error": "HTTPError: HTTP Error 401: Unauthorized"
+ },
+ {
+  "system_id": "mobility_ch",
+  "name": "Mobility",
+  "country": "CH",
+  "versions": "3.0",
+  "status": "ok",
+  "feeds": [
+   "gbfs",
+   "station_information",
+   "station_status",
+   "system_information",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T22:55:17Z",
+  "ttl": 300,
+  "n_stations": 1869,
+  "eligible": 1869,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "pickebike_aubonne",
+  "name": "PickeBike Aubonne",
+  "country": "CH",
+  "versions": "2.3 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "gbfs",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-01-31T23:02:00Z",
+  "ttl": 60,
+  "n_stations": 14,
+  "eligible": 14,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "publibike",
+  "name": "PubliBike",
+  "country": "CH",
+  "versions": "2.3",
+  "status": "error",
+  "error": "HTTPError: HTTP Error 502: Bad Gateway"
+ },
+ {
+  "system_id": "sharedmobility.ch",
+  "name": "sharedmobility.ch",
+  "country": "CH",
+  "versions": "2.0",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "geofencing_zones",
+   "providers",
+   "station_information",
+   "station_status",
+   "system_hours",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions"
+  ],
+  "last_updated": 1798153284,
+  "ttl": 60,
+  "n_stations": 12646,
+  "eligible": 0,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "voi_ch",
+  "name": "Voi Switzerland",
+  "country": "CH",
+  "versions": "2.3 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "gbfs",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T19:02:10Z",
+  "ttl": 0,
+  "n_stations": 2515,
+  "eligible": 2515,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "nextbike_cy",
+  "name": "nextbike Cyprus",
+  "country": "CY",
+  "versions": "2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_hours",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153282,
+  "ttl": 60,
+  "n_stations": 323,
+  "eligible": 279,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "nextbike_te",
+  "name": "nextbike Brno",
+  "country": "CZ",
+  "versions": "2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_hours",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153228,
+  "ttl": 60,
+  "n_stations": 328,
+  "eligible": 203,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "nextbike_nh",
+  "name": "nextbike Hodon\u00edn",
+  "country": "CZ",
+  "versions": "2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_hours",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153226,
+  "ttl": 60,
+  "n_stations": 44,
+  "eligible": 28,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "nextbike_na",
+  "name": "nextbike Hranice",
+  "country": "CZ",
+  "versions": "2.3",
+  "status": "error",
+  "error": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "system_id": "nextbike_tk",
+  "name": "nextbike Kladno",
+  "country": "CZ",
+  "versions": "2.3",
+  "status": "error",
+  "error": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "system_id": "nextbike_tw",
+  "name": "nextbike Krnov",
+  "country": "CZ",
+  "versions": "2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_hours",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153229,
+  "ttl": 60,
+  "n_stations": 56,
+  "eligible": 38,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "nextbike_lb",
+  "name": "nextbike Lipn\u00edk nad Be\u010dvou",
+  "country": "CZ",
+  "versions": "2.3",
+  "status": "error",
+  "error": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "system_id": "nextbike_tq",
+  "name": "nextbike Mladoboleslavsko",
+  "country": "CZ",
+  "versions": "2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_hours",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153229,
+  "ttl": 60,
+  "n_stations": 144,
+  "eligible": 87,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "nextbike_ne",
+  "name": "nextbike Neratovice",
+  "country": "CZ",
+  "versions": "2.3",
+  "status": "error",
+  "error": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "system_id": "nextbike_tj",
+  "name": "nextbike Opava",
+  "country": "CZ",
+  "versions": "2.3",
+  "status": "error",
+  "error": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "system_id": "nextbike_cq",
+  "name": "nextbike Pelh\u0159imov",
+  "country": "CZ",
+  "versions": "2.3",
+  "status": "error",
+  "error": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "system_id": "nextbike_nr",
+  "name": "nextbike P\u0159erov",
+  "country": "CZ",
+  "versions": "2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_hours",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153226,
+  "ttl": 60,
+  "n_stations": 69,
+  "eligible": 48,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "nextbike_xb",
+  "name": "nextbike Trutnov",
+  "country": "CZ",
+  "versions": "2.3",
+  "status": "error",
+  "error": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "system_id": "nextbike_nu",
+  "name": "nextbike Uni\u010dov",
+  "country": "CZ",
+  "versions": "2.3",
+  "status": "error",
+  "error": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "system_id": "nextbike_tv",
+  "name": "nextbike Zl\u00edn",
+  "country": "CZ",
+  "versions": "2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_hours",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153229,
+  "ttl": 60,
+  "n_stations": 108,
+  "eligible": 65,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "nextbike_ns",
+  "name": "nextbike \u0160umperk",
+  "country": "CZ",
+  "versions": "2.3",
+  "status": "error",
+  "error": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "system_id": "herrenberg_alf",
+  "name": "ALF - das Affst\u00e4tter Lastenfahrrad",
+  "country": "DE",
+  "versions": "3.0",
+  "status": "ok",
+  "feeds": [
+   "station_information",
+   "station_status",
+   "system_alerts",
+   "system_information",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T22:59:36Z",
+  "ttl": 60,
+  "n_stations": 1,
+  "eligible": 1,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "nextbike_wp",
+  "name": "Bikesharing Amprion",
+  "country": "DE",
+  "versions": "2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_hours",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153229,
+  "ttl": 60,
+  "n_stations": 5,
+  "eligible": 5,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "bolt_karlsruhe",
+  "name": "Bolt Technology O\u00dc",
+  "country": "DE",
+  "versions": "2.3 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:01:12Z",
+  "ttl": 0,
+  "n_stations": 18,
+  "eligible": 16,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "nextbike_bq",
+  "name": "Bre.Bike",
+  "country": "DE",
+  "versions": "2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_hours",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153278,
+  "ttl": 60,
+  "n_stations": 131,
+  "eligible": 97,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "car-ship",
+  "name": "Car-ship",
+  "country": "DE",
+  "versions": "2.3",
+  "status": "ok",
+  "feeds": [
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153200,
+  "ttl": 900,
+  "n_stations": 23,
+  "eligible": 11,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "conficars_ulm",
+  "name": "Conficars",
+  "country": "DE",
+  "versions": "2.3 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "station_information",
+   "station_status",
+   "system_alerts",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T22:59:46Z",
+  "ttl": 60,
+  "n_stations": 28,
+  "eligible": 28,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "Ergolding",
+  "name": "Donkey Ergolding",
+  "country": "DE",
+  "versions": "1.0 ; 2.3 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "gbfs_versions",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:00:52Z",
+  "ttl": 60,
+  "n_stations": 2,
+  "eligible": 2,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "Neutraubling",
+  "name": "Donkey Neutraubling",
+  "country": "DE",
+  "versions": "1.0 ; 2.3 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "gbfs_versions",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:01:11Z",
+  "ttl": 60,
+  "n_stations": 5,
+  "eligible": 5,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "Donkey-Prignitz",
+  "name": "Donkey Prignitz",
+  "country": "DE",
+  "versions": "1.0 ; 2.3 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "gbfs_versions",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:00:50Z",
+  "ttl": 60,
+  "n_stations": 0,
+  "eligible": 0,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "donkey_bamberg",
+  "name": "Donkey Republic Bamberg",
+  "country": "DE",
+  "versions": "1.0 ; 2.3 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "gbfs_versions",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:01:11Z",
+  "ttl": 60,
+  "n_stations": 0,
+  "eligible": 0,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "donkey_kiel",
+  "name": "Donkey Republic Kiel",
+  "country": "DE",
+  "versions": "1.0 ; 2.3 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "gbfs_versions",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:01:36Z",
+  "ttl": 60,
+  "n_stations": 196,
+  "eligible": 196,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "donkey_schleswig",
+  "name": "Donkey Republic Schleswig",
+  "country": "DE",
+  "versions": "1.0 ; 2.3 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "gbfs_versions",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:01:16Z",
+  "ttl": 60,
+  "n_stations": 21,
+  "eligible": 21,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "dott-bochum",
+  "name": "Dott Bochum",
+  "country": "DE",
+  "versions": "2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153300,
+  "ttl": 0,
+  "n_stations": 3,
+  "eligible": 3,
+  "arith_diff": 3,
+  "flip": 3,
+  "examples": [
+   {
+    "station_id": "ecfd19a1-d68f-4395-8c9f-af57f2109f88",
+    "name": "Parking Zone Stadion",
+    "is_virtual_station": true,
+    "total": 0,
+    "type_sum": 10,
+    "types": [
+     {
+      "count": 10,
+      "vehicle_type_id": "dott_scooter"
+     }
+    ],
+    "last_reported": 1797969564
+   },
+   {
+    "station_id": "3b40bb58-bee5-401f-8b30-df47e4808170",
+    "name": "Mark 51\u00b07 II",
+    "is_virtual_station": true,
+    "total": 0,
+    "type_sum": 5,
+    "types": [
+     {
+      "count": 5,
+      "vehicle_type_id": "dott_scooter"
+     }
+    ],
+    "last_reported": 1797356966
+   },
+   {
+    "station_id": "63882fe0-3cc6-4760-868c-41c3e89b96ac",
+    "name": "Mark 51\u00b07 I",
+    "is_virtual_station": true,
+    "total": 0,
+    "type_sum": 5,
+    "types": [
+     {
+      "count": 5,
+      "vehicle_type_id": "dott_scooter"
+     }
+    ],
+    "last_reported": 1797532966
+   }
+  ]
+ },
+ {
+  "system_id": "dott-essen",
+  "name": "Dott Essen",
+  "country": "DE",
+  "versions": "2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153300,
+  "ttl": 0,
+  "n_stations": 57,
+  "eligible": 57,
+  "arith_diff": 57,
+  "flip": 57,
+  "examples": [
+   {
+    "station_id": "78bd8546-d3d2-4b6f-b575-900abd216300",
+    "name": "Theodorstr. Altenessener Str.",
+    "is_virtual_station": true,
+    "total": 0,
+    "type_sum": 10,
+    "types": [
+     {
+      "count": 10,
+      "vehicle_type_id": "dott_scooter"
+     }
+    ],
+    "last_reported": 1798044651
+   },
+   {
+    "station_id": "203200ab-6e8f-4b34-8ca4-2c06c715514c",
+    "name": "Gildehof",
+    "is_virtual_station": true,
+    "total": 0,
+    "type_sum": 10,
+    "types": [
+     {
+      "count": 10,
+      "vehicle_type_id": "dott_scooter"
+     }
+    ],
+    "last_reported": 1798079032
+   },
+   {
+    "station_id": "82385ad9-8530-40ef-86cc-e76a45e7b8b0",
+    "name": "Kastanienallee",
+    "is_virtual_station": true,
+    "total": 0,
+    "type_sum": 10,
+    "types": [
+     {
+      "count": 10,
+      "vehicle_type_id": "dott_scooter"
+     }
+    ],
+    "last_reported": 1798141937
+   }
+  ]
+ },
+ {
+  "system_id": "dott-heidelberg",
+  "name": "Dott Heidelberg",
+  "country": "DE",
+  "versions": "2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153300,
+  "ttl": 0,
+  "n_stations": 30,
+  "eligible": 30,
+  "arith_diff": 30,
+  "flip": 30,
+  "examples": [
+   {
+    "station_id": "f25325b2-735c-41a2-b009-92ea9883b048",
+    "name": "Neckarstaden",
+    "is_virtual_station": true,
+    "total": 0,
+    "type_sum": 5,
+    "types": [
+     {
+      "count": 5,
+      "vehicle_type_id": "dott_scooter"
+     }
+    ],
+    "last_reported": 1798067405
+   },
+   {
+    "station_id": "467e8283-4482-4e8d-b4ae-9834f29c0a88",
+    "name": "Alte Eppelheimer Stra\u00dfe Mitte",
+    "is_virtual_station": true,
+    "total": 0,
+    "type_sum": 5,
+    "types": [
+     {
+      "count": 5,
+      "vehicle_type_id": "dott_scooter"
+     }
+    ],
+    "last_reported": 1798152492
+   },
+   {
+    "station_id": "b37b4528-6b58-4310-aecf-d821d860a358",
+    "name": "Rohrbacher Stra\u00dfe",
+    "is_virtual_station": true,
+    "total": 0,
+    "type_sum": 5,
+    "types": [
+     {
+      "count": 5,
+      "vehicle_type_id": "dott_scooter"
+     }
+    ],
+    "last_reported": 1798152949
+   }
+  ]
+ },
+ {
+  "system_id": "dott-karlsruhe",
+  "name": "Dott Karlsruhe",
+  "country": "DE",
+  "versions": "2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153300,
+  "ttl": 0,
+  "n_stations": 33,
+  "eligible": 33,
+  "arith_diff": 33,
+  "flip": 33,
+  "examples": [
+   {
+    "station_id": "be44e84b-b2cc-4be6-a108-2f57cf983acc",
+    "name": "Gegen\u00fcber Kunsthalle ",
+    "is_virtual_station": true,
+    "total": 0,
+    "type_sum": 5,
+    "types": [
+     {
+      "count": 5,
+      "vehicle_type_id": "dott_scooter"
+     }
+    ],
+    "last_reported": 1798137925
+   },
+   {
+    "station_id": "3fb83b01-05bb-4b7c-941d-9c674c054ae4",
+    "name": "Bahnhof S\u00fcd",
+    "is_virtual_station": true,
+    "total": 0,
+    "type_sum": 5,
+    "types": [
+     {
+      "count": 5,
+      "vehicle_type_id": "dott_scooter"
+     }
+    ],
+    "last_reported": 1798128696
+   },
+   {
+    "station_id": "88108b40-976d-454f-a43c-f55ca52c7b28",
+    "name": "DIA EXPERT ",
+    "is_virtual_station": true,
+    "total": 0,
+    "type_sum": 6,
+    "types": [
+     {
+      "count": 6,
+      "vehicle_type_id": "dott_scooter"
+     }
+    ],
+    "last_reported": 1798103079
+   }
+  ]
+ },
+ {
+  "system_id": "dott-ludwigsburg",
+  "name": "Dott Ludwigsburg",
+  "country": "DE",
+  "versions": "2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153300,
+  "ttl": 0,
+  "n_stations": 18,
+  "eligible": 18,
+  "arith_diff": 18,
+  "flip": 18,
+  "examples": [
+   {
+    "station_id": "0abea684-6969-4069-bd35-d26f58028344",
+    "name": "Job Center Spott",
+    "is_virtual_station": true,
+    "total": 0,
+    "type_sum": 5,
+    "types": [
+     {
+      "count": 5,
+      "vehicle_type_id": "dott_scooter"
+     }
+    ],
+    "last_reported": 1797971979
+   },
+   {
+    "station_id": "92ecb4b3-8868-4941-b816-d7d33f4288a0",
+    "name": "Hub Wilhelmgalerie",
+    "is_virtual_station": true,
+    "total": 0,
+    "type_sum": 5,
+    "types": [
+     {
+      "count": 5,
+      "vehicle_type_id": "dott_scooter"
+     }
+    ],
+    "last_reported": 1797948756
+   },
+   {
+    "station_id": "912d6a73-1a4e-46eb-b55e-cbeb5141314c",
+    "name": "Hub Berliner Platz",
+    "is_virtual_station": true,
+    "total": 0,
+    "type_sum": 9,
+    "types": [
+     {
+      "count": 9,
+      "vehicle_type_id": "dott_scooter"
+     }
+    ],
+    "last_reported": 1797947897
+   }
+  ]
+ },
+ {
+  "system_id": "dott-potsdam",
+  "name": "Dott Potsdam",
+  "country": "DE",
+  "versions": "2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153300,
+  "ttl": 0,
+  "n_stations": 8,
+  "eligible": 8,
+  "arith_diff": 8,
+  "flip": 8,
+  "examples": [
+   {
+    "station_id": "9a20baee-3f15-4eb0-b1a5-0f0919a59a68",
+    "name": "Mobilit\u00e4tspunkt Suse-Ahlgrimm-Stra\u00dfe",
+    "is_virtual_station": true,
+    "total": 0,
+    "type_sum": 1,
+    "types": [
+     {
+      "count": 1,
+      "vehicle_type_id": "dott_scooter"
+     }
+    ],
+    "last_reported": 1792850601
+   },
+   {
+    "station_id": "aefc2aa1-2756-4f6f-a592-3e79be5109d0",
+    "name": "POT/DO",
+    "is_virtual_station": true,
+    "total": 0,
+    "type_sum": 1,
+    "types": [
+     {
+      "count": 1,
+      "vehicle_type_id": "dott_scooter"
+     }
+    ],
+    "last_reported": 1797873317
+   },
+   {
+    "station_id": "325f2690-8658-4709-8d3f-2b36403a20d0",
+    "name": "POT/VOL Jelbi Volkspark",
+    "is_virtual_station": true,
+    "total": 0,
+    "type_sum": 4,
+    "types": [
+     {
+      "count": 4,
+      "vehicle_type_id": "dott_scooter"
+     }
+    ],
+    "last_reported": 1797684655
+   }
+  ]
+ },
+ {
+  "system_id": "nextbike_eb",
+  "name": "Eifel e-Bike",
+  "country": "DE",
+  "versions": "2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_hours",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153286,
+  "ttl": 60,
+  "n_stations": 55,
+  "eligible": 16,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "esel_ac",
+  "name": "esel.ac",
+  "country": "DE",
+  "versions": "3.2-RC",
+  "status": "ok",
+  "feeds": [
+   "gbfs",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_alerts",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:01:40.636+00:00",
+  "ttl": 300,
+  "n_stations": 0,
+  "eligible": 0,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "flinkster_carsharing",
+  "name": "Flinkster",
+  "country": "DE",
+  "versions": "2.3 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T22:59:34Z",
+  "ttl": 60,
+  "n_stations": 83,
+  "eligible": 83,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "ford_carsharing_autohausbaur",
+  "name": "Ford Carsharing (Autohaus Baur)",
+  "country": "DE",
+  "versions": "2.3 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T22:59:45Z",
+  "ttl": 60,
+  "n_stations": 36,
+  "eligible": 30,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "freibe",
+  "name": "franke",
+  "country": "DE",
+  "versions": "2.3 ; 3.0",
+  "status": "error",
+  "error": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "system_id": "getaround_essen",
+  "name": "Getaround Essen",
+  "country": "DE",
+  "versions": "3.0",
+  "status": "no_station_status",
+  "feeds": [
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "getaround_norderstedt",
+  "name": "Getaround Norderstedt",
+  "country": "DE",
+  "versions": "3.0",
+  "status": "no_station_status",
+  "feeds": [
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "getaround_velbert",
+  "name": "Getaround Velbert",
+  "country": "DE",
+  "versions": "3.0",
+  "status": "no_station_status",
+  "feeds": [
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "nextbike_hb",
+  "name": "HelBi (Kreis Soest)",
+  "country": "DE",
+  "versions": "2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_hours",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153287,
+  "ttl": 60,
+  "n_stations": 82,
+  "eligible": 77,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "nextbike_kg",
+  "name": "KVB Rad",
+  "country": "DE",
+  "versions": "2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_hours",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153288,
+  "ttl": 60,
+  "n_stations": 345,
+  "eligible": 188,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "lara_to_go",
+  "name": "LaRa to go",
+  "country": "DE",
+  "versions": "3.0",
+  "status": "ok",
+  "feeds": [
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T22:59:37Z",
+  "ttl": 60,
+  "n_stations": 17,
+  "eligible": 17,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "lime_dresden",
+  "name": "Lime Dresden",
+  "country": "DE",
+  "versions": "2.2",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153308,
+  "ttl": 0,
+  "n_stations": 16,
+  "eligible": 11,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "lime_oberhausen",
+  "name": "Lime Oberhausen",
+  "country": "DE",
+  "versions": "2.2",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153309,
+  "ttl": 0,
+  "n_stations": 0,
+  "eligible": 0,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "lime_wuppertal",
+  "name": "Lime Wuppertal",
+  "country": "DE",
+  "versions": "2.2",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153309,
+  "ttl": 0,
+  "n_stations": 235,
+  "eligible": 27,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "nextbike_mz",
+  "name": "meinRad",
+  "country": "DE",
+  "versions": "2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_hours",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153291,
+  "ttl": 60,
+  "n_stations": 206,
+  "eligible": 175,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "nextbike_dx",
+  "name": "MOBIbike",
+  "country": "DE",
+  "versions": "2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_hours",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153285,
+  "ttl": 60,
+  "n_stations": 553,
+  "eligible": 290,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "nextbike_mx",
+  "name": "movemix_bike",
+  "country": "DE",
+  "versions": "2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_hours",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153291,
+  "ttl": 60,
+  "n_stations": 90,
+  "eligible": 84,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "naturenergie_sharing",
+  "name": "Naturenergie sharing",
+  "country": "DE",
+  "versions": "2.3 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "station_information",
+   "station_status",
+   "system_alerts",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T22:59:25Z",
+  "ttl": 60,
+  "n_stations": 338,
+  "eligible": 338,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "nextbike_dd",
+  "name": "nextbike D\u00fcsseldorf",
+  "country": "DE",
+  "versions": "2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_hours",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153283,
+  "ttl": 60,
+  "n_stations": 388,
+  "eligible": 102,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "nextbike_dh",
+  "name": "nextbike Hannover",
+  "country": "DE",
+  "versions": "2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_hours",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153284,
+  "ttl": 60,
+  "n_stations": 124,
+  "eligible": 78,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "nextbike_nm",
+  "name": "nextbike Marburg",
+  "country": "DE",
+  "versions": "2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_hours",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153292,
+  "ttl": 60,
+  "n_stations": 55,
+  "eligible": 43,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "nextbike_do",
+  "name": "nextbike R\u00fcsselsheim am Main",
+  "country": "DE",
+  "versions": "2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_hours",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153285,
+  "ttl": 60,
+  "n_stations": 17,
+  "eligible": 17,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "nextbike_dc",
+  "name": "Potsdam Rad",
+  "country": "DE",
+  "versions": "2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_hours",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153282,
+  "ttl": 60,
+  "n_stations": 155,
+  "eligible": 104,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "nextbike_ds",
+  "name": "SAP Walldorf",
+  "country": "DE",
+  "versions": "2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_hours",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153285,
+  "ttl": 60,
+  "n_stations": 17,
+  "eligible": 15,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "stadtmobil_rhein-neckar",
+  "name": "Stadtmobil Rhein-Neckar",
+  "country": "DE",
+  "versions": "2.3 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "station_information",
+   "station_status",
+   "system_alerts",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T22:59:23Z",
+  "ttl": 60,
+  "n_stations": 470,
+  "eligible": 345,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "nextbike_ug",
+  "name": "StadtRad Greifswald",
+  "country": "DE",
+  "versions": "2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_hours",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153295,
+  "ttl": 60,
+  "n_stations": 25,
+  "eligible": 24,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "stadtrad_lueneburg",
+  "name": "StadtRADLueneburg",
+  "country": "DE",
+  "versions": "2.3",
+  "status": "error",
+  "error": "HTTPError: HTTP Error 401: Unauthorized"
+ },
+ {
+  "system_id": "swabi",
+  "name": "swabi - augsburg",
+  "country": "DE",
+  "versions": "2.2 ; 2.3 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "gbfs",
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:01:45Z",
+  "ttl": 60,
+  "n_stations": 526,
+  "eligible": 526,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "teilauto_biberach",
+  "name": "TeilAuto Biberach",
+  "country": "DE",
+  "versions": "2.3 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "station_information",
+   "station_status",
+   "system_alerts",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T22:59:29Z",
+  "ttl": 60,
+  "n_stations": 11,
+  "eligible": 11,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "nextbike_ur",
+  "name": "UsedomRad",
+  "country": "DE",
+  "versions": "2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_hours",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153295,
+  "ttl": 60,
+  "n_stations": 96,
+  "eligible": 89,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "nextbike_dn",
+  "name": "Veloleo",
+  "country": "DE",
+  "versions": "2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_hours",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153284,
+  "ttl": 60,
+  "n_stations": 186,
+  "eligible": 135,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "nextbike_wa",
+  "name": "welo",
+  "country": "DE",
+  "versions": "2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_hours",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153296,
+  "ttl": 60,
+  "n_stations": 300,
+  "eligible": 172,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "nextbike_dw",
+  "name": "wupsiRad Leverkusen",
+  "country": "DE",
+  "versions": "2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_hours",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153285,
+  "ttl": 60,
+  "n_stations": 120,
+  "eligible": 114,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "9",
+  "name": "Yoio G\u00f6ttingen",
+  "country": "DE",
+  "versions": "2.2 ; 3.0",
+  "status": "error",
+  "feeds": [
+   "gbfs",
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "error": "HTTPError: HTTP Error 429: TOO MANY REQUESTS"
+ },
+ {
+  "system_id": "zeus_castrop-rauxel",
+  "name": "Zeus Castrop Rauxel",
+  "country": "DE",
+  "versions": "2.2",
+  "status": "no_station_status",
+  "feeds": [
+   "free_bike_status",
+   "gbfs_versions",
+   "geofencing_zones",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "zeus_freiburg im breisgau",
+  "name": "Zeus Freiburg",
+  "country": "DE",
+  "versions": "2.2",
+  "status": "no_station_status",
+  "feeds": [
+   "free_bike_status",
+   "gbfs_versions",
+   "geofencing_zones",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "zeus_goppingen",
+  "name": "Zeus G\u00f6ppingen",
+  "country": "DE",
+  "versions": "2.2",
+  "status": "no_station_status",
+  "feeds": [
+   "free_bike_status",
+   "gbfs_versions",
+   "geofencing_zones",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "zeus_heidelberg",
+  "name": "Zeus Heidelberg",
+  "country": "DE",
+  "versions": "2.2",
+  "status": "no_station_status",
+  "feeds": [
+   "free_bike_status",
+   "gbfs_versions",
+   "geofencing_zones",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "zeus_herne",
+  "name": "Zeus Herne",
+  "country": "DE",
+  "versions": "2.2",
+  "status": "no_station_status",
+  "feeds": [
+   "free_bike_status",
+   "gbfs_versions",
+   "geofencing_zones",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "zeus_konstanz",
+  "name": "Zeus Konstanz",
+  "country": "DE",
+  "versions": "2.2",
+  "status": "no_station_status",
+  "feeds": [
+   "free_bike_status",
+   "gbfs_versions",
+   "geofencing_zones",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "zeus_ludwigsburg",
+  "name": "Zeus Ludwigsburg",
+  "country": "DE",
+  "versions": "2.2",
+  "status": "no_station_status",
+  "feeds": [
+   "free_bike_status",
+   "gbfs_versions",
+   "geofencing_zones",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "zeus_pforzheim",
+  "name": "Zeus Pforzheim",
+  "country": "DE",
+  "versions": "2.2",
+  "status": "no_station_status",
+  "feeds": [
+   "free_bike_status",
+   "gbfs_versions",
+   "geofencing_zones",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "zeus_reutlingen",
+  "name": "Zeus Reutlingen",
+  "country": "DE",
+  "versions": "2.2",
+  "status": "no_station_status",
+  "feeds": [
+   "free_bike_status",
+   "gbfs_versions",
+   "geofencing_zones",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "zeus_schwabisch gmund",
+  "name": "Zeus Schw\u00e4bisch Gm\u00fcnd",
+  "country": "DE",
+  "versions": "2.2",
+  "status": "no_station_status",
+  "feeds": [
+   "free_bike_status",
+   "gbfs_versions",
+   "geofencing_zones",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "zeus_tuttlingen",
+  "name": "Zeus Tuttlingen",
+  "country": "DE",
+  "versions": "2.2",
+  "status": "no_station_status",
+  "feeds": [
+   "free_bike_status",
+   "gbfs_versions",
+   "geofencing_zones",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "zeus_wurzburg",
+  "name": "Zeus Wurzburg",
+  "country": "DE",
+  "versions": "2.2",
+  "status": "no_station_status",
+  "feeds": [
+   "free_bike_status",
+   "gbfs_versions",
+   "geofencing_zones",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "donkey_ballerup",
+  "name": "Donkey Republic Ballerup",
+  "country": "DK",
+  "versions": "1.0 ; 2.3 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "gbfs_versions",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:01:58Z",
+  "ttl": 60,
+  "n_stations": 0,
+  "eligible": 0,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "donkey_frederikshavn",
+  "name": "Donkey Republic Frederikshavn",
+  "country": "DK",
+  "versions": "1.0 ; 2.3 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "gbfs_versions",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:02:02Z",
+  "ttl": 60,
+  "n_stations": 0,
+  "eligible": 0,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "donkey_hillerod",
+  "name": "Donkey Republic Hiller\u00f8d",
+  "country": "DK",
+  "versions": "1.0 ; 2.3 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "gbfs_versions",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:01:33Z",
+  "ttl": 60,
+  "n_stations": 1,
+  "eligible": 1,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "donkey_middelfart",
+  "name": "Donkey Republic Middelfart",
+  "country": "DK",
+  "versions": "1.0 ; 2.3 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "gbfs_versions",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:02:03Z",
+  "ttl": 60,
+  "n_stations": 0,
+  "eligible": 0,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "donkey_store_heddinge",
+  "name": "Donkey Republic Store Heddinge",
+  "country": "DK",
+  "versions": "1.0 ; 2.3 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "gbfs_versions",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:02:03Z",
+  "ttl": 60,
+  "n_stations": 6,
+  "eligible": 6,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "dott-region-h",
+  "name": "Dott Region Hovedstaden",
+  "country": "DK",
+  "versions": "2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153327,
+  "ttl": 0,
+  "n_stations": 1201,
+  "eligible": 1201,
+  "arith_diff": 1183,
+  "flip": 1183,
+  "examples": [
+   {
+    "station_id": "3cb1b480-507b-4c8d-83f0-b37ba748fcbc",
+    "name": "1061",
+    "is_virtual_station": true,
+    "total": 0,
+    "type_sum": 5,
+    "types": [
+     {
+      "count": 5,
+      "vehicle_type_id": "dott_bicycle"
+     }
+    ],
+    "last_reported": 1797234266
+   },
+   {
+    "station_id": "71eef2ca-47f4-49ae-af9a-703dc05094b4",
+    "name": "290",
+    "is_virtual_station": true,
+    "total": 0,
+    "type_sum": 5,
+    "types": [
+     {
+      "count": 5,
+      "vehicle_type_id": "dott_bicycle"
+     }
+    ],
+    "last_reported": 1798145477
+   },
+   {
+    "station_id": "b1f0ba57-459b-4150-afc0-35f6476d1ec4",
+    "name": "234",
+    "is_virtual_station": true,
+    "total": 0,
+    "type_sum": 10,
+    "types": [
+     {
+      "count": 10,
+      "vehicle_type_id": "dott_bicycle"
+     }
+    ],
+    "last_reported": 1795255640
+   }
+  ]
+ },
+ {
+  "system_id": "nextbike_by",
+  "name": "bibo",
+  "country": "ES",
+  "versions": "2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_hours",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153280,
+  "ttl": 60,
+  "n_stations": 39,
+  "eligible": 33,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "bicimad_madrid",
+  "name": "bicimad",
+  "country": "ES",
+  "versions": "1.1 ; 2.3 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:02:09Z",
+  "ttl": 11,
+  "n_stations": 682,
+  "eligible": 670,
+  "arith_diff": 143,
+  "flip": 2,
+  "examples": [
+   {
+    "station_id": "1965",
+    "name": [
+     {
+      "text": "482 - Metro Pueblo Nuevo",
+      "language": "en"
+     },
+     {
+      "text": "482 - Metro Pueblo Nuevo",
+      "language": "fr"
+     },
+     {
+      "text": "482 - Metro Pueblo Nuevo",
+      "language": "nl"
+     },
+     {
+      "text": "482 - Metro Pueblo Nuevo",
+      "language": "es"
+     }
+    ],
+    "is_virtual_station": false,
+    "total": 0,
+    "type_sum": 1,
+    "types": [
+     {
+      "vehicle_type_id": "EFIT",
+      "count": 1,
+      "geofenced_count": 1
+     }
+    ],
+    "last_reported": "2026-12-24T23:00:07.375Z"
+   },
+   {
+    "station_id": "2477",
+    "name": [
+     {
+      "text": "Parking Recoletos - Estaci\u00f3n Virtual",
+      "language": "en"
+     },
+     {
+      "text": "Parking Recoletos - Estaci\u00f3n Virtual",
+      "language": "fr"
+     },
+     {
+      "text": "Parking Recoletos - Estaci\u00f3n Virtual",
+      "language": "nl"
+     },
+     {
+      "text": "Parking Recoletos - Estaci\u00f3n Virtual",
+      "language": "es"
+     }
+    ],
+    "is_virtual_station": true,
+    "total": 0,
+    "type_sum": 2,
+    "types": [
+     {
+      "vehicle_type_id": "EFIT",
+      "count": 2,
+      "geofenced_count": 2
+     }
+    ],
+    "last_reported": "1970-01-01T00:00:00Z"
+   }
+  ]
+ },
+ {
+  "system_id": "rivas",
+  "name": "BicinRivas",
+  "country": "ES",
+  "versions": "1.1 ; 2.3 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:02:10Z",
+  "ttl": 19,
+  "n_stations": 42,
+  "eligible": 42,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "bird-adeje",
+  "name": "Bird Adeje",
+  "country": "ES",
+  "versions": "1.1 ; 2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153329,
+  "ttl": 60,
+  "n_stations": 204,
+  "eligible": 204,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "bird-gij\u00f3n",
+  "name": "Bird Gij\u00f3n",
+  "country": "ES",
+  "versions": "1.1 ; 2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153329,
+  "ttl": 60,
+  "n_stations": 0,
+  "eligible": 0,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "bird-p\u00e1jara",
+  "name": "Bird P\u00e1jara",
+  "country": "ES",
+  "versions": "1.1 ; 2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153329,
+  "ttl": 60,
+  "n_stations": 0,
+  "eligible": 0,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "nextbike_bk",
+  "name": "bizkaibizi 4.0",
+  "country": "ES",
+  "versions": "2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_hours",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153276,
+  "ttl": 60,
+  "n_stations": 1,
+  "eligible": 1,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "seville",
+  "name": "Cooltra Seville",
+  "country": "ES",
+  "versions": "3.0",
+  "status": "no_station_status",
+  "feeds": [
+   "geofencing_zones",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "donkey_barcelona",
+  "name": "Donkey Republic Barcelona",
+  "country": "ES",
+  "versions": "1.0 ; 2.3 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "gbfs_versions",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:01:47Z",
+  "ttl": 60,
+  "n_stations": 1501,
+  "eligible": 1501,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "getaround_alicante",
+  "name": "Getaround Alicante",
+  "country": "ES",
+  "versions": "3.0",
+  "status": "no_station_status",
+  "feeds": [
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "getaround_barcelona",
+  "name": "Getaround Barcelona",
+  "country": "ES",
+  "versions": "3.0",
+  "status": "no_station_status",
+  "feeds": [
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "getaround_castelldefels",
+  "name": "Getaround Castelldefels",
+  "country": "ES",
+  "versions": "3.0",
+  "status": "no_station_status",
+  "feeds": [
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "getaround_getafe",
+  "name": "Getaround Getafe",
+  "country": "ES",
+  "versions": "3.0",
+  "status": "no_station_status",
+  "feeds": [
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "getaround_madrid",
+  "name": "Getaround Madrid",
+  "country": "ES",
+  "versions": "3.0",
+  "status": "no_station_status",
+  "feeds": [
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "getaround_parla",
+  "name": "Getaround Parla",
+  "country": "ES",
+  "versions": "3.0",
+  "status": "no_station_status",
+  "feeds": [
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "getaround_sevilla",
+  "name": "Getaround Sevilla",
+  "country": "ES",
+  "versions": "3.0",
+  "status": "no_station_status",
+  "feeds": [
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "getaround_valdemoro",
+  "name": "Getaround Valdemoro",
+  "country": "ES",
+  "versions": "3.0",
+  "status": "no_station_status",
+  "feeds": [
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "nextbike_ls",
+  "name": "Lovesharing (Canary Islands)",
+  "country": "ES",
+  "versions": "2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_hours",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153289,
+  "ttl": 60,
+  "n_stations": 12,
+  "eligible": 8,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "nextbike_ej",
+  "name": "nextbike BiciLOG",
+  "country": "ES",
+  "versions": "2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_hours",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153286,
+  "ttl": 60,
+  "n_stations": 35,
+  "eligible": 33,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "seville",
+  "name": "Sevici",
+  "country": "ES",
+  "versions": "2.3 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "gbfs_versions",
+   "station_information",
+   "station_status",
+   "system_information",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:02:15.249Z",
+  "ttl": 5,
+  "n_stations": 242,
+  "eligible": 234,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "valence",
+  "name": "Valenbisi",
+  "country": "ES",
+  "versions": "2.3 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "gbfs_versions",
+   "station_information",
+   "station_status",
+   "system_information",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:02:15.605Z",
+  "ttl": 5,
+  "n_stations": 278,
+  "eligible": 276,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "citybikes_helsinki",
+  "name": "City Bikes Helsinki",
+  "country": "FI",
+  "versions": "2.2 ; 2.3 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "gbfs",
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:01:36Z",
+  "ttl": 60,
+  "n_stations": 456,
+  "eligible": 0,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "donkey_hyvinkaa",
+  "name": "Donkey Republic Hyvink\u00e4\u00e4",
+  "country": "FI",
+  "versions": "1.0 ; 2.3 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "gbfs_versions",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:02:13Z",
+  "ttl": 60,
+  "n_stations": 0,
+  "eligible": 0,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "donkey_imatra",
+  "name": "Donkey Republic Imatra",
+  "country": "FI",
+  "versions": "1.0 ; 2.3 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "gbfs_versions",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:02:08Z",
+  "ttl": 60,
+  "n_stations": 16,
+  "eligible": 16,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "donkey_lappeenranta",
+  "name": "Donkey Republic Lappeenranta",
+  "country": "FI",
+  "versions": "1.0 ; 2.3 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "gbfs_versions",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:02:09Z",
+  "ttl": 60,
+  "n_stations": 37,
+  "eligible": 37,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "donkey_porvoo",
+  "name": "Donkey Republic Porvoo",
+  "country": "FI",
+  "versions": "1.0 ; 2.3 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "gbfs_versions",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:02:10Z",
+  "ttl": 60,
+  "n_stations": 0,
+  "eligible": 0,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "donkey_turku",
+  "name": "Donkey Republic Turku",
+  "country": "FI",
+  "versions": "1.0 ; 2.3 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "gbfs_versions",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:01:37Z",
+  "ttl": 60,
+  "n_stations": 253,
+  "eligible": 253,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "altervelo",
+  "name": "Altervelo Libre-service",
+  "country": "FR",
+  "versions": "2.2 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_alerts",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-25T00:02:05+01:00",
+  "ttl": 300,
+  "n_stations": 36,
+  "eligible": 36,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "auto-en-velay",
+  "name": "Auto-en-Velay",
+  "country": "FR",
+  "versions": "3.0",
+  "status": "ok",
+  "feeds": [
+   "gbfs",
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:58:37.4835558+01:00",
+  "ttl": 300,
+  "n_stations": 9,
+  "eligible": 4,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "provider-null-blois-france",
+  "name": "Bird Blois",
+  "country": "FR",
+  "versions": "2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153344,
+  "ttl": 60,
+  "n_stations": 78,
+  "eligible": 78,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "bird-chalonsenchampagne",
+  "name": "Bird Chalonsenchampagne",
+  "country": "FR",
+  "versions": "1.1 ; 2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153344,
+  "ttl": 60,
+  "n_stations": 0,
+  "eligible": 0,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "bird-epron",
+  "name": "Bird Epron",
+  "country": "FR",
+  "versions": "1.1 ; 2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153343,
+  "ttl": 60,
+  "n_stations": 0,
+  "eligible": 0,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "bird-larochesuryon",
+  "name": "Bird Larochesuryon",
+  "country": "FR",
+  "versions": "1.1 ; 2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153344,
+  "ttl": 60,
+  "n_stations": 0,
+  "eligible": 0,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "bird-millau",
+  "name": "Bird Millau",
+  "country": "FR",
+  "versions": "1.1 ; 2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153344,
+  "ttl": 60,
+  "n_stations": 0,
+  "eligible": 0,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "bird-sarreguemines",
+  "name": "Bird Sarreguemines",
+  "country": "FR",
+  "versions": "1.1 ; 2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153344,
+  "ttl": 60,
+  "n_stations": 0,
+  "eligible": 0,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "brennus_a_velo_sens",
+  "name": "Brennus \u00e0 V\u00e9lo (Sens)",
+  "country": "FR",
+  "versions": "2.2 ; 2.3 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "gbfs",
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:01:55Z",
+  "ttl": 60,
+  "n_stations": 18,
+  "eligible": 18,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "calivelo",
+  "name": "CaliV\u00e9lo",
+  "country": "FR",
+  "versions": "2.2 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_alerts",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:59:03+01:00",
+  "ttl": 300,
+  "n_stations": 73,
+  "eligible": 73,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "choletbus",
+  "name": "Choletbus 2 Roues",
+  "country": "FR",
+  "versions": "2.2 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_alerts",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-25T00:00:50+01:00",
+  "ttl": 300,
+  "n_stations": 16,
+  "eligible": 16,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "aupa",
+  "name": "Citiz AUPA",
+  "country": "FR",
+  "versions": "3.0",
+  "status": "ok",
+  "feeds": [
+   "gbfs",
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-25T00:00:08.4747452+01:00",
+  "ttl": 300,
+  "n_stations": 8,
+  "eligible": 4,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "citiz_gironde",
+  "name": "Citiz Gironde",
+  "country": "FR",
+  "versions": "3.0",
+  "status": "ok",
+  "feeds": [
+   "gbfs",
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-25T00:00:39.3118186+01:00",
+  "ttl": 300,
+  "n_stations": 103,
+  "eligible": 43,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "citiz_la_rochelle",
+  "name": "Citiz La Rochelle",
+  "country": "FR",
+  "versions": "3.0",
+  "status": "ok",
+  "feeds": [
+   "gbfs",
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:58:40.8510644+01:00",
+  "ttl": 300,
+  "n_stations": 24,
+  "eligible": 12,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "citiz_nantes",
+  "name": "Citiz Nantes",
+  "country": "FR",
+  "versions": "3.0",
+  "status": "ok",
+  "feeds": [
+   "gbfs",
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:58:17.8876141+01:00",
+  "ttl": 300,
+  "n_stations": 23,
+  "eligible": 5,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "citiz_rennes_metropole",
+  "name": "Citiz Rennes M\u00e9tropole",
+  "country": "FR",
+  "versions": "3.0",
+  "status": "ok",
+  "feeds": [
+   "gbfs",
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:59:04.6661077+01:00",
+  "ttl": 300,
+  "n_stations": 66,
+  "eligible": 10,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "clem-france",
+  "name": "Clem",
+  "country": "FR",
+  "versions": "3.0",
+  "status": "ok",
+  "feeds": [
+   "station_information",
+   "station_status",
+   "system_information",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:02:26.000Z",
+  "ttl": 60,
+  "n_stations": 425,
+  "eligible": 425,
+  "arith_diff": 114,
+  "flip": 114,
+  "examples": [
+   {
+    "station_id": "clem-26064",
+    "name": [
+     {
+      "text": "ESTUAIRE St Ciers sur Gironde 1",
+      "language": "fr"
+     }
+    ],
+    "is_virtual_station": null,
+    "total": 0,
+    "type_sum": 1,
+    "types": [
+     {
+      "vehicle_type_id": "dacia-spring",
+      "count": 1
+     }
+    ],
+    "last_reported": "2026-12-24T23:02:31.149Z"
+   },
+   {
+    "station_id": "clem-26061",
+    "name": [
+     {
+      "text": "ESTUAIRE St Ciers sur Gironde 2",
+      "language": "fr"
+     }
+    ],
+    "is_virtual_station": null,
+    "total": 0,
+    "type_sum": 1,
+    "types": [
+     {
+      "vehicle_type_id": "renault-zoe",
+      "count": 1
+     }
+    ],
+    "last_reported": "2026-12-24T23:02:31.149Z"
+   },
+   {
+    "station_id": "clem-26055",
+    "name": [
+     {
+      "text": "Falaise rue marche POTIGNY -Spring",
+      "language": "fr"
+     }
+    ],
+    "is_virtual_station": null,
+    "total": 0,
+    "type_sum": 1,
+    "types": [
+     {
+      "vehicle_type_id": "dacia-spring",
+      "count": 1
+     }
+    ],
+    "last_reported": "2026-12-24T23:02:31.149Z"
+   }
+  ]
+ },
+ {
+  "system_id": "cyclolibre",
+  "name": "Cyclolibre",
+  "country": "FR",
+  "versions": "2.2 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_alerts",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:59:15+01:00",
+  "ttl": 300,
+  "n_stations": 10,
+  "eligible": 10,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "dott-bordeaux",
+  "name": "Dott Bordeaux",
+  "country": "FR",
+  "versions": "2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153351,
+  "ttl": 0,
+  "n_stations": 3427,
+  "eligible": 3427,
+  "arith_diff": 3421,
+  "flip": 3421,
+  "examples": [
+   {
+    "station_id": "222004ef-0e72-42af-a10e-bc11159843c4",
+    "name": "46 Cours du Chapeau Rouge",
+    "is_virtual_station": true,
+    "total": 0,
+    "type_sum": 4,
+    "types": [
+     {
+      "count": 4,
+      "vehicle_type_id": "dott_bicycle"
+     }
+    ],
+    "last_reported": 1798126977
+   },
+   {
+    "station_id": "f034b9bb-4918-40ec-862d-9f49eafe1eb8",
+    "name": "52 Rue Dupaty (2)",
+    "is_virtual_station": true,
+    "total": 0,
+    "type_sum": 4,
+    "types": [
+     {
+      "count": 4,
+      "vehicle_type_id": "dott_bicycle"
+     }
+    ],
+    "last_reported": 1798136275
+   },
+   {
+    "station_id": "07cec17a-6403-459a-97cd-0a2bebdc338c",
+    "name": "32 Avenue Raymond Poincar\u00e9",
+    "is_virtual_station": true,
+    "total": 0,
+    "type_sum": 4,
+    "types": [
+     {
+      "count": 4,
+      "vehicle_type_id": "dott_bicycle"
+     }
+    ],
+    "last_reported": 1798104259
+   }
+  ]
+ },
+ {
+  "system_id": "dott-ol-vallee",
+  "name": "Dott Ol-Vallee",
+  "country": "FR",
+  "versions": "2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153351,
+  "ttl": 0,
+  "n_stations": 8,
+  "eligible": 8,
+  "arith_diff": 8,
+  "flip": 8,
+  "examples": [
+   {
+    "station_id": "89171aae-f4bc-420b-b377-4338ed5a85d4",
+    "name": "Parking 7",
+    "is_virtual_station": true,
+    "total": 0,
+    "type_sum": 5,
+    "types": [
+     {
+      "count": 5,
+      "vehicle_type_id": "dott_scooter"
+     }
+    ],
+    "last_reported": 1781598283
+   },
+   {
+    "station_id": "218df35a-d81c-431f-90f5-ccc454ef6338",
+    "name": "Parking 4",
+    "is_virtual_station": true,
+    "total": 0,
+    "type_sum": 5,
+    "types": [
+     {
+      "count": 5,
+      "vehicle_type_id": "dott_scooter"
+     }
+    ],
+    "last_reported": 1781598283
+   },
+   {
+    "station_id": "314515d3-59a6-4477-90d9-2f774cc85760",
+    "name": "Parking 1",
+    "is_virtual_station": true,
+    "total": 0,
+    "type_sum": 5,
+    "types": [
+     {
+      "count": 5,
+      "vehicle_type_id": "dott_scooter"
+     }
+    ],
+    "last_reported": 1781598283
+   }
+  ]
+ },
+ {
+  "system_id": "dott-versailles-grand-parc",
+  "name": "Dott Versailles Grand-Parc",
+  "country": "FR",
+  "versions": "2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153353,
+  "ttl": 0,
+  "n_stations": 65,
+  "eligible": 65,
+  "arith_diff": 65,
+  "flip": 65,
+  "examples": [
+   {
+    "station_id": "50ef4ab4-bd65-4d0d-8b9a-c7924fa79f18",
+    "name": "LCSC - RESIDENCE ELYSEE 2",
+    "is_virtual_station": true,
+    "total": 0,
+    "type_sum": 6,
+    "types": [
+     {
+      "count": 3,
+      "vehicle_type_id": "dott_scooter"
+     },
+     {
+      "count": 3,
+      "vehicle_type_id": "dott_bicycle"
+     }
+    ],
+    "last_reported": 1798104444
+   },
+   {
+    "station_id": "a5e312e7-c216-4d31-9a4f-0e137055efa4",
+    "name": "LCR - CHARLES DE GAULLE",
+    "is_virtual_station": true,
+    "total": 0,
+    "type_sum": 12,
+    "types": [
+     {
+      "count": 7,
+      "vehicle_type_id": "dott_scooter"
+     },
+     {
+      "count": 5,
+      "vehicle_type_id": "dott_bicycle"
+     }
+    ],
+    "last_reported": 1798135842
+   },
+   {
+    "station_id": "4dd50c84-b556-48bd-a699-fbc2bd40a014",
+    "name": "LCR - DU PARC",
+    "is_virtual_station": true,
+    "total": 0,
+    "type_sum": 16,
+    "types": [
+     {
+      "count": 8,
+      "vehicle_type_id": "dott_scooter"
+     },
+     {
+      "count": 8,
+      "vehicle_type_id": "dott_bicycle"
+     }
+    ],
+    "last_reported": 1798129037
+   }
+  ]
+ },
+ {
+  "system_id": "getaround_ajaccio",
+  "name": "Getaround Ajaccio",
+  "country": "FR",
+  "versions": "3.0",
+  "status": "no_station_status",
+  "feeds": [
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "getaround_angers",
+  "name": "Getaround Angers",
+  "country": "FR",
+  "versions": "3.0",
+  "status": "no_station_status",
+  "feeds": [
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "getaround_argenteuil",
+  "name": "Getaround Argenteuil",
+  "country": "FR",
+  "versions": "3.0",
+  "status": "no_station_status",
+  "feeds": [
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "getaround_aulnay-sous-bois",
+  "name": "Getaround Aulnay-Sous-Bois",
+  "country": "FR",
+  "versions": "3.0",
+  "status": "no_station_status",
+  "feeds": [
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "getaround_bayonne",
+  "name": "Getaround Bayonne",
+  "country": "FR",
+  "versions": "3.0",
+  "status": "no_station_status",
+  "feeds": [
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "getaround_blois",
+  "name": "Getaround Blois",
+  "country": "FR",
+  "versions": "3.0",
+  "status": "no_station_status",
+  "feeds": [
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "getaround_bourges",
+  "name": "Getaround Bourges",
+  "country": "FR",
+  "versions": "3.0",
+  "status": "no_station_status",
+  "feeds": [
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "getaround_caen",
+  "name": "Getaround Caen",
+  "country": "FR",
+  "versions": "3.0",
+  "status": "no_station_status",
+  "feeds": [
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "getaround_cergy",
+  "name": "Getaround Cergy",
+  "country": "FR",
+  "versions": "3.0",
+  "status": "no_station_status",
+  "feeds": [
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "getaround_clermont-ferrand",
+  "name": "Getaround Clermont-Ferrand",
+  "country": "FR",
+  "versions": "3.0",
+  "status": "no_station_status",
+  "feeds": [
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "getaround_colombes",
+  "name": "Getaround Colombes",
+  "country": "FR",
+  "versions": "3.0",
+  "status": "no_station_status",
+  "feeds": [
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "getaround_drancy",
+  "name": "Getaround Drancy",
+  "country": "FR",
+  "versions": "3.0",
+  "status": "no_station_status",
+  "feeds": [
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "getaround_grenoble",
+  "name": "Getaround Grenoble",
+  "country": "FR",
+  "versions": "3.0",
+  "status": "no_station_status",
+  "feeds": [
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "getaround_laval",
+  "name": "Getaround Laval",
+  "country": "FR",
+  "versions": "3.0",
+  "status": "no_station_status",
+  "feeds": [
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "getaround_limay",
+  "name": "Getaround Limay",
+  "country": "FR",
+  "versions": "3.0",
+  "status": "no_station_status",
+  "feeds": [
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "getaround_lyon",
+  "name": "Getaround Lyon",
+  "country": "FR",
+  "versions": "3.0",
+  "status": "no_station_status",
+  "feeds": [
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "getaround_maisons-alfort",
+  "name": "Getaround Maisons-Alfort",
+  "country": "FR",
+  "versions": "3.0",
+  "status": "no_station_status",
+  "feeds": [
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "getaround_meru",
+  "name": "Getaround Meru",
+  "country": "FR",
+  "versions": "3.0",
+  "status": "no_station_status",
+  "feeds": [
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "getaround_montpellier",
+  "name": "Getaround Montpellier",
+  "country": "FR",
+  "versions": "3.0",
+  "status": "no_station_status",
+  "feeds": [
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "getaround_nancy",
+  "name": "Getaround Nancy",
+  "country": "FR",
+  "versions": "3.0",
+  "status": "no_station_status",
+  "feeds": [
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "getaround_narbonne",
+  "name": "Getaround Narbonne",
+  "country": "FR",
+  "versions": "3.0",
+  "status": "no_station_status",
+  "feeds": [
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "getaround_niort",
+  "name": "Getaround Niort",
+  "country": "FR",
+  "versions": "3.0",
+  "status": "no_station_status",
+  "feeds": [
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "getaround_pantin",
+  "name": "Getaround Pantin",
+  "country": "FR",
+  "versions": "3.0",
+  "status": "no_station_status",
+  "feeds": [
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "getaround_perpignan",
+  "name": "Getaround Perpignan",
+  "country": "FR",
+  "versions": "3.0",
+  "status": "no_station_status",
+  "feeds": [
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "getaround_quimper",
+  "name": "Getaround Quimper",
+  "country": "FR",
+  "versions": "3.0",
+  "status": "no_station_status",
+  "feeds": [
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "getaround_roubaix",
+  "name": "Getaround Roubaix",
+  "country": "FR",
+  "versions": "3.0",
+  "status": "no_station_status",
+  "feeds": [
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "getaround_saint-brieuc",
+  "name": "Getaround Saint-Brieuc",
+  "country": "FR",
+  "versions": "3.0",
+  "status": "no_station_status",
+  "feeds": [
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "getaround_saint-louis",
+  "name": "Getaround Saint-Louis",
+  "country": "FR",
+  "versions": "3.0",
+  "status": "no_station_status",
+  "feeds": [
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "getaround_saint-paul",
+  "name": "Getaround Saint-Paul",
+  "country": "FR",
+  "versions": "3.0",
+  "status": "no_station_status",
+  "feeds": [
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "getaround_sarcelles",
+  "name": "Getaround Sarcelles",
+  "country": "FR",
+  "versions": "3.0",
+  "status": "no_station_status",
+  "feeds": [
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "getaround_tarbes",
+  "name": "Getaround Tarbes",
+  "country": "FR",
+  "versions": "3.0",
+  "status": "no_station_status",
+  "feeds": [
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "getaround_tourcoing",
+  "name": "Getaround Tourcoing",
+  "country": "FR",
+  "versions": "3.0",
+  "status": "no_station_status",
+  "feeds": [
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "getaround_valence",
+  "name": "Getaround Valence",
+  "country": "FR",
+  "versions": "3.0",
+  "status": "no_station_status",
+  "feeds": [
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "getaround_villeurbanne",
+  "name": "Getaround Villeurbanne",
+  "country": "FR",
+  "versions": "3.0",
+  "status": "no_station_status",
+  "feeds": [
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "mp_GEVAUDAN",
+  "name": "G\u00e9vaudan",
+  "country": "FR",
+  "versions": "3.0",
+  "status": "ok",
+  "feeds": [
+   "station_information",
+   "station_status",
+   "system_information",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:59:26.144+01:00",
+  "ttl": 300,
+  "n_stations": 2,
+  "eligible": 2,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "karu",
+  "name": "Karu'V\u00e9lo",
+  "country": "FR",
+  "versions": "2.2 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_alerts",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:59:30+01:00",
+  "ttl": 300,
+  "n_stations": 17,
+  "eligible": 17,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "lemarcel",
+  "name": "Le Marcel",
+  "country": "FR",
+  "versions": "2.2 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_alerts",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-25T00:00:02+01:00",
+  "ttl": 300,
+  "n_stations": 29,
+  "eligible": 29,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "84b174c4-eb74-5d07-bdeb-27f4215d2aa9",
+  "name": "Leo and Go",
+  "country": "FR",
+  "versions": "2.3",
+  "status": "no_station_status",
+  "feeds": [
+   "free_bike_status",
+   "gbfs_versions",
+   "geofencing_zones",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "libelo",
+  "name": "Lib\u00e9lo",
+  "country": "FR",
+  "versions": "1.1 ; 2.3 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:02:41Z",
+  "ttl": 13,
+  "n_stations": 68,
+  "eligible": 68,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "lime_lille",
+  "name": "Lime Lille",
+  "country": "FR",
+  "versions": "2.2",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153360,
+  "ttl": 0,
+  "n_stations": 1353,
+  "eligible": 913,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "lime_nogent",
+  "name": "Lime Nogent-sur-Marne",
+  "country": "FR",
+  "versions": "2.2",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153360,
+  "ttl": 0,
+  "n_stations": 37,
+  "eligible": 31,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "lime_paris_west",
+  "name": "Lime Paris West",
+  "country": "FR",
+  "versions": "2.2",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153361,
+  "ttl": 0,
+  "n_stations": 236,
+  "eligible": 143,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "inurba-rouen",
+  "name": "LOVELO Libre-service",
+  "country": "FR",
+  "versions": "2.3",
+  "status": "ok",
+  "feeds": [
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153335,
+  "ttl": 15,
+  "n_stations": 131,
+  "eligible": 131,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "nantes",
+  "name": "Naolib",
+  "country": "FR",
+  "versions": "2.3 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "gbfs_versions",
+   "station_information",
+   "station_status",
+   "system_information",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:02:12.545Z",
+  "ttl": 5,
+  "n_stations": 120,
+  "eligible": 0,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "ogalo",
+  "name": "Ogalo Cyclette",
+  "country": "FR",
+  "versions": "2.2 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_alerts",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-25T00:01:01+01:00",
+  "ttl": 300,
+  "n_stations": 25,
+  "eligible": 25,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "Optymo_Belfort_ALS",
+  "name": "Optymo Belfort Auto libre-service",
+  "country": "FR",
+  "versions": "2.3",
+  "status": "ok",
+  "feeds": [
+   "gbfs",
+   "gbfs_versions",
+   "station_information",
+   "station_status",
+   "system_information",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153363,
+  "ttl": 0,
+  "n_stations": 53,
+  "eligible": 16,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "lesherbiers",
+  "name": "Pays des Herbiers Mobilit\u00e9s",
+  "country": "FR",
+  "versions": "2.2 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_alerts",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-25T00:01:20+01:00",
+  "ttl": 300,
+  "n_stations": 9,
+  "eligible": 9,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "pony_Basque_Country",
+  "name": "Pony Basque Country",
+  "country": "FR",
+  "versions": "2.2",
+  "status": "ok",
+  "feeds": [
+   "gbfs",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:02:17Z",
+  "ttl": 30,
+  "n_stations": 552,
+  "eligible": 0,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "pony_Bourges",
+  "name": "Pony Bourges",
+  "country": "FR",
+  "versions": "2.2",
+  "status": "ok",
+  "feeds": [
+   "gbfs",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:02:16Z",
+  "ttl": 30,
+  "n_stations": 375,
+  "eligible": 0,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "pony_Limoges",
+  "name": "Pony Limoges",
+  "country": "FR",
+  "versions": "2.2",
+  "status": "ok",
+  "feeds": [
+   "gbfs",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:02:46Z",
+  "ttl": 30,
+  "n_stations": 299,
+  "eligible": 0,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "pony_Nice",
+  "name": "Pony Nice",
+  "country": "FR",
+  "versions": "2.2",
+  "status": "ok",
+  "feeds": [
+   "gbfs",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:02:47Z",
+  "ttl": 30,
+  "n_stations": 515,
+  "eligible": 0,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "mp_VASSIVIERE",
+  "name": "Porte de Vassivi\u00e8re",
+  "country": "FR",
+  "versions": "3.0",
+  "status": "ok",
+  "feeds": [
+   "station_information",
+   "station_status",
+   "system_information",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:59:26.51+01:00",
+  "ttl": 300,
+  "n_stations": 1,
+  "eligible": 0,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "rlvlib",
+  "name": "RLV'Lib",
+  "country": "FR",
+  "versions": "2.2 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_alerts",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-25T00:01:39+01:00",
+  "ttl": 300,
+  "n_stations": 15,
+  "eligible": 15,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "semo",
+  "name": "Semo V\u00e9lo",
+  "country": "FR",
+  "versions": "2.2 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_alerts",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:59:49+01:00",
+  "ttl": 300,
+  "n_stations": 39,
+  "eligible": 39,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "tlpmobilites",
+  "name": "TLP Mobilites",
+  "country": "FR",
+  "versions": "2.2 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_alerts",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-25T00:02:46+01:00",
+  "ttl": 300,
+  "n_stations": 19,
+  "eligible": 19,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "mp_OSSAU",
+  "name": "VALLEE D'OSSAU",
+  "country": "FR",
+  "versions": "3.0",
+  "status": "ok",
+  "feeds": [
+   "station_information",
+   "station_status",
+   "system_information",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:59:26.619+01:00",
+  "ttl": 300,
+  "n_stations": 3,
+  "eligible": 3,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "mp_LASCAUX",
+  "name": "VELO VEZERE LASCAUX",
+  "country": "FR",
+  "versions": "3.0",
+  "status": "ok",
+  "feeds": [
+   "station_information",
+   "station_status",
+   "system_information",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:59:26.734+01:00",
+  "ttl": 300,
+  "n_stations": 6,
+  "eligible": 4,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "vertuose",
+  "name": "Vertuose",
+  "country": "FR",
+  "versions": "2.2 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_alerts",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:58:02+01:00",
+  "ttl": 300,
+  "n_stations": 39,
+  "eligible": 39,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "vivelo",
+  "name": "Viv\u00e9lo",
+  "country": "FR",
+  "versions": "2.2 ; 2.3 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "gbfs",
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:01:59Z",
+  "ttl": 60,
+  "n_stations": 8,
+  "eligible": 8,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "voi_Le_Havre",
+  "name": "Voi Le Havre",
+  "country": "FR",
+  "versions": "2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "gbfs",
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_alerts",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153371,
+  "ttl": 0,
+  "n_stations": 485,
+  "eligible": 485,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "voi_Nantes",
+  "name": "Voi Nantes",
+  "country": "FR",
+  "versions": "2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "gbfs",
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_alerts",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153373,
+  "ttl": 0,
+  "n_stations": 497,
+  "eligible": 497,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "voi_V'L\u00f4nes",
+  "name": "Voi V'L\u00f4nes",
+  "country": "FR",
+  "versions": "2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "gbfs",
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_alerts",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153373,
+  "ttl": 0,
+  "n_stations": 76,
+  "eligible": 76,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "velibeo",
+  "name": "V\u00e9lib\u00e9o",
+  "country": "FR",
+  "versions": "2.2 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_alerts",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:58:11+01:00",
+  "ttl": 300,
+  "n_stations": 26,
+  "eligible": 26,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "grand-est",
+  "name": "V\u00e9lo Fluo Grand-Est",
+  "country": "FR",
+  "versions": "2.2 ; 2.3 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "gbfs",
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:02:21Z",
+  "ttl": 60,
+  "n_stations": 51,
+  "eligible": 48,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "modalis_royan",
+  "name": "V\u00e9lo Modalis Royan",
+  "country": "FR",
+  "versions": "2.2 ; 2.3 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "gbfs",
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:02:29Z",
+  "ttl": 60,
+  "n_stations": 10,
+  "eligible": 9,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "saintbrieuc",
+  "name": "V\u00e9lo'Baie",
+  "country": "FR",
+  "versions": "2.2 ; 2.3 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "gbfs",
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:01:59Z",
+  "ttl": 60,
+  "n_stations": 13,
+  "eligible": 13,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "cergy",
+  "name": "V\u00e9lO2",
+  "country": "FR",
+  "versions": "2.3 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "gbfs_versions",
+   "station_information",
+   "station_status",
+   "system_information",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-03-16T16:56:29.351594185Z",
+  "ttl": 5,
+  "n_stations": 45,
+  "eligible": 0,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "nextbike_af",
+  "name": "V\u00e9loCit\u00e9 Mulhouse",
+  "country": "FR",
+  "versions": "2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_hours",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153335,
+  "ttl": 60,
+  "n_stations": 64,
+  "eligible": 60,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "velonecy60minutes_annecy",
+  "name": "V\u00e9lonecy",
+  "country": "FR",
+  "versions": "2.2 ; 2.3 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "gbfs",
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:02:15Z",
+  "ttl": 60,
+  "n_stations": 79,
+  "eligible": 79,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "velozef",
+  "name": "V\u00e9loZef",
+  "country": "FR",
+  "versions": "2.2 ; 2.3 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "gbfs",
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:01:55Z",
+  "ttl": 60,
+  "n_stations": 48,
+  "eligible": 48,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "yego bordeaux",
+  "name": "YEGO Bordeaux",
+  "country": "FR",
+  "versions": "1.1 ; 2.0 ; 2.1 ; 2.2 ; 2.3",
+  "status": "no_station_status",
+  "feeds": [
+   "free_bike_status",
+   "gbfs_versions",
+   "geofencing_zones",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "yego toulouse",
+  "name": "YEGO Toulouse",
+  "country": "FR",
+  "versions": "1.1 ; 2.0 ; 2.1 ; 2.2 ; 2.3",
+  "status": "no_station_status",
+  "feeds": [
+   "free_bike_status",
+   "gbfs_versions",
+   "geofencing_zones",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "beryl_bcp",
+  "name": "Beryl - BCP",
+  "country": "GB",
+  "versions": "2.1 ; 2.2",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798152902,
+  "ttl": 120,
+  "n_stations": 398,
+  "eligible": 219,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "beryl_canterbury",
+  "name": "Beryl - Canterbury",
+  "country": "GB",
+  "versions": "2.1 ; 2.2",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798152771,
+  "ttl": 120,
+  "n_stations": 27,
+  "eligible": 22,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "beryl_greater_manchester",
+  "name": "Beryl - Greater Manchester",
+  "country": "GB",
+  "versions": "2.1 ; 2.2",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798152900,
+  "ttl": 120,
+  "n_stations": 291,
+  "eligible": 222,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "beryl_hereford",
+  "name": "Beryl - Hereford",
+  "country": "GB",
+  "versions": "2.1 ; 2.2",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798152786,
+  "ttl": 120,
+  "n_stations": 73,
+  "eligible": 50,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "beryl_leeds",
+  "name": "Beryl - Leeds",
+  "country": "GB",
+  "versions": "2.1 ; 2.2",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798152868,
+  "ttl": 120,
+  "n_stations": 119,
+  "eligible": 85,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "beryl_portsmouth",
+  "name": "Beryl - Portsmouth",
+  "country": "GB",
+  "versions": "2.1 ; 2.2",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798152826,
+  "ttl": 120,
+  "n_stations": 100,
+  "eligible": 0,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "beryl_watford",
+  "name": "Beryl - Watford",
+  "country": "GB",
+  "versions": "2.1 ; 2.2",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798152870,
+  "ttl": 120,
+  "n_stations": 101,
+  "eligible": 71,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "beryl_wool",
+  "name": "Beryl - Wool",
+  "country": "GB",
+  "versions": "2.1 ; 2.2",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798152765,
+  "ttl": 120,
+  "n_stations": 7,
+  "eligible": 0,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "donkey_charlbury",
+  "name": "Donkey Republic Charlbury",
+  "country": "GB",
+  "versions": "1.0 ; 2.3 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "gbfs_versions",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:02:51Z",
+  "ttl": 60,
+  "n_stations": 0,
+  "eligible": 0,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "donkey_henley_on_thames",
+  "name": "Donkey Republic Henley On Thames",
+  "country": "GB",
+  "versions": "1.0 ; 2.3 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "gbfs_versions",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:02:51Z",
+  "ttl": 60,
+  "n_stations": 0,
+  "eligible": 0,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "donkey_moreton_in_marsh",
+  "name": "Donkey Republic Moreton In Marsh",
+  "country": "GB",
+  "versions": "1.0 ; 2.3 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "gbfs_versions",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:02:51Z",
+  "ttl": 60,
+  "n_stations": 0,
+  "eligible": 0,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "donkey_plymouth",
+  "name": "Donkey Republic Plymouth",
+  "country": "GB",
+  "versions": "1.0 ; 2.3 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "gbfs_versions",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:02:52Z",
+  "ttl": 60,
+  "n_stations": 0,
+  "eligible": 0,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "donkey_the_cotswold_water_park",
+  "name": "Donkey Republic The Cotswold Water Park",
+  "country": "GB",
+  "versions": "1.0 ; 2.3 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "gbfs_versions",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:02:52Z",
+  "ttl": 60,
+  "n_stations": 0,
+  "eligible": 0,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "dott-bath",
+  "name": "Dott Bath",
+  "country": "GB",
+  "versions": "2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153384,
+  "ttl": 0,
+  "n_stations": 226,
+  "eligible": 226,
+  "arith_diff": 217,
+  "flip": 217,
+  "examples": [
+   {
+    "station_id": "8b10f90d-6569-4862-9806-dc62469d0ac4",
+    "name": "110179",
+    "is_virtual_station": true,
+    "total": 0,
+    "type_sum": 16,
+    "types": [
+     {
+      "count": 8,
+      "vehicle_type_id": "dott_scooter"
+     },
+     {
+      "count": 8,
+      "vehicle_type_id": "dott_bicycle"
+     }
+    ],
+    "last_reported": 1798144013
+   },
+   {
+    "station_id": "36d2267d-54b6-4985-a4af-d4c435e26a28",
+    "name": "100172",
+    "is_virtual_station": true,
+    "total": 0,
+    "type_sum": 6,
+    "types": [
+     {
+      "count": 6,
+      "vehicle_type_id": "dott_scooter"
+     }
+    ],
+    "last_reported": 1798112935
+   },
+   {
+    "station_id": "60fe7b00-6af3-4239-9f46-37108c759a24",
+    "name": "100249",
+    "is_virtual_station": true,
+    "total": 0,
+    "type_sum": 22,
+    "types": [
+     {
+      "count": 11,
+      "vehicle_type_id": "dott_scooter"
+     },
+     {
+      "count": 11,
+      "vehicle_type_id": "dott_bicycle"
+     }
+    ],
+    "last_reported": 1798146446
+   }
+  ]
+ },
+ {
+  "system_id": "dott-colchester",
+  "name": "Dott Colchester",
+  "country": "GB",
+  "versions": "2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153386,
+  "ttl": 0,
+  "n_stations": 537,
+  "eligible": 537,
+  "arith_diff": 528,
+  "flip": 528,
+  "examples": [
+   {
+    "station_id": "ba3c09ac-4433-4262-87e2-ec6f88c0b148",
+    "name": "point 291",
+    "is_virtual_station": true,
+    "total": 0,
+    "type_sum": 5,
+    "types": [
+     {
+      "count": 5,
+      "vehicle_type_id": "dott_bicycle"
+     }
+    ],
+    "last_reported": 1798149859
+   },
+   {
+    "station_id": "73bc950a-1668-44d5-ab14-342cc7b7d5bc",
+    "name": "point 189",
+    "is_virtual_station": true,
+    "total": 0,
+    "type_sum": 5,
+    "types": [
+     {
+      "count": 5,
+      "vehicle_type_id": "dott_bicycle"
+     }
+    ],
+    "last_reported": 1798134549
+   },
+   {
+    "station_id": "4faa5e5c-33f7-4a38-9fa4-f136f69f6d5c",
+    "name": "point 434",
+    "is_virtual_station": true,
+    "total": 0,
+    "type_sum": 5,
+    "types": [
+     {
+      "count": 5,
+      "vehicle_type_id": "dott_bicycle"
+     }
+    ],
+    "last_reported": 1797924791
+   }
+  ]
+ },
+ {
+  "system_id": "nextbike_uk",
+  "name": "nextbike Stirling",
+  "country": "GB",
+  "versions": "2.3",
+  "status": "error",
+  "error": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "system_id": "zeus_cheltenham",
+  "name": "Zeus Cheltenham",
+  "country": "GB",
+  "versions": "2.2",
+  "status": "no_station_status",
+  "feeds": [
+   "free_bike_status",
+   "gbfs_versions",
+   "geofencing_zones",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "zeus_yeovil",
+  "name": "Zeus Yeovil",
+  "country": "GB",
+  "versions": "2.2",
+  "status": "no_station_status",
+  "feeds": [
+   "free_bike_status",
+   "gbfs_versions",
+   "geofencing_zones",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "nextbike_gx",
+  "name": "Bike Sharing Glyfada",
+  "country": "GR",
+  "versions": "2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_hours",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153345,
+  "ttl": 60,
+  "n_stations": 8,
+  "eligible": 2,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "nextbike_ma",
+  "name": "BIKE SHARE LANTERNA(Croatia)",
+  "country": "HR",
+  "versions": "2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_hours",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153346,
+  "ttl": 60,
+  "n_stations": 10,
+  "eligible": 0,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "nextbike_gd",
+  "name": "Grad Drni\u0161 (Croatia)",
+  "country": "HR",
+  "versions": "2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_hours",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153344,
+  "ttl": 60,
+  "n_stations": 6,
+  "eligible": 0,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "nextbike_gk",
+  "name": "Grad Kri\u017eevci (Croatia)",
+  "country": "HR",
+  "versions": "2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_hours",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153344,
+  "ttl": 60,
+  "n_stations": 15,
+  "eligible": 13,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "nextbike_gt",
+  "name": "Grad Split (Croatia)",
+  "country": "HR",
+  "versions": "2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_hours",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153345,
+  "ttl": 60,
+  "n_stations": 99,
+  "eligible": 85,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "nextbike_vu",
+  "name": "Grad Vukovar (Croatia)",
+  "country": "HR",
+  "versions": "2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_hours",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153352,
+  "ttl": 60,
+  "n_stations": 2,
+  "eligible": 0,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "nextbike_bc",
+  "name": "Grad \u0160ibenik (Croatia)",
+  "country": "HR",
+  "versions": "2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_hours",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153336,
+  "ttl": 60,
+  "n_stations": 11,
+  "eligible": 10,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "nextbike_hr",
+  "name": "nextbike Croatia",
+  "country": "HR",
+  "versions": "2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_hours",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153345,
+  "ttl": 60,
+  "n_stations": 20,
+  "eligible": 9,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "inurba-budapest",
+  "name": "Bubi 3.0",
+  "country": "HU",
+  "versions": "2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153365,
+  "ttl": 15,
+  "n_stations": 852,
+  "eligible": 852,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "e6cb78c4-5ba5-4414-a2a2-bbf1ed91f76c",
+  "name": "Bleeper Bikes",
+  "country": "IE",
+  "versions": "2.3",
+  "status": "error",
+  "error": "HTTPError: HTTP Error 421: Misdirected Request"
+ },
+ {
+  "system_id": "bird-israel",
+  "name": "Bird Israel",
+  "country": "IL",
+  "versions": "1.1; 2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153392,
+  "ttl": 60,
+  "n_stations": 0,
+  "eligible": 0,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "lime_tel_aviv",
+  "name": "Lime Tel Aviv",
+  "country": "IL",
+  "versions": "2.2",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153393,
+  "ttl": 0,
+  "n_stations": 1827,
+  "eligible": 868,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "bird-florence",
+  "name": "Bird Florence",
+  "country": "IT",
+  "versions": "1.1 ; 2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153392,
+  "ttl": 60,
+  "n_stations": 0,
+  "eligible": 0,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "milan",
+  "name": "Cooltra Milan",
+  "country": "IT",
+  "versions": "3.0",
+  "status": "no_station_status",
+  "feeds": [
+   "geofencing_zones",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "nextbike_fa",
+  "name": "Fa.Mo.Se",
+  "country": "IT",
+  "versions": "2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_hours",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153344,
+  "ttl": 60,
+  "n_stations": 25,
+  "eligible": 20,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "milan-bikemi",
+  "name": "Milan Bikemi",
+  "country": "IT",
+  "versions": "2.3",
+  "status": "ok",
+  "feeds": [
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153365,
+  "ttl": 15,
+  "n_stations": 318,
+  "eligible": 318,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "zeus_anzio",
+  "name": "Zeus Anzio",
+  "country": "IT",
+  "versions": "2.2",
+  "status": "no_station_status",
+  "feeds": [
+   "free_bike_status",
+   "gbfs_versions",
+   "geofencing_zones",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "toyama",
+  "name": "CyclOcity",
+  "country": "JP",
+  "versions": "2.3 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "gbfs_versions",
+   "station_information",
+   "station_status",
+   "system_information",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:03:12.093Z",
+  "ttl": 5,
+  "n_stations": 23,
+  "eligible": 23,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "hellocycling",
+  "name": "HELLO CYCLING",
+  "country": "JP",
+  "versions": "2.3",
+  "status": "ok",
+  "feeds": [
+   "station_information",
+   "station_status",
+   "system_information",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153248,
+  "ttl": 60,
+  "n_stations": 16069,
+  "eligible": 15609,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "liemobil_liechtenstein",
+  "name": "LIEmobil Liechtenstein",
+  "country": "LI",
+  "versions": "2.3 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "gbfs",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:01:00Z",
+  "ttl": 60,
+  "n_stations": 37,
+  "eligible": 37,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "nextbike_lv",
+  "name": "nextbike LV",
+  "country": "LV",
+  "versions": "2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_hours",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153346,
+  "ttl": 60,
+  "n_stations": 44,
+  "eligible": 0,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "MEX",
+  "name": "Ecobici",
+  "country": "MX",
+  "versions": "1.0",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "station_information",
+   "station_status",
+   "system_alerts",
+   "system_information"
+  ],
+  "last_updated": 1798153386,
+  "ttl": 10,
+  "n_stations": 677,
+  "eligible": 0,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "zeus_kuala lumpur",
+  "name": "Zeus Kuala Lumpur",
+  "country": "MY",
+  "versions": "2.2",
+  "status": "no_station_status",
+  "feeds": [
+   "free_bike_status",
+   "gbfs_versions",
+   "geofencing_zones",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "check_amstelveen",
+  "name": "Check Technologies",
+  "country": "NL",
+  "versions": "3.0",
+  "status": "no_station_status",
+  "feeds": [
+   "geofencing_zones",
+   "system_information",
+   "vehicle_status",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "check_delft",
+  "name": "Check Technologies",
+  "country": "NL",
+  "versions": "3.0",
+  "status": "no_station_status",
+  "feeds": [
+   "geofencing_zones",
+   "system_information",
+   "vehicle_status",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "check_diemen",
+  "name": "Check Technologies",
+  "country": "NL",
+  "versions": "3.0",
+  "status": "no_station_status",
+  "feeds": [
+   "geofencing_zones",
+   "system_information",
+   "vehicle_status",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "check_haarlem",
+  "name": "Check Technologies",
+  "country": "NL",
+  "versions": "3.0",
+  "status": "no_station_status",
+  "feeds": [
+   "geofencing_zones",
+   "system_information",
+   "vehicle_status",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "check_leeuwarden",
+  "name": "Check Technologies",
+  "country": "NL",
+  "versions": "3.0",
+  "status": "no_station_status",
+  "feeds": [
+   "geofencing_zones",
+   "system_information",
+   "vehicle_status",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "check_rotterdam",
+  "name": "Check Technologies",
+  "country": "NL",
+  "versions": "3.0",
+  "status": "no_station_status",
+  "feeds": [
+   "geofencing_zones",
+   "system_information",
+   "vehicle_status",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "check_vlaardingen",
+  "name": "Check Technologies",
+  "country": "NL",
+  "versions": "3.0",
+  "status": "no_station_status",
+  "feeds": [
+   "geofencing_zones",
+   "system_information",
+   "vehicle_status",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "check_voorburg",
+  "name": "Check Voorburg",
+  "country": "NL",
+  "versions": "3.0",
+  "status": "no_station_status",
+  "feeds": [
+   "geofencing_zones",
+   "system_information",
+   "vehicle_status",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "donkey_den_haag",
+  "name": "Donkey Republic Den Haag",
+  "country": "NL",
+  "versions": "1.0 ; 2.3 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "gbfs_versions",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:03:04Z",
+  "ttl": 60,
+  "n_stations": 702,
+  "eligible": 702,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "donkey_katwijk",
+  "name": "Donkey Republic Katwijk",
+  "country": "NL",
+  "versions": "1.0 ; 2.3 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "gbfs_versions",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:03:11Z",
+  "ttl": 60,
+  "n_stations": 409,
+  "eligible": 409,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "donkey_rt",
+  "name": "Donkey Republic Rotterdam",
+  "country": "NL",
+  "versions": "1.0 ; 2.3 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "gbfs_versions",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:03:02Z",
+  "ttl": 60,
+  "n_stations": 0,
+  "eligible": 0,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "donkey_utrechtse_heuvelrug",
+  "name": "Donkey Republic Utrechtse Heuvelrug",
+  "country": "NL",
+  "versions": "1.0 ; 2.3 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "gbfs_versions",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:03:08Z",
+  "ttl": 60,
+  "n_stations": 0,
+  "eligible": 0,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "cooltra_breda",
+  "name": "Felyx Breda",
+  "country": "NL",
+  "versions": "3.0",
+  "status": "error",
+  "error": "HTTPError: HTTP Error 410: Gone"
+ },
+ {
+  "system_id": "cooltra_eindhoven",
+  "name": "Felyx Eindhoven",
+  "country": "NL",
+  "versions": "3.0",
+  "status": "no_station_status",
+  "feeds": [
+   "geofencing_zones",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "cooltra_haarlem",
+  "name": "Felyx Haarlem",
+  "country": "NL",
+  "versions": "3.0",
+  "status": "no_station_status",
+  "feeds": [
+   "geofencing_zones",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "cooltra_the_hague",
+  "name": "Felyx The Hague",
+  "country": "NL",
+  "versions": "3.0",
+  "status": "no_station_status",
+  "feeds": [
+   "geofencing_zones",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "goabout",
+  "name": "GoAbout",
+  "country": "NL",
+  "versions": "2.0",
+  "status": "ok",
+  "feeds": [
+   "station_information",
+   "station_status",
+   "system_information"
+  ],
+  "last_updated": 1798153403,
+  "ttl": 60,
+  "n_stations": 44,
+  "eligible": 0,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "boltsarpsborg",
+  "name": "Bolt Arpsborg",
+  "country": "NO",
+  "versions": "2.3 ; 3.0",
+  "status": "no_station_status",
+  "feeds": [
+   "geofencing_zones",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "boltfredrikstad",
+  "name": "Bolt Fredrikstad",
+  "country": "NO",
+  "versions": "2.3 ; 3.0",
+  "status": "no_station_status",
+  "feeds": [
+   "geofencing_zones",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "boltkristiansand",
+  "name": "Bolt Kristiansand",
+  "country": "NO",
+  "versions": "2.3 ; 3.0",
+  "status": "error",
+  "error": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "system_id": "boltoslo",
+  "name": "Bolt Oslo",
+  "country": "NO",
+  "versions": "2.3 ; 3.0",
+  "status": "no_station_status",
+  "feeds": [
+   "geofencing_zones",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "dott-melhus",
+  "name": "Dott Melhus",
+  "country": "NO",
+  "versions": "2.3",
+  "status": "error",
+  "error": "HTTPError: HTTP Error 403: Forbidden"
+ },
+ {
+  "system_id": "dott-stj\u00f8rdal",
+  "name": "Dott Stj\u00f8rdal",
+  "country": "NO",
+  "versions": "2.3",
+  "status": "error",
+  "error": "UnicodeEncodeError: 'ascii' codec can't encode character '\\xf8' in position 18: ordinal not in range(128)"
+ },
+ {
+  "system_id": "getaround_alesund",
+  "name": "Getaround Alesund",
+  "country": "NO",
+  "versions": "3.0",
+  "status": "no_station_status",
+  "feeds": [
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "getaround_asker",
+  "name": "Getaround Asker",
+  "country": "NO",
+  "versions": "3.0",
+  "status": "no_station_status",
+  "feeds": [
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "getaround_bodo",
+  "name": "Getaround Bodo",
+  "country": "NO",
+  "versions": "3.0",
+  "status": "no_station_status",
+  "feeds": [
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "getaround_fredrikstad",
+  "name": "Getaround Fredrikstad",
+  "country": "NO",
+  "versions": "3.0",
+  "status": "no_station_status",
+  "feeds": [
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "getaround_kirkenes",
+  "name": "Getaround Kirkenes",
+  "country": "NO",
+  "versions": "3.0",
+  "status": "no_station_status",
+  "feeds": [
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "getaround_lillehammer",
+  "name": "Getaround Lillehammer",
+  "country": "NO",
+  "versions": "3.0",
+  "status": "no_station_status",
+  "feeds": [
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "getaround_molde",
+  "name": "Getaround Molde",
+  "country": "NO",
+  "versions": "3.0",
+  "status": "no_station_status",
+  "feeds": [
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "getaround_nesodden",
+  "name": "Getaround Nesodden",
+  "country": "NO",
+  "versions": "3.0",
+  "status": "no_station_status",
+  "feeds": [
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "getaround_sandefjord",
+  "name": "Getaround Sandefjord",
+  "country": "NO",
+  "versions": "3.0",
+  "status": "no_station_status",
+  "feeds": [
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "getaround_skien",
+  "name": "Getaround Skien",
+  "country": "NO",
+  "versions": "3.0",
+  "status": "no_station_status",
+  "feeds": [
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "getaround_strommen",
+  "name": "Getaround Strommen",
+  "country": "NO",
+  "versions": "3.0",
+  "status": "no_station_status",
+  "feeds": [
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "getaround_trondheim",
+  "name": "Getaround Trondheim",
+  "country": "NO",
+  "versions": "3.0",
+  "status": "no_station_status",
+  "feeds": [
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "kolumbusbysykkel",
+  "name": "Kolumbus Bysykkel",
+  "country": "NO",
+  "versions": "3.0",
+  "status": "ok",
+  "feeds": [
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:03:14Z",
+  "ttl": 10,
+  "n_stations": 262,
+  "eligible": 245,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "rydeasker",
+  "name": "Ryde Asker",
+  "country": "NO",
+  "versions": "2.3 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:03:21Z",
+  "ttl": 15,
+  "n_stations": 23,
+  "eligible": 23,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "rydebodo",
+  "name": "Ryde Bodo",
+  "country": "NO",
+  "versions": "2.3 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:03:20Z",
+  "ttl": 15,
+  "n_stations": 3,
+  "eligible": 3,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "rydelillestrom",
+  "name": "Ryde Lillestrom",
+  "country": "NO",
+  "versions": "2.3 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:03:21Z",
+  "ttl": 15,
+  "n_stations": 0,
+  "eligible": 0,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "rydeporsgrunn",
+  "name": "Ryde Porsgrunn",
+  "country": "NO",
+  "versions": "2.3 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:03:21Z",
+  "ttl": 15,
+  "n_stations": 1,
+  "eligible": 1,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "rydeskien",
+  "name": "Ryde Skien",
+  "country": "NO",
+  "versions": "2.3 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:03:21Z",
+  "ttl": 15,
+  "n_stations": 2,
+  "eligible": 2,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "rydetrondheim",
+  "name": "Ryde Trondheim",
+  "country": "NO",
+  "versions": "2.3 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:03:21Z",
+  "ttl": 15,
+  "n_stations": 114,
+  "eligible": 114,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "trondheimbysykkel",
+  "name": "Trondheim Bysykkel",
+  "country": "NO",
+  "versions": "2.3",
+  "status": "ok",
+  "feeds": [
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153395,
+  "ttl": 15,
+  "n_stations": 75,
+  "eligible": 75,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "voibergen",
+  "name": "Voi Bergen",
+  "country": "NO",
+  "versions": "3.0",
+  "status": "error",
+  "error": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "system_id": "voilillestrom",
+  "name": "Voi Lillestrom",
+  "country": "NO",
+  "versions": "3.0",
+  "status": "ok",
+  "feeds": [
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_alerts",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:02:56Z",
+  "ttl": 30,
+  "n_stations": 45,
+  "eligible": 0,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "voistavanger",
+  "name": "Voi Stavanger",
+  "country": "NO",
+  "versions": "3.0",
+  "status": "ok",
+  "feeds": [
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_alerts",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:03:15Z",
+  "ttl": 30,
+  "n_stations": 770,
+  "eligible": 0,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "flamingo_auckland",
+  "name": "Flamingo Auckland",
+  "country": "NZ",
+  "versions": "2.3 ; 3.1",
+  "status": "ok",
+  "feeds": [
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_alerts",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:03:29+00:00",
+  "ttl": 60,
+  "n_stations": 132,
+  "eligible": 67,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "flamingo_palmerston_north",
+  "name": "Flamingo Palmerston North",
+  "country": "NZ",
+  "versions": "2.3 ; 3.1",
+  "status": "ok",
+  "feeds": [
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_alerts",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:03:29+00:00",
+  "ttl": 60,
+  "n_stations": 53,
+  "eligible": 16,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "flamingo_waimakariri",
+  "name": "Flamingo Waimakariri",
+  "country": "NZ",
+  "versions": "2.3 ; 3.1",
+  "status": "ok",
+  "feeds": [
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_alerts",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:03:32+00:00",
+  "ttl": 60,
+  "n_stations": 6,
+  "eligible": 5,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "jolt_new_plymouth",
+  "name": "JOLT New Plymouth",
+  "country": "NZ",
+  "versions": "2.3",
+  "status": "no_station_status",
+  "feeds": [
+   "free_bike_status",
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "system_hours",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "nextbike_cw",
+  "name": "Che\u0142mski Rower",
+  "country": "PL",
+  "versions": "2.3",
+  "status": "error",
+  "error": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "system_id": "nextbike_gp",
+  "name": "GRM Grodzisk Poland",
+  "country": "PL",
+  "versions": "2.3",
+  "status": "error",
+  "error": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "system_id": "nextbike_ps",
+  "name": "Koszali\u0144ski Rower Miejski Poland",
+  "country": "PL",
+  "versions": "2.3",
+  "status": "error",
+  "error": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "system_id": "inurba-gdansk",
+  "name": "MEVO",
+  "country": "PL",
+  "versions": "2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153395,
+  "ttl": 15,
+  "n_stations": 892,
+  "eligible": 892,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "nextbike_pi",
+  "name": "Piaseczy\u0144ski Rower Miejski",
+  "country": "PL",
+  "versions": "2.3",
+  "status": "error",
+  "error": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "system_id": "nextbike_pg",
+  "name": "System Roweru Gminnego",
+  "country": "PL",
+  "versions": "2.3",
+  "status": "error",
+  "error": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "system_id": "nextbike_tr",
+  "name": "Toru\u0144ski Rower Miejski",
+  "country": "PL",
+  "versions": "2.3",
+  "status": "error",
+  "error": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "system_id": "nextbike_fp",
+  "name": "Wolszty\u0144ski Rower Miejski",
+  "country": "PL",
+  "versions": "2.3",
+  "status": "error",
+  "error": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "system_id": "nextbike_pm",
+  "name": "Zielonog\u00f3rski Rower Miejski",
+  "country": "PL",
+  "versions": "2.3",
+  "status": "error",
+  "error": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "system_id": "bird-braga",
+  "name": "Bird Braga",
+  "country": "PT",
+  "versions": "1.1 ; 2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153413,
+  "ttl": 60,
+  "n_stations": 0,
+  "eligible": 0,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "bird-matosinhos",
+  "name": "Bird Matosinhos",
+  "country": "PT",
+  "versions": "1.1 ; 2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153413,
+  "ttl": 60,
+  "n_stations": 186,
+  "eligible": 186,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "nextbike_bx",
+  "name": "TubaBike (Barcelos)",
+  "country": "PT",
+  "versions": "2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_hours",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153400,
+  "ttl": 60,
+  "n_stations": 41,
+  "eligible": 41,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "nextbike_bv",
+  "name": "Buzau VeloCity",
+  "country": "RO",
+  "versions": "2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_hours",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153400,
+  "ttl": 60,
+  "n_stations": 47,
+  "eligible": 0,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "moinesti",
+  "name": "Moinesti",
+  "country": "RO",
+  "versions": "1.1 ; 2.3 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:03:36Z",
+  "ttl": 25,
+  "n_stations": 8,
+  "eligible": 1,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "nextbike_rw",
+  "name": "Slobozia Bike City",
+  "country": "RO",
+  "versions": "2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_hours",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153414,
+  "ttl": 60,
+  "n_stations": 29,
+  "eligible": 2,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "santana_bikecity",
+  "name": "Velo S\u00e2ntana",
+  "country": "RO",
+  "versions": "1.1 ; 2.3 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:03:37Z",
+  "ttl": 7,
+  "n_stations": 8,
+  "eligible": 1,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "dott-riyadh",
+  "name": "Dott Riyadh",
+  "country": "SA",
+  "versions": "2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153416,
+  "ttl": 0,
+  "n_stations": 10,
+  "eligible": 10,
+  "arith_diff": 10,
+  "flip": 10,
+  "examples": [
+   {
+    "station_id": "b9841be9-91cb-4834-aea4-f477acc842bc",
+    "name": "BLVD City - DOP9",
+    "is_virtual_station": true,
+    "total": 0,
+    "type_sum": 6,
+    "types": [
+     {
+      "count": 5,
+      "vehicle_type_id": "dott_scooter"
+     },
+     {
+      "count": 1,
+      "vehicle_type_id": "dott_bicycle"
+     }
+    ],
+    "last_reported": 1798120059
+   },
+   {
+    "station_id": "9cc9e3e8-2dd2-48e8-aa85-49d2dfd8935c",
+    "name": "BLVD City - DOP22",
+    "is_virtual_station": true,
+    "total": 0,
+    "type_sum": 6,
+    "types": [
+     {
+      "count": 5,
+      "vehicle_type_id": "dott_scooter"
+     },
+     {
+      "count": 1,
+      "vehicle_type_id": "dott_bicycle"
+     }
+    ],
+    "last_reported": 1798151358
+   },
+   {
+    "station_id": "b98995a1-3deb-4bbd-820e-8d693d3cedd8",
+    "name": "BLVD City - DOP23",
+    "is_virtual_station": true,
+    "total": 0,
+    "type_sum": 6,
+    "types": [
+     {
+      "count": 5,
+      "vehicle_type_id": "dott_scooter"
+     },
+     {
+      "count": 1,
+      "vehicle_type_id": "dott_bicycle"
+     }
+    ],
+    "last_reported": 1798145391
+   }
+  ]
+ },
+ {
+  "system_id": "donkey_baastad",
+  "name": "Donkey Republic B\u00e5stad",
+  "country": "SE",
+  "versions": "1.0 ; 2.3 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "gbfs_versions",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:03:33Z",
+  "ttl": 60,
+  "n_stations": 0,
+  "eligible": 0,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "donkey_aengelholm",
+  "name": "Donkey Republic \u00c4ngelholm",
+  "country": "SE",
+  "versions": "1.0 ; 2.3 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "gbfs_versions",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:03:33Z",
+  "ttl": 60,
+  "n_stations": 0,
+  "eligible": 0,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "lund",
+  "name": "Lundahoj",
+  "country": "SE",
+  "versions": "2.3 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "gbfs_versions",
+   "station_information",
+   "station_status",
+   "system_information",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T22:57:07.48Z",
+  "ttl": 5,
+  "n_stations": 25,
+  "eligible": 24,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "zeus_falun",
+  "name": "Zeus Falun",
+  "country": "SE",
+  "versions": "2.2",
+  "status": "no_station_status",
+  "feeds": [
+   "free_bike_status",
+   "gbfs_versions",
+   "geofencing_zones",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_types"
+  ]
+ },
+ {
+  "system_id": "ljubljana",
+  "name": "BicikeLJ",
+  "country": "SI",
+  "versions": "2.3 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "gbfs_versions",
+   "station_information",
+   "station_status",
+   "system_information",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:03:15.819Z",
+  "ttl": 5,
+  "n_stations": 88,
+  "eligible": 88,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "nextbike_ce",
+  "name": "Nomago Bikes - GO2GO",
+  "country": "SI",
+  "versions": "2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_hours",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153402,
+  "ttl": 60,
+  "n_stations": 25,
+  "eligible": 16,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "nextbike_cx",
+  "name": "Nomago Bikes - SLOVENIA",
+  "country": "SI",
+  "versions": "2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_hours",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153403,
+  "ttl": 60,
+  "n_stations": 11,
+  "eligible": 0,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "nextbike_zu",
+  "name": "Bajk Trnavskej \u017eupy",
+  "country": "SK",
+  "versions": "2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_hours",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153418,
+  "ttl": 60,
+  "n_stations": 68,
+  "eligible": 47,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "nextbike_av",
+  "name": "Senica bajk",
+  "country": "SK",
+  "versions": "2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_hours",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153397,
+  "ttl": 60,
+  "n_stations": 26,
+  "eligible": 0,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "66",
+  "name": "3electra",
+  "country": "UA",
+  "versions": "2.2 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "gbfs",
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:03:42.911Z",
+  "ttl": 0,
+  "n_stations": 0,
+  "eligible": 0,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "bike_chattanooga",
+  "name": "Bike Chattanooga",
+  "country": "US",
+  "versions": "1.1 ; 2.3 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:03:42Z",
+  "ttl": 18,
+  "n_stations": 43,
+  "eligible": 43,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "go_biki",
+  "name": "Biki",
+  "country": "US",
+  "versions": "1.1 ; 2.3 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:03:42Z",
+  "ttl": 6,
+  "n_stations": 133,
+  "eligible": 133,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "bird-cleveland",
+  "name": "Bird Cleveland",
+  "country": "US",
+  "versions": "1.1 ; 2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153422,
+  "ttl": 60,
+  "n_stations": 0,
+  "eligible": 0,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "bird-dallas",
+  "name": "Bird Dallas",
+  "country": "US",
+  "versions": "1.1 ; 2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153421,
+  "ttl": 60,
+  "n_stations": 0,
+  "eligible": 0,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "bird-durham",
+  "name": "Bird Durham",
+  "country": "US",
+  "versions": "1.1 ; 2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153422,
+  "ttl": 60,
+  "n_stations": 0,
+  "eligible": 0,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "bird-greensboro",
+  "name": "Bird Greensboro",
+  "country": "US",
+  "versions": "1.1 ; 2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153424,
+  "ttl": 60,
+  "n_stations": 0,
+  "eligible": 0,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "bird-lexington",
+  "name": "Bird Lexington",
+  "country": "US",
+  "versions": "1.1 ; 2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153425,
+  "ttl": 60,
+  "n_stations": 0,
+  "eligible": 0,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "bird-miami",
+  "name": "Bird Miami",
+  "country": "US",
+  "versions": "1.1 ; 2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153426,
+  "ttl": 60,
+  "n_stations": 0,
+  "eligible": 0,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "bird-new-york",
+  "name": "Bird New York",
+  "country": "US",
+  "versions": "1.1 ; 2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153426,
+  "ttl": 60,
+  "n_stations": 0,
+  "eligible": 0,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "bird-portland",
+  "name": "Bird Portland",
+  "country": "US",
+  "versions": "1.1 ; 2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153426,
+  "ttl": 60,
+  "n_stations": 0,
+  "eligible": 0,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "bird-seattle-washington",
+  "name": "Bird Seattle Washington",
+  "country": "US",
+  "versions": "1.1 ; 2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153427,
+  "ttl": 60,
+  "n_stations": 0,
+  "eligible": 0,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "bird-washington-dc",
+  "name": "Bird Washington DC",
+  "country": "US",
+  "versions": "1.1 ; 2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153428,
+  "ttl": 60,
+  "n_stations": 0,
+  "eligible": 0,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "BoltEU_Austin",
+  "name": "Bolt Technology O\u00dc",
+  "country": "US",
+  "versions": "1.0 ; 2.3 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "vehicle_status",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:03:48Z",
+  "ttl": 0,
+  "n_stations": 1,
+  "eligible": 0,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "bcycle_broward",
+  "name": "Broward B-cycle",
+  "country": "US",
+  "versions": "1.1",
+  "status": "error",
+  "error": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "system_id": "austin",
+  "name": "CapMetro",
+  "country": "US",
+  "versions": "1.1 ; 2.3 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:03:48Z",
+  "ttl": 29,
+  "n_stations": 92,
+  "eligible": 92,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "bcycle_clemson",
+  "name": "Clemson BikeShare",
+  "country": "US",
+  "versions": "1.1",
+  "status": "ok",
+  "feeds": [
+   "gbfs",
+   "gbfs_versions",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions"
+  ],
+  "last_updated": 1798153429,
+  "ttl": 0,
+  "n_stations": 12,
+  "eligible": 0,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "lyft_chi",
+  "name": "Divvy",
+  "country": "US",
+  "versions": "1.1 ; 2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "gbfs",
+   "gbfs_versions",
+   "station_information",
+   "station_status",
+   "system_alerts",
+   "system_calendar",
+   "system_hours",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153366,
+  "ttl": 60,
+  "n_stations": 2096,
+  "eligible": 2083,
+  "arith_diff": 286,
+  "flip": 11,
+  "examples": [
+   {
+    "station_id": "1799277526470631980",
+    "name": "Lincoln Ave & Byron St",
+    "is_virtual_station": null,
+    "total": 0,
+    "type_sum": 1,
+    "types": [
+     {
+      "vehicle_type_id": "1",
+      "count": 0
+     },
+     {
+      "vehicle_type_id": "2",
+      "count": 0
+     },
+     {
+      "vehicle_type_id": "3",
+      "count": 1
+     }
+    ],
+    "last_reported": 1798153302
+   },
+   {
+    "station_id": "2116172334493307456",
+    "name": "Green St & Chicago Ave",
+    "is_virtual_station": null,
+    "total": 0,
+    "type_sum": 5,
+    "types": [
+     {
+      "vehicle_type_id": "1",
+      "count": 0
+     },
+     {
+      "vehicle_type_id": "2",
+      "count": 0
+     },
+     {
+      "vehicle_type_id": "3",
+      "count": 5
+     }
+    ],
+    "last_reported": 1798153330
+   },
+   {
+    "station_id": "2170720668030248368",
+    "name": "Milwaukee Ave & Wolfram St",
+    "is_virtual_station": null,
+    "total": 0,
+    "type_sum": 2,
+    "types": [
+     {
+      "vehicle_type_id": "1",
+      "count": 0
+     },
+     {
+      "vehicle_type_id": "2",
+      "count": 0
+     },
+     {
+      "vehicle_type_id": "3",
+      "count": 2
+     }
+    ],
+    "last_reported": 1798153242
+   }
+  ]
+ },
+ {
+  "system_id": "bcycle_memphis",
+  "name": "Explore Bike Share",
+  "country": "US",
+  "versions": "1.1",
+  "status": "ok",
+  "feeds": [
+   "gbfs",
+   "gbfs_versions",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions"
+  ],
+  "last_updated": 1798153432,
+  "ttl": 0,
+  "n_stations": 33,
+  "eligible": 0,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "bcycle_greenbikeslc",
+  "name": "GREENbike",
+  "country": "US",
+  "versions": "1.1",
+  "status": "ok",
+  "feeds": [
+   "gbfs",
+   "gbfs_versions",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions"
+  ],
+  "last_updated": 1798153431,
+  "ttl": 0,
+  "n_stations": 71,
+  "eligible": 0,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "bike_share_hawaii",
+  "name": "HIBike",
+  "country": "US",
+  "versions": "1.1 ; 2.3 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:03:52Z",
+  "ttl": 6,
+  "n_stations": 23,
+  "eligible": 23,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "miamiunderline",
+  "name": "Inter Bike",
+  "country": "US",
+  "versions": "1.1 ; 2.3 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:03:52Z",
+  "ttl": 20,
+  "n_stations": 7,
+  "eligible": 7,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "lime_atlanta",
+  "name": "Lime Atlanta",
+  "country": "US",
+  "versions": "2.2",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153432,
+  "ttl": 0,
+  "n_stations": 681,
+  "eligible": 265,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "lime_cleveland",
+  "name": "Lime Cleveland",
+  "country": "US",
+  "versions": "2.2",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153432,
+  "ttl": 0,
+  "n_stations": 227,
+  "eligible": 0,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "lime_detroit",
+  "name": "Lime Detroit",
+  "country": "US",
+  "versions": "2.2",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153432,
+  "ttl": 0,
+  "n_stations": 167,
+  "eligible": 16,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "lime_louisville",
+  "name": "Lime Louisville",
+  "country": "US",
+  "versions": "2.2",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153434,
+  "ttl": 0,
+  "n_stations": 257,
+  "eligible": 64,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "lime_portland",
+  "name": "Lime Portland",
+  "country": "US",
+  "versions": "2.2",
+  "status": "error",
+  "error": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "system_id": "lime_seattle",
+  "name": "Lime Seattle",
+  "country": "US",
+  "versions": "1.0 ; 2.2",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153434,
+  "ttl": 0,
+  "n_stations": 653,
+  "eligible": 323,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "lyft_dca",
+  "name": "Lyft",
+  "country": "US",
+  "versions": "2.3",
+  "status": "ok",
+  "feeds": [
+   "free_bike_status",
+   "gbfs",
+   "gbfs_versions",
+   "station_information",
+   "station_status",
+   "system_alerts",
+   "system_calendar",
+   "system_hours",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": 1798153379,
+  "ttl": 60,
+  "n_stations": 0,
+  "eligible": 0,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ },
+ {
+  "system_id": "bcycle_madison",
+  "name": "Madison B-cycle",
+  "country": "US",
+  "versions": "1.1",
+  "status": "ok",
+  "feeds": [
+   "gbfs",
+   "gbfs_versions",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions"
+  ],
+  "last_updated": 1798153435,
+  "ttl": 0,
+  "n_stations": 111,
+  "eligible": 0,
+  "arith_diff": 0,
+  "flip": 0,
+  "examples": []
+ }
+]

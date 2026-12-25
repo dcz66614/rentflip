@@ -1,0 +1,7 @@
+{
+ "n": 65,
+ "agree": 65,
+ "wilson_upper_disagree_pct": 5.58,
+ "tests": 98,
+ "text": "65 stratified cases (15 Dott flip / 15 other flip / 15 consistent / 10 arith-no-flip / 10 excluded, seed 9001) read per-case with independent notes in data/audit_notes.json; 65/65 agreed with classifier (Wilson 95% upper bound on disagreement 5.58%, single annotator). Audit notes: bicimad arith diffs reconcile exactly via non-spec geofenced_count; Divvy totals are bicycle-only; several Paris Dott stations report exactly 3 bicycles."
+}

@@ -1,0 +1,170 @@
+\documentclass[11pt]{article}
+\usepackage[margin=2.4cm]{geometry}\usepackage{booktabs}\usepackage{graphicx}
+\usepackage{hyperref}\usepackage[T1]{fontenc}
+\title{RentFlip: when a GBFS feed disagrees with itself\\about whether anything is available to rent}
+\author{P090 RentFlip}\date{24 December 2026 (R2 revision 25 December 2026)}
+\begin{document}\maketitle
+\begin{abstract}
+GBFS station\_status carries two counts of the same thing: a headline total
+and a per-vehicle-type breakdown whose counts SHOULD sum to it. We ask the
+boolean question a rider-facing app must answer---is there a vehicle here?---of
+both fields, across a two-snapshot census of all 1,291 systems in
+MobilityData's catalogue. Of 147,901 eligible stations in advancing systems,
+31,948 (21.60\%) persistently gave opposite boolean answers in both
+snapshots. The phenomenon is real but extremely concentrated: excluding the
+largest operator family (Dott) the rate falls to 0.120\%, and excluding Dott
+and Clem as well to 0.011\% (13 stations). A further 536 stations
+had an arithmetic difference that did not flip the boolean. This is a
+SHOULD-level inconsistency that the canonical validator does not check; we
+make no claim that any rider was misled.
+\end{abstract}
+\section{Introduction}
+The General Bikeshare Feed Specification (GBFS) is the open standard through
+which shared-mobility operators publish real-time availability
+\cite{gbfs}. In \texttt{station\_status}, \texttt{num\_bikes\_available}
+(v2.x) / \texttt{num\_vehicles\_available} (v3.0) counts functional vehicles
+physically at the station, and \texttt{vehicle\_types\_available} breaks the
+same quantity down by type; both v2.3 and v3.0 state the per-type counts
+SHOULD add up to the total \cite{gbfs23,gbfs30}. Google's micromobility
+partner definitions strengthen this to ``must add up'' for its partners
+\cite{google}. The canonical MobilityData validator does not check the sum:
+issue \#156, open since 13 November 2023, records that ``the validator cannot
+validate whether the total value equals the sum of counts'' \cite{validator156}.
+Prior feed-quality audits measure static capacity and geography defects
+\cite{fosse,toolkit}; none we found measures this arithmetic relation, let
+alone its boolean consequence. Our increment is measurement: the boolean
+flip as the unit, persistence across two snapshots, and a full-catalogue
+census with operator-family decomposition.
+\section{Method}
+Frame: MobilityData \texttt{systems.csv} (1,291 systems, fetched
+24 December 2026). We attempted every usable auto-discovery URL twice
+(concurrency $\le$12, 12\,s timeout, one retry); snapshots completed at
+2026-12-24T23:25:10Z and 2026-12-24T23:42:36Z UTC, 17 minutes apart---late Christmas Eve in the
+European region where most flipping operators sit, which may depress
+activity and is a stated limitation. T0 fetched OK for 849 systems
+(328 had no \texttt{station\_status}, 114 errored); T1 for 850.
+A station is eligible when installed and renting, the total is a
+non-negative integer, and the per-type list is present with non-negative
+integer counts. A \emph{flip} is
+$(\mathrm{total}>0)\ne(\mathrm{type\_sum}>0)$; a \emph{persistent flip}
+flips in both snapshots in a system whose feed timestamp advanced. Strict
+headline excludes stations whose \texttt{last\_reported} is at epoch or
+$>$7 days stale, and stations with vehicle types unresolvable in the
+system's \texttt{vehicle\_types} feed; each exclusion is added back
+orthogonally as a sensitivity, evaluated over all advancing systems (not
+only systems with strict-eligible stations). Census stations are classified
+by the same \texttt{core.py} the shipped CLI uses. This is a census of the
+frame, not a sample, so no sampling confidence interval is claimed;
+cluster standard errors below are descriptive dispersion only. The
+specification, pilot and gates were frozen before the census
+(SPEC\_FREEZE.md): a 400-system stride pilot reproduced a 970/970-station
+flip system and found flips in four operator families; the census would
+have been archived NO-GO had fewer than three families shown persistent
+flips.
+\section{Results}
+833 systems were fetched OK in both snapshots with advancing timestamps,
+512 of them with strict-eligible stations in both, covering 147,901
+stations eligible in both. Headline persistent flip rate:
+31,948/147,901 = 21.60\%. Descriptive dispersion: system-cluster SE
+7.80\%, operator-family-cluster SE 17.82\%---the family figure is the
+honest one, since 51 Dott cities share one backend pattern and are not
+independent clusters. Flips numbered 31,979 at T0 and 31,968 at T1;
+536 stations at T1 differed arithmetically without flipping the
+boolean---the distinction this study exists to draw. Direction was
+overwhelmingly total-zero/type-positive (31,947 vs 1); the single
+reverse-direction flip is station \texttt{st\_d0lkt9smemg60qg04jog} (Linars - 4 routes) in
+\texttt{velo\_modalis\_angouleme} (Fifteen), total 1 against type sum 0
+in both snapshots. 56 of 512 advancing eligible systems
+(10.94\%) had at least one persistent flip, across families PBSC (1), Clem (2), Dott (51), Lyft (1), Fifteen (1).
+\begin{table}[h]\centering\small
+\caption{Persistent flips by operator family (all five families with flips).}
+\begin{tabular}{lrrr}\toprule family & denom & flips & rate\\\midrule
+Dott & 32,138 & 31,809 & 98.98\% \\
+Clem & 485 & 126 & 25.98\% \\
+Lyft & 5,139 & 10 & 0.19\% \\
+PBSC & 6,165 & 2 & 0.03\% \\
+Fifteen & 1,734 & 1 & 0.06\% \\\bottomrule\end{tabular}\end{table}
+\begin{table}[h]\centering\small
+\caption{Persistent flips by station kind and by GBFS version.}
+\begin{tabular}{lrrr}\toprule kind & denom & flips & rate\\\midrule
+unknown & 31,856 & 136 & 0.43\% \\
+physical & 18,654 & 3 & 0.02\% \\
+virtual & 97,391 & 31,809 & 32.66\% \\\midrule version & denom & flips & rate\\\midrule
+2.1 & 14 & 0 & 0.00\% \\
+2.2 & 12,115 & 0 & 0.00\% \\
+2.3 & 107,069 & 31,819 & 29.72\% \\
+3.0 & 28,569 & 129 & 0.45\% \\
+3.1 & 134 & 0 & 0.00\% \\\bottomrule\end{tabular}\end{table}
+\begin{figure}[h]\centering\includegraphics[width=0.78\textwidth]{../figures/fig_family.pdf}
+\caption{Flip rate by family; the headline is one operator's systematic
+pattern plus a long tail.}\end{figure}
+Concentration is the story. The largest family (Dott) contributes the
+overwhelming majority of flips, at near-total rates within its own eligible
+stations: its feeds report a headline total of zero while per-type counts
+(bicycles and scooters) are positive---contrary to the specification's
+``vehicles of any type''. Excluding it, 139 flips remain among 115,763
+stations (0.120\%); excluding Clem as well, 13 flips remain among
+115,278 stations (0.011\%): Lyft 10, PBSC (bicimad) 2, Fifteen 1, the
+last being the reverse-direction station above. Form factors at flip
+stations: bicycle 25,418, car 126, scooter 12,345. Sensitivities (orthogonal, all advancing systems):
+add stale 25.99\% (43,545/167,522); add unresolved 21.60\% (31,948/147,915); absent flags eligible
+21.60\% (31,948/147,901). Add-stale is a large move, not a small one: stale stations
+flip at a high rate, although excluding Dott the same variant is
+0.116\%. Missing data: system-level Manski bounds for the share of
+potential systems with at least one persistent flip are 5.81\%--19.40\%, counting
+all 114 fetch-error systems in the unknown mass (131 unknown
+of 964 potential systems). Station-level fetch-failure bounds are not
+identified, because failed systems' station counts are unknown; the
+narrower station interval 21.01\%--23.75\% is only a non-advancing-attrition
+bound and says nothing about fetch failures. Manual audit: 65 stratified cases (15 Dott flip / 15 other flip / 15 consistent / 10 arith-no-flip / 10 excluded, seed 9001) read per-case with independent notes in data/audit\_notes.json; 65/65 agreed with classifier (Wilson 95\% upper bound on disagreement 5.58\%, single annotator). Audit notes: bicimad arith diffs reconcile exactly via non-spec geofenced\_count; Divvy totals are bicycle-only; several Paris Dott stations report exactly 3 bicycles.
+\section{Tool}
+\texttt{rent-flip} checks one feed (discovery URL or local
+\texttt{station\_status} JSON) and exits 1 iff a flip is present, 2 on
+fetch/parse failure. It never executes feed content. 98 unit tests
+cover v2/v3 fields, flag encodings, stale/unresolved exclusions, CLI exit
+codes, and the census analysis itself (sensitivity add-back of whole
+systems, Manski bounds, family unification).
+\section{Limitations}
+Two snapshots minutes apart establish persistence, not duration; a 48-hour
+follow-up would measure lifetime. The snapshots were taken late on
+Christmas Eve (23:25--23:42 UTC), when European systems---where Dott, Clem,
+bicimad and Fifteen sit---are at low activity; empty-station rates and
+feed-maintenance states may differ from a weekday. The frame is
+MobilityData's catalogue, not all GBFS feeds; 114 systems errored at T0
+and 328 publish no station feed, so the denominator is reachable
+systems publishing \texttt{station\_status}---of whose eligible stations
+65.8\% are virtual stations, contributing 99.6\% of persistent
+flips (confirmed physical stations flip 3 times). Operator family
+is inferred from name/host. Census records are a reduced form of the raw
+feeds: absent and explicit-null flags are indistinguishable, the headline
+total is the single value retained at collection, and a vehicle type counts
+as resolved iff a form factor was found for it. We do not observe any app's
+rendering choice, so rider impact is unmeasured. SHOULD is not MUST: except
+for Google partners, no rule is violated. Single annotator for the audit.
+\section{Conclusion}
+A GBFS feed can simultaneously say ``nothing here'' and ``vehicles here'',
+persistently, at catalogue scale---but almost entirely because one operator
+family publishes a zero total against positive bicycle and scooter
+breakdowns. Outside that family the boolean flip is rare (0.120\%, and
+0.011\% outside Dott and Clem) yet present in multiple independent
+implementations, which is exactly the residue a sum check in the validator
+(issue \#156) would catch.
+{\small\begin{thebibliography}{9}
+\bibitem{gbfs} MobilityData, General Bikeshare Feed Specification,
+\url{https://github.com/MobilityData/gbfs} (read 2026-12-24).
+\bibitem{gbfs23} GBFS v2.3 specification, station\_status,
+\url{https://github.com/MobilityData/gbfs/blob/v2.3/gbfs.md} (read 2026-12-24).
+\bibitem{gbfs30} GBFS v3.0 specification, station\_status,
+\url{https://github.com/MobilityData/gbfs/blob/v3.0/gbfs.md} (read 2026-12-24).
+\bibitem{google} Google, GBFS Definitions (Micromobility),
+\url{https://developers.google.com/micromobility/reference/gbfs-definitions}
+(read 2026-12-24).
+\bibitem{validator156} MobilityData gbfs-validator issue \#156, Totals equal
+sums validation, \url{https://github.com/MobilityData/gbfs-validator/issues/156}
+(read 2026-12-24).
+\bibitem{fosse} Foss\'e \& Pallares, gbfs-audit-catalogue,
+\url{https://github.com/cycling-data-lab/gbfs-audit-catalogue} (see NOVELTY\_REVIEW.md; read 2026-12-24).
+\bibitem{toolkit} gbfs-toolkit 2.1.0, \url{https://pypi.org/project/gbfs-toolkit/}
+(read 2026-12-24).
+\end{thebibliography}}
+\end{document}

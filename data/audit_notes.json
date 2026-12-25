@@ -1,0 +1,1724 @@
+[
+ {
+  "system_id": "dott-heidelberg",
+  "family": "Dott",
+  "station_id": "e002fa08-f2d4-4cbc-85f0-7880ee0a401c",
+  "name": "Akademiestra\u00dfe",
+  "is_virtual_station": true,
+  "gbfs_version": "2.3",
+  "total_t0": 0,
+  "type_sum_t0": 5,
+  "total_t1": 0,
+  "type_sum_t1": 5,
+  "types_t1": [
+   {
+    "vehicle_type_id": "dott_scooter",
+    "count": 5,
+    "form_factor": "scooter"
+   }
+  ],
+  "last_reported": 1798120459,
+  "feed_updated": 1798154951,
+  "audit_class": "persistent_flip_dott",
+  "manual_note": "Heidelberg Akademiestrasse virtual point: total 0 both snapshots, 5 dott_scooter in breakdown; flip agreed, scooter-only.",
+  "agree": true
+ },
+ {
+  "system_id": "dott-brussels",
+  "family": "Dott",
+  "station_id": "63b8987a-6d8f-4916-9e89-4a96d14b8fd0",
+  "name": "Ville 248",
+  "is_virtual_station": true,
+  "gbfs_version": "2.3",
+  "total_t0": 0,
+  "type_sum_t0": 10,
+  "total_t1": 0,
+  "type_sum_t1": 10,
+  "types_t1": [
+   {
+    "vehicle_type_id": "dott_scooter",
+    "count": 5,
+    "form_factor": "scooter"
+   },
+   {
+    "vehicle_type_id": "dott_bicycle",
+    "count": 5,
+    "form_factor": "bicycle"
+   }
+  ],
+  "last_reported": 1798154048,
+  "feed_updated": 1798154788,
+  "audit_class": "persistent_flip_dott",
+  "manual_note": "Brussels Ville 248: 5 scooters + 5 bicycles =10 against total 0 twice; not a scooter-only artefact since bicycles also omitted from total.",
+  "agree": true
+ },
+ {
+  "system_id": "dott-milton-keynes",
+  "family": "Dott",
+  "station_id": "ad9f3122-7e2c-4a2a-a23f-61704e241b88",
+  "name": "Point 1058",
+  "is_virtual_station": true,
+  "gbfs_version": "2.3",
+  "total_t0": 0,
+  "type_sum_t0": 6,
+  "total_t1": 0,
+  "type_sum_t1": 6,
+  "types_t1": [
+   {
+    "vehicle_type_id": "dott_scooter",
+    "count": 3,
+    "form_factor": "scooter"
+   },
+   {
+    "vehicle_type_id": "dott_bicycle",
+    "count": 3,
+    "form_factor": "bicycle"
+   }
+  ],
+  "last_reported": 1797956917,
+  "feed_updated": 1798155499,
+  "audit_class": "persistent_flip_dott",
+  "manual_note": "Milton Keynes Point 1058: 3+3 mixed fleet, total 0 both times; flip agreed.",
+  "agree": true
+ },
+ {
+  "system_id": "dott-brussels",
+  "family": "Dott",
+  "station_id": "04e8cbef-5bf0-465c-b859-3ebaed816c4c",
+  "name": "Anderlecht 14",
+  "is_virtual_station": true,
+  "gbfs_version": "2.3",
+  "total_t0": 0,
+  "type_sum_t0": 5,
+  "total_t1": 0,
+  "type_sum_t1": 5,
+  "types_t1": [
+   {
+    "vehicle_type_id": "dott_bicycle",
+    "count": 5,
+    "form_factor": "bicycle"
+   }
+  ],
+  "last_reported": 1798151198,
+  "feed_updated": 1798154788,
+  "audit_class": "persistent_flip_dott",
+  "manual_note": "Anderlecht 14: 5 dott_bicycle, total 0; bicycle-only flip refutes 'total counts bikes only' as full explanation.",
+  "agree": true
+ },
+ {
+  "system_id": "dott-ghent",
+  "family": "Dott",
+  "station_id": "0b1665a2-d9b0-49ef-a653-9b5ecf08555c",
+  "name": "hub_10722",
+  "is_virtual_station": true,
+  "gbfs_version": "2.3",
+  "total_t0": 0,
+  "type_sum_t0": 3,
+  "total_t1": 0,
+  "type_sum_t1": 3,
+  "types_t1": [
+   {
+    "vehicle_type_id": "dott_bicycle",
+    "count": 3,
+    "form_factor": "bicycle"
+   }
+  ],
+  "last_reported": 1797870551,
+  "feed_updated": 1798154789,
+  "audit_class": "persistent_flip_dott",
+  "manual_note": "Ghent hub_10722: 3 bicycles vs total 0, unchanged; flip agreed.",
+  "agree": true
+ },
+ {
+  "system_id": "dott-paris",
+  "family": "Dott",
+  "station_id": "12c77529-f586-41b2-a536-514e7052e98c",
+  "name": "id_38885",
+  "is_virtual_station": true,
+  "gbfs_version": "2.3",
+  "total_t0": 0,
+  "type_sum_t0": 3,
+  "total_t1": 0,
+  "type_sum_t1": 3,
+  "types_t1": [
+   {
+    "vehicle_type_id": "dott_bicycle",
+    "count": 3,
+    "form_factor": "bicycle"
+   }
+  ],
+  "last_reported": 1798134260,
+  "feed_updated": 1798155257,
+  "audit_class": "persistent_flip_dott",
+  "manual_note": "Paris id_38885: 3 bicycles, total 0 both snapshots; systematic placeholder-like count 3 noted.",
+  "agree": true
+ },
+ {
+  "system_id": "dott-paris",
+  "family": "Dott",
+  "station_id": "c04a5315-ca1a-498c-b45a-5b61a6658e84",
+  "name": "id_53174",
+  "is_virtual_station": true,
+  "gbfs_version": "2.3",
+  "total_t0": 0,
+  "type_sum_t0": 3,
+  "total_t1": 0,
+  "type_sum_t1": 3,
+  "types_t1": [
+   {
+    "vehicle_type_id": "dott_bicycle",
+    "count": 3,
+    "form_factor": "bicycle"
+   }
+  ],
+  "last_reported": 1798153658,
+  "feed_updated": 1798155257,
+  "audit_class": "persistent_flip_dott",
+  "manual_note": "Paris id_53174: again exactly 3 bicycles vs 0; same pattern as other Paris ids, flip agreed.",
+  "agree": true
+ },
+ {
+  "system_id": "dott-paris",
+  "family": "Dott",
+  "station_id": "eb7ee088-7772-43f0-9e0c-7c0b19a8f504",
+  "name": "id_34922",
+  "is_virtual_station": true,
+  "gbfs_version": "2.3",
+  "total_t0": 0,
+  "type_sum_t0": 3,
+  "total_t1": 0,
+  "type_sum_t1": 3,
+  "types_t1": [
+   {
+    "vehicle_type_id": "dott_bicycle",
+    "count": 3,
+    "form_factor": "bicycle"
+   }
+  ],
+  "last_reported": 1798134822,
+  "feed_updated": 1798155257,
+  "audit_class": "persistent_flip_dott",
+  "manual_note": "Paris id_34922: 3 bicycles vs total 0; third Paris case with identical 3, suggests capacity-like default.",
+  "agree": true
+ },
+ {
+  "system_id": "dott-brussels",
+  "family": "Dott",
+  "station_id": "9bada747-444b-4b51-8eb3-c99559097b6c",
+  "name": "Uccle ARV 246",
+  "is_virtual_station": true,
+  "gbfs_version": "2.3",
+  "total_t0": 0,
+  "type_sum_t0": 2,
+  "total_t1": 0,
+  "type_sum_t1": 2,
+  "types_t1": [
+   {
+    "vehicle_type_id": "dott_bicycle",
+    "count": 2,
+    "form_factor": "bicycle"
+   }
+  ],
+  "last_reported": 1798035306,
+  "feed_updated": 1798154788,
+  "audit_class": "persistent_flip_dott",
+  "manual_note": "Uccle ARV 246: 2 bicycles vs total 0 twice; flip agreed.",
+  "agree": true
+ },
+ {
+  "system_id": "dott-charleroi",
+  "family": "Dott",
+  "station_id": "90640e69-c4b4-4326-ae8d-9a820240c928",
+  "name": "Point 301",
+  "is_virtual_station": true,
+  "gbfs_version": "2.3",
+  "total_t0": 0,
+  "type_sum_t0": 5,
+  "total_t1": 0,
+  "type_sum_t1": 5,
+  "types_t1": [
+   {
+    "vehicle_type_id": "dott_scooter",
+    "count": 5,
+    "form_factor": "scooter"
+   }
+  ],
+  "last_reported": 1797776388,
+  "feed_updated": 1798154788,
+  "audit_class": "persistent_flip_dott",
+  "manual_note": "Charleroi Point 301: 5 scooters vs total 0; matches pilot system pattern exactly.",
+  "agree": true
+ },
+ {
+  "system_id": "dott-paris",
+  "family": "Dott",
+  "station_id": "b933fa3d-0cee-4075-a6d4-ca0a840b310c",
+  "name": "id_50367",
+  "is_virtual_station": true,
+  "gbfs_version": "2.3",
+  "total_t0": 0,
+  "type_sum_t0": 3,
+  "total_t1": 0,
+  "type_sum_t1": 3,
+  "types_t1": [
+   {
+    "vehicle_type_id": "dott_bicycle",
+    "count": 3,
+    "form_factor": "bicycle"
+   }
+  ],
+  "last_reported": 1797939410,
+  "feed_updated": 1798155257,
+  "audit_class": "persistent_flip_dott",
+  "manual_note": "Paris id_50367: 3 bicycles vs 0; flip agreed, count-3 recurrence noted.",
+  "agree": true
+ },
+ {
+  "system_id": "dott-lyon",
+  "family": "Dott",
+  "station_id": "1088d109-95c7-476c-993b-185e1672fce4",
+  "name": "AV - 10 rue des 4 Colonnes",
+  "is_virtual_station": true,
+  "gbfs_version": "2.3",
+  "total_t0": 0,
+  "type_sum_t0": 10,
+  "total_t1": 0,
+  "type_sum_t1": 10,
+  "types_t1": [
+   {
+    "vehicle_type_id": "dott_scooter",
+    "count": 10,
+    "form_factor": "scooter"
+   }
+  ],
+  "last_reported": 1798149320,
+  "feed_updated": 1798155256,
+  "audit_class": "persistent_flip_dott",
+  "manual_note": "Lyon 4 Colonnes: 10 scooters vs total 0, stable; flip agreed.",
+  "agree": true
+ },
+ {
+  "system_id": "dott-copenhagen",
+  "family": "Dott",
+  "station_id": "4f316c45-48f4-4da4-afd4-e77dd76e4104",
+  "name": "PRI-0175",
+  "is_virtual_station": true,
+  "gbfs_version": "2.3",
+  "total_t0": 0,
+  "type_sum_t0": 7,
+  "total_t1": 0,
+  "type_sum_t1": 7,
+  "types_t1": [
+   {
+    "vehicle_type_id": "dott_bicycle",
+    "count": 7,
+    "form_factor": "bicycle"
+   }
+  ],
+  "last_reported": 1797838431,
+  "feed_updated": 1798155092,
+  "audit_class": "persistent_flip_dott",
+  "manual_note": "Copenhagen PRI-0175: 7 bicycles vs total 0; flip agreed outside francophone systems too.",
+  "agree": true
+ },
+ {
+  "system_id": "dott-paris",
+  "family": "Dott",
+  "station_id": "2792402f-7410-443b-ae5d-2dd30e1711e0",
+  "name": "id_35081",
+  "is_virtual_station": true,
+  "gbfs_version": "2.3",
+  "total_t0": 0,
+  "type_sum_t0": 3,
+  "total_t1": 0,
+  "type_sum_t1": 3,
+  "types_t1": [
+   {
+    "vehicle_type_id": "dott_bicycle",
+    "count": 3,
+    "form_factor": "bicycle"
+   }
+  ],
+  "last_reported": 1798067188,
+  "feed_updated": 1798155257,
+  "audit_class": "persistent_flip_dott",
+  "manual_note": "Paris id_35081: 3 bicycles vs total 0 both times; flip agreed.",
+  "agree": true
+ },
+ {
+  "system_id": "dott-lyon",
+  "family": "Dott",
+  "station_id": "cdd86bda-9b04-4958-86ea-b301500b4e34",
+  "name": "AV - Cours General Giraud",
+  "is_virtual_station": true,
+  "gbfs_version": "2.3",
+  "total_t0": 0,
+  "type_sum_t0": 6,
+  "total_t1": 0,
+  "type_sum_t1": 6,
+  "types_t1": [
+   {
+    "vehicle_type_id": "dott_scooter",
+    "count": 6,
+    "form_factor": "scooter"
+   }
+  ],
+  "last_reported": 1797592659,
+  "feed_updated": 1798155256,
+  "audit_class": "persistent_flip_dott",
+  "manual_note": "Lyon Cours General Giraud: 6 scooters vs 0; flip agreed.",
+  "agree": true
+ },
+ {
+  "system_id": "clem-france",
+  "family": "Clem",
+  "station_id": "clem-19170",
+  "name": "MOUVNGO - Sable Pkg Michel Vielle Zoe",
+  "is_virtual_station": null,
+  "gbfs_version": "3.0",
+  "total_t0": 0,
+  "type_sum_t0": 1,
+  "total_t1": 0,
+  "type_sum_t1": 1,
+  "types_t1": [
+   {
+    "vehicle_type_id": "nissan-micra",
+    "count": 1,
+    "form_factor": "car"
+   }
+  ],
+  "last_reported": 1798155238,
+  "feed_updated": 1798155206,
+  "audit_class": "persistent_flip_other",
+  "manual_note": "Clem Sable Michel Vielle: one Nissan Micra car in breakdown, total 0; car-only flip, v3 total should include cars.",
+  "agree": true
+ },
+ {
+  "system_id": "clem-remi",
+  "family": "Clem",
+  "station_id": "clem-24311",
+  "name": "REMI - Chateaudun",
+  "is_virtual_station": null,
+  "gbfs_version": "3.0",
+  "total_t0": 0,
+  "type_sum_t0": 1,
+  "total_t1": 0,
+  "type_sum_t1": 1,
+  "types_t1": [
+   {
+    "vehicle_type_id": "renault-e-tech",
+    "count": 1,
+    "form_factor": "car"
+   }
+  ],
+  "last_reported": 1798155426,
+  "feed_updated": 1798155386,
+  "audit_class": "persistent_flip_other",
+  "manual_note": "Clem Remi Chateaudun: one Renault E-Tech vs total 0; second Clem subsystem, flip agreed.",
+  "agree": true
+ },
+ {
+  "system_id": "clem-france",
+  "family": "Clem",
+  "station_id": "clem-20654",
+  "name": "MOUVAUTO - CAPSO - SAINT OMER GARE",
+  "is_virtual_station": null,
+  "gbfs_version": "3.0",
+  "total_t0": 0,
+  "type_sum_t0": 1,
+  "total_t1": 0,
+  "type_sum_t1": 1,
+  "types_t1": [
+   {
+    "vehicle_type_id": "renault-zoe",
+    "count": 1,
+    "form_factor": "car"
+   }
+  ],
+  "last_reported": 1798155238,
+  "feed_updated": 1798155206,
+  "audit_class": "persistent_flip_other",
+  "manual_note": "Clem Saint Omer Gare: Renault Zoe count 1, total 0 twice; flip agreed.",
+  "agree": true
+ },
+ {
+  "system_id": "clem-france",
+  "family": "Clem",
+  "station_id": "clem-23997",
+  "name": "MOUVNGO -Precigne Pkg salle des fetes",
+  "is_virtual_station": null,
+  "gbfs_version": "3.0",
+  "total_t0": 0,
+  "type_sum_t0": 1,
+  "total_t1": 0,
+  "type_sum_t1": 1,
+  "types_t1": [
+   {
+    "vehicle_type_id": "nissan-micra",
+    "count": 1,
+    "form_factor": "car"
+   }
+  ],
+  "last_reported": 1798155238,
+  "feed_updated": 1798155206,
+  "audit_class": "persistent_flip_other",
+  "manual_note": "Clem Precigne salle des fetes: Nissan Micra 1 vs 0; flip agreed.",
+  "agree": true
+ },
+ {
+  "system_id": "clem-france",
+  "family": "Clem",
+  "station_id": "clem-24059",
+  "name": "Bugey Sud - Belley 2",
+  "is_virtual_station": null,
+  "gbfs_version": "3.0",
+  "total_t0": 0,
+  "type_sum_t0": 1,
+  "total_t1": 0,
+  "type_sum_t1": 1,
+  "types_t1": [
+   {
+    "vehicle_type_id": "peugeot-e-rifter",
+    "count": 1,
+    "form_factor": "car"
+   }
+  ],
+  "last_reported": 1798155238,
+  "feed_updated": 1798155206,
+  "audit_class": "persistent_flip_other",
+  "manual_note": "Clem Belley 2: Peugeot e-Rifter 1 vs total 0; flip agreed.",
+  "agree": true
+ },
+ {
+  "system_id": "clem-france",
+  "family": "Clem",
+  "station_id": "clem-24049",
+  "name": "Bugey Sud-Gare de Culoz Beon",
+  "is_virtual_station": null,
+  "gbfs_version": "3.0",
+  "total_t0": 0,
+  "type_sum_t0": 1,
+  "total_t1": 0,
+  "type_sum_t1": 1,
+  "types_t1": [
+   {
+    "vehicle_type_id": "renault-zoe",
+    "count": 1,
+    "form_factor": "car"
+   }
+  ],
+  "last_reported": 1798155238,
+  "feed_updated": 1798155206,
+  "audit_class": "persistent_flip_other",
+  "manual_note": "Clem Culoz Beon: Renault Zoe 1 vs 0 at a station-named site; flip agreed.",
+  "agree": true
+ },
+ {
+  "system_id": "clem-france",
+  "family": "Clem",
+  "station_id": "clem-26040",
+  "name": "Residence Rive Nature 3 1",
+  "is_virtual_station": null,
+  "gbfs_version": "3.0",
+  "total_t0": 0,
+  "type_sum_t0": 1,
+  "total_t1": 0,
+  "type_sum_t1": 1,
+  "types_t1": [
+   {
+    "vehicle_type_id": "renault-zoe",
+    "count": 1,
+    "form_factor": "car"
+   }
+  ],
+  "last_reported": 1798155238,
+  "feed_updated": 1798155206,
+  "audit_class": "persistent_flip_other",
+  "manual_note": "Clem Residence Rive Nature 3: Zoe 1 vs total 0; flip agreed.",
+  "agree": true
+ },
+ {
+  "system_id": "clem-remi",
+  "family": "Clem",
+  "station_id": "clem-23697",
+  "name": "REMI - Chateaumeillant e208",
+  "is_virtual_station": null,
+  "gbfs_version": "3.0",
+  "total_t0": 0,
+  "type_sum_t0": 1,
+  "total_t1": 0,
+  "type_sum_t1": 1,
+  "types_t1": [
+   {
+    "vehicle_type_id": "peugeot-208",
+    "count": 1,
+    "form_factor": "car"
+   }
+  ],
+  "last_reported": 1798155426,
+  "feed_updated": 1798155386,
+  "audit_class": "persistent_flip_other",
+  "manual_note": "Clem Chateaumeillant e208: Peugeot 208 1 vs 0; flip agreed.",
+  "agree": true
+ },
+ {
+  "system_id": "clem-france",
+  "family": "Clem",
+  "station_id": "clem-2300",
+  "name": "LUMBRES Nielles - VAE 1 - CCPL-M-11",
+  "is_virtual_station": null,
+  "gbfs_version": "3.0",
+  "total_t0": 0,
+  "type_sum_t0": 1,
+  "total_t1": 0,
+  "type_sum_t1": 1,
+  "types_t1": [
+   {
+    "vehicle_type_id": "renault-zoe",
+    "count": 1,
+    "form_factor": "car"
+   }
+  ],
+  "last_reported": 1798155238,
+  "feed_updated": 1798155206,
+  "audit_class": "persistent_flip_other",
+  "manual_note": "Clem Nielles VAE: name suggests e-bike scheme but type is Renault Zoe car, total 0; flip agreed, naming mismatch noted.",
+  "agree": true
+ },
+ {
+  "system_id": "lyft_chi",
+  "family": "Lyft",
+  "station_id": "1799277526470631980",
+  "name": "Lincoln Ave & Byron St",
+  "is_virtual_station": null,
+  "gbfs_version": "2.3",
+  "total_t0": 0,
+  "type_sum_t0": 1,
+  "total_t1": 0,
+  "type_sum_t1": 1,
+  "types_t1": [
+   {
+    "vehicle_type_id": "1",
+    "count": 0,
+    "form_factor": "bicycle"
+   },
+   {
+    "vehicle_type_id": "2",
+    "count": 0,
+    "form_factor": "bicycle"
+   },
+   {
+    "vehicle_type_id": "3",
+    "count": 1,
+    "form_factor": "scooter"
+   }
+  ],
+  "last_reported": 1798155588,
+  "feed_updated": 1798155646,
+  "audit_class": "persistent_flip_other",
+  "manual_note": "Divvy Lincoln Ave: types 1/2 bicycle zero, type 3 scooter 1, total 0; total appears bicycle-only here.",
+  "agree": true
+ },
+ {
+  "system_id": "clem-france",
+  "family": "Clem",
+  "station_id": "clem-1548",
+  "name": "CDC Habitat - Rue des Orteaux",
+  "is_virtual_station": null,
+  "gbfs_version": "3.0",
+  "total_t0": 0,
+  "type_sum_t0": 1,
+  "total_t1": 0,
+  "type_sum_t1": 1,
+  "types_t1": [
+   {
+    "vehicle_type_id": "renault-zoe",
+    "count": 1,
+    "form_factor": "car"
+   }
+  ],
+  "last_reported": 1798155238,
+  "feed_updated": 1798155206,
+  "audit_class": "persistent_flip_other",
+  "manual_note": "Clem Rue des Orteaux: Zoe 1 vs total 0; flip agreed.",
+  "agree": true
+ },
+ {
+  "system_id": "clem-france",
+  "family": "Clem",
+  "station_id": "clem-26061",
+  "name": "ESTUAIRE St Ciers sur Gironde 2",
+  "is_virtual_station": null,
+  "gbfs_version": "3.0",
+  "total_t0": 0,
+  "type_sum_t0": 1,
+  "total_t1": 0,
+  "type_sum_t1": 1,
+  "types_t1": [
+   {
+    "vehicle_type_id": "renault-zoe",
+    "count": 1,
+    "form_factor": "car"
+   }
+  ],
+  "last_reported": 1798155238,
+  "feed_updated": 1798155206,
+  "audit_class": "persistent_flip_other",
+  "manual_note": "Clem St Ciers sur Gironde 2: Zoe 1 vs 0; matches pilot example station family.",
+  "agree": true
+ },
+ {
+  "system_id": "clem-france",
+  "family": "Clem",
+  "station_id": "clem-20600",
+  "name": "456.BZH - Questembert Co - Twingo Blanche",
+  "is_virtual_station": null,
+  "gbfs_version": "3.0",
+  "total_t0": 0,
+  "type_sum_t0": 1,
+  "total_t1": 0,
+  "type_sum_t1": 1,
+  "types_t1": [
+   {
+    "vehicle_type_id": "renault-twingo",
+    "count": 1,
+    "form_factor": "car"
+   }
+  ],
+  "last_reported": 1798155238,
+  "feed_updated": 1798155206,
+  "audit_class": "persistent_flip_other",
+  "manual_note": "Clem Questembert Twingo: Renault Twingo 1 vs total 0; flip agreed.",
+  "agree": true
+ },
+ {
+  "system_id": "lyft_chi",
+  "family": "Lyft",
+  "station_id": "2133966036055659104",
+  "name": "Carpenter St & Fulton St",
+  "is_virtual_station": null,
+  "gbfs_version": "2.3",
+  "total_t0": 0,
+  "type_sum_t0": 1,
+  "total_t1": 0,
+  "type_sum_t1": 1,
+  "types_t1": [
+   {
+    "vehicle_type_id": "1",
+    "count": 0,
+    "form_factor": "bicycle"
+   },
+   {
+    "vehicle_type_id": "2",
+    "count": 0,
+    "form_factor": "bicycle"
+   },
+   {
+    "vehicle_type_id": "3",
+    "count": 1,
+    "form_factor": "scooter"
+   }
+  ],
+  "last_reported": 1798155519,
+  "feed_updated": 1798155646,
+  "audit_class": "persistent_flip_other",
+  "manual_note": "Divvy Carpenter St: scooter type 3 count 1, bicycles 0, total 0; same bicycle-only total pattern as Lincoln Ave.",
+  "agree": true
+ },
+ {
+  "system_id": "clem-france",
+  "family": "Clem",
+  "station_id": "clem-26031",
+  "name": "Residence Rive Nature 2 2",
+  "is_virtual_station": null,
+  "gbfs_version": "3.0",
+  "total_t0": 0,
+  "type_sum_t0": 1,
+  "total_t1": 0,
+  "type_sum_t1": 1,
+  "types_t1": [
+   {
+    "vehicle_type_id": "renault-zoe",
+    "count": 1,
+    "form_factor": "car"
+   }
+  ],
+  "last_reported": 1798155238,
+  "feed_updated": 1798155206,
+  "audit_class": "persistent_flip_other",
+  "manual_note": "Clem Residence Rive Nature 2: Zoe 1 vs total 0; flip agreed.",
+  "agree": true
+ },
+ {
+  "system_id": "hellocycling",
+  "family": "api-public.odpt.org",
+  "station_id": "12089",
+  "name": "\u30c8\u30e8\u30bf\u30e2\u30d3\u30ea\u30c6\u30a3\u6771\u4eac\u3000\u8db3\u7acb\u4fdd\u6728\u9593\u5e97",
+  "is_virtual_station": null,
+  "gbfs_version": "2.3",
+  "total_t0": 5,
+  "type_sum_t0": 5,
+  "total_t1": 5,
+  "type_sum_t1": 5,
+  "types_t1": [
+   {
+    "vehicle_type_id": "2",
+    "count": 5,
+    "form_factor": "bicycle"
+   }
+  ],
+  "last_reported": 1798155319,
+  "feed_updated": 1798155347,
+  "audit_class": "consistent",
+  "manual_note": "Hello Cycling Adachi: 5 bicycles, total 5 both; consistent agreed.",
+  "agree": true
+ },
+ {
+  "system_id": "voi_Marseille",
+  "family": "Voi",
+  "station_id": "832b4ff1-736a-4579-ae63-75e513c6daa3",
+  "name": "M14_05",
+  "is_virtual_station": true,
+  "gbfs_version": "2.3",
+  "total_t0": 0,
+  "type_sum_t0": 0,
+  "total_t1": 0,
+  "type_sum_t1": 0,
+  "types_t1": [
+   {
+    "vehicle_type_id": "voi_scooter",
+    "count": 0,
+    "form_factor": "scooter"
+   },
+   {
+    "vehicle_type_id": "voi_bike",
+    "count": 0,
+    "form_factor": "bicycle"
+   }
+  ],
+  "last_reported": 1798069745,
+  "feed_updated": 1798155446,
+  "audit_class": "consistent",
+  "manual_note": "Voi Marseille M14_05: scooter and bike both 0, total 0; empty-consistent, no flip.",
+  "agree": true
+ },
+ {
+  "system_id": "hellocycling",
+  "family": "api-public.odpt.org",
+  "station_id": "11869",
+  "name": "\u30a4\u30aa\u30f3\u85e4\u4e95\u5bfa\u30b7\u30e7\u30c3\u30d4\u30f3\u30b0\u30e2\u30fc\u30eb",
+  "is_virtual_station": null,
+  "gbfs_version": "2.3",
+  "total_t0": 0,
+  "type_sum_t0": 0,
+  "total_t1": 0,
+  "type_sum_t1": 0,
+  "types_t1": [
+   {
+    "vehicle_type_id": "2",
+    "count": 0,
+    "form_factor": "bicycle"
+   }
+  ],
+  "last_reported": 1798155318,
+  "feed_updated": 1798155347,
+  "audit_class": "consistent",
+  "manual_note": "Hello Cycling Fujiidera mall: 0/0; consistent empty station.",
+  "agree": true
+ },
+ {
+  "system_id": "bike_share_toronto",
+  "family": "PBSC",
+  "station_id": "8011",
+  "name": "33 Queen St E",
+  "is_virtual_station": false,
+  "gbfs_version": "3.0",
+  "total_t0": 14,
+  "type_sum_t0": 14,
+  "total_t1": 14,
+  "type_sum_t1": 14,
+  "types_t1": [
+   {
+    "vehicle_type_id": "BOOST",
+    "count": 0,
+    "form_factor": "bicycle"
+   },
+   {
+    "vehicle_type_id": "ICONIC",
+    "count": 14,
+    "form_factor": "bicycle"
+   },
+   {
+    "vehicle_type_id": "ASTRO",
+    "count": 0,
+    "form_factor": "bicycle"
+   },
+   {
+    "vehicle_type_id": "EFIT",
+    "count": 0,
+    "form_factor": "bicycle"
+   }
+  ],
+  "last_reported": 1798154723,
+  "feed_updated": 1798154841,
+  "audit_class": "consistent",
+  "manual_note": "Toronto Queen St E physical: ICONIC 14, other types 0, total 14; multi-type sum verified by hand.",
+  "agree": true
+ },
+ {
+  "system_id": "hellocycling",
+  "family": "api-public.odpt.org",
+  "station_id": "20503",
+  "name": "\u25c6\u5c0f\u8c46\u5cf6\u25c6\u30b5\u30a4\u30cc\u30c4\u30ce",
+  "is_virtual_station": null,
+  "gbfs_version": "2.3",
+  "total_t0": 2,
+  "type_sum_t0": 2,
+  "total_t1": 2,
+  "type_sum_t1": 2,
+  "types_t1": [
+   {
+    "vehicle_type_id": "2",
+    "count": 2,
+    "form_factor": "bicycle"
+   }
+  ],
+  "last_reported": 1798155333,
+  "feed_updated": 1798155347,
+  "audit_class": "consistent",
+  "manual_note": "Hello Cycling Shodoshima: 2/2 consistent.",
+  "agree": true
+ },
+ {
+  "system_id": "voi_Brussels",
+  "family": "Voi",
+  "station_id": "65724a91-7501-912c-e664-e56e22936ee9",
+  "name": "50.82506,4.34853",
+  "is_virtual_station": true,
+  "gbfs_version": "2.3",
+  "total_t0": 0,
+  "type_sum_t0": 0,
+  "total_t1": 0,
+  "type_sum_t1": 0,
+  "types_t1": [
+   {
+    "vehicle_type_id": "voi_scooter",
+    "count": 0,
+    "form_factor": "scooter"
+   },
+   {
+    "vehicle_type_id": "voi_bike",
+    "count": 0,
+    "form_factor": "bicycle"
+   }
+  ],
+  "last_reported": 1798152564,
+  "feed_updated": 1798154827,
+  "audit_class": "consistent",
+  "manual_note": "Voi Brussels coordinate-named virtual: 0/0 across two types; consistent.",
+  "agree": true
+ },
+ {
+  "system_id": "nextbike_tv",
+  "family": "nextbike",
+  "station_id": "377936887",
+  "name": "Jir\u00e1skova/M. Al\u0161e",
+  "is_virtual_station": false,
+  "gbfs_version": "2.3",
+  "total_t0": 2,
+  "type_sum_t0": 2,
+  "total_t1": 2,
+  "type_sum_t1": 2,
+  "types_t1": [
+   {
+    "vehicle_type_id": "256",
+    "count": 1,
+    "form_factor": "bicycle"
+   },
+   {
+    "vehicle_type_id": "183",
+    "count": 1,
+    "form_factor": "bicycle"
+   }
+  ],
+  "last_reported": 1798154876,
+  "feed_updated": 1798154876,
+  "audit_class": "consistent",
+  "manual_note": "nextbike Jiraskova physical: 1+1 across two bicycle types = total 2; consistent.",
+  "agree": true
+ },
+ {
+  "system_id": "seville",
+  "family": "api.cyclocity.fr",
+  "station_id": "247",
+  "name": "_AVDA. RAMON Y CAJAL",
+  "is_virtual_station": null,
+  "gbfs_version": "3.0",
+  "total_t0": 7,
+  "type_sum_t0": 7,
+  "total_t1": 7,
+  "type_sum_t1": 7,
+  "types_t1": [
+   {
+    "vehicle_type_id": "mechanical",
+    "count": 7,
+    "form_factor": "bicycle"
+   }
+  ],
+  "last_reported": 1798078204,
+  "feed_updated": 1798155120,
+  "audit_class": "consistent",
+  "manual_note": "Seville Ramon y Cajal: mechanical 7 = total 7; consistent.",
+  "agree": true
+ },
+ {
+  "system_id": "voiscooters.com",
+  "family": "Voi",
+  "station_id": "791b31e1-0b9d-4f06-82e3-44ca7847e695",
+  "name": "Onderwijzersstraat 2",
+  "is_virtual_station": true,
+  "gbfs_version": "2.3",
+  "total_t0": 0,
+  "type_sum_t0": 0,
+  "total_t1": 0,
+  "type_sum_t1": 0,
+  "types_t1": [
+   {
+    "vehicle_type_id": "voi_scooter",
+    "count": 0,
+    "form_factor": "scooter"
+   },
+   {
+    "vehicle_type_id": "voi_bike",
+    "count": 0,
+    "form_factor": "bicycle"
+   }
+  ],
+  "last_reported": 1798126038,
+  "feed_updated": 1798154819,
+  "audit_class": "consistent",
+  "manual_note": "Voi Onderwijzersstraat: 0/0; consistent empty.",
+  "agree": true
+ },
+ {
+  "system_id": "hellocycling",
+  "family": "api-public.odpt.org",
+  "station_id": "13880",
+  "name": "\u68ee\u306e\u30db\u30fc\u30eb212",
+  "is_virtual_station": null,
+  "gbfs_version": "2.3",
+  "total_t0": 7,
+  "type_sum_t0": 7,
+  "total_t1": 7,
+  "type_sum_t1": 7,
+  "types_t1": [
+   {
+    "vehicle_type_id": "2",
+    "count": 7,
+    "form_factor": "bicycle"
+   }
+  ],
+  "last_reported": 1798155323,
+  "feed_updated": 1798155347,
+  "audit_class": "consistent",
+  "manual_note": "Hello Cycling Mori Hall: 7/7 consistent.",
+  "agree": true
+ },
+ {
+  "system_id": "voi_Paris",
+  "family": "Voi",
+  "station_id": "d784987e-43c0-48d5-957f-08649c80e5a3",
+  "name": "11 RUE D' ABBEVILLE",
+  "is_virtual_station": true,
+  "gbfs_version": "2.3",
+  "total_t0": 0,
+  "type_sum_t0": 0,
+  "total_t1": 0,
+  "type_sum_t1": 0,
+  "types_t1": [
+   {
+    "vehicle_type_id": "voi_scooter",
+    "count": 0,
+    "form_factor": "scooter"
+   },
+   {
+    "vehicle_type_id": "voi_bike",
+    "count": 0,
+    "form_factor": "bicycle"
+   }
+  ],
+  "last_reported": 1798128266,
+  "feed_updated": 1798155447,
+  "audit_class": "consistent",
+  "manual_note": "Voi Paris Abbesses-area virtual: both types 0, total 0; consistent.",
+  "agree": true
+ },
+ {
+  "system_id": "donkey_hannover",
+  "family": "stables.donkey.bike",
+  "station_id": "32011",
+  "name": "Station36",
+  "is_virtual_station": true,
+  "gbfs_version": "3.0",
+  "total_t0": 1,
+  "type_sum_t0": 1,
+  "total_t1": 1,
+  "type_sum_t1": 1,
+  "types_t1": [
+   {
+    "vehicle_type_id": "bike",
+    "count": 1,
+    "form_factor": "bicycle"
+   }
+  ],
+  "last_reported": 1798148849,
+  "feed_updated": 1798154910,
+  "audit_class": "consistent",
+  "manual_note": "Donkey Hannover Station36 virtual: bike 1 = total 1; virtual station can be consistent.",
+  "agree": true
+ },
+ {
+  "system_id": "hellocycling",
+  "family": "api-public.odpt.org",
+  "station_id": "9859",
+  "name": "\u6176\u61c9\u7fa9\u587e\u5927\u5b66 \u65b0\u5ddd\u5d0e\u30ad\u30e3\u30f3\u30d1\u30b9(2)",
+  "is_virtual_station": null,
+  "gbfs_version": "2.3",
+  "total_t0": 1,
+  "type_sum_t0": 1,
+  "total_t1": 1,
+  "type_sum_t1": 1,
+  "types_t1": [
+   {
+    "vehicle_type_id": "2",
+    "count": 1,
+    "form_factor": "bicycle"
+   }
+  ],
+  "last_reported": 1798155315,
+  "feed_updated": 1798155347,
+  "audit_class": "consistent",
+  "manual_note": "Hello Cycling Keio Shin-Kawasaki: 1/1 consistent.",
+  "agree": true
+ },
+ {
+  "system_id": "dublin",
+  "family": "api.cyclocity.fr",
+  "station_id": "38",
+  "name": "TALBOT STREET",
+  "is_virtual_station": null,
+  "gbfs_version": "3.0",
+  "total_t0": 8,
+  "type_sum_t0": 8,
+  "total_t1": 8,
+  "type_sum_t1": 8,
+  "types_t1": [
+   {
+    "vehicle_type_id": "mechanical",
+    "count": 4,
+    "form_factor": "bicycle"
+   },
+   {
+    "vehicle_type_id": "electrical",
+    "count": 4,
+    "form_factor": "bicycle"
+   }
+  ],
+  "last_reported": 1798081401,
+  "feed_updated": 1798155503,
+  "audit_class": "consistent",
+  "manual_note": "Dublin Talbot Street: mechanical 4 + electrical 4 = total 8; consistent multi-type.",
+  "agree": true
+ },
+ {
+  "system_id": "lime_frankfurt",
+  "family": "Lime",
+  "station_id": "6d31d4e4-b641-4b08-bb90-e284f5ba9fe7",
+  "name": "[FFM] PPO - Lokalbahnhof West [S/B]",
+  "is_virtual_station": true,
+  "gbfs_version": "2.2",
+  "total_t0": 4,
+  "type_sum_t0": 4,
+  "total_t1": 3,
+  "type_sum_t1": 3,
+  "types_t1": [
+   {
+    "vehicle_type_id": "2",
+    "count": 2,
+    "form_factor": "scooter"
+   },
+   {
+    "vehicle_type_id": "3",
+    "count": 1,
+    "form_factor": "bicycle"
+   }
+  ],
+  "last_reported": 1798154976,
+  "feed_updated": 1798154976,
+  "audit_class": "consistent",
+  "manual_note": "Lime Frankfurt Lokalbahnhof: changed 4->3 between snapshots, breakdown tracked total both times; consistent and live.",
+  "agree": true
+ },
+ {
+  "system_id": "bicimad_madrid",
+  "family": "PBSC",
+  "station_id": "1578",
+  "name": "172 - Estaci\u00f3n de tren de Delicias",
+  "is_virtual_station": false,
+  "gbfs_version": "3.0",
+  "total_t0": 11,
+  "type_sum_t0": 12,
+  "total_t1": 12,
+  "type_sum_t1": 13,
+  "types_t1": [
+   {
+    "vehicle_type_id": "EFIT",
+    "count": 13,
+    "form_factor": "bicycle",
+    "geofenced_count": 1
+   }
+  ],
+  "last_reported": 1798155066,
+  "feed_updated": 1798155094,
+  "audit_class": "arith_no_flip",
+  "manual_note": "bicimad Delicias physical: total 12, EFIT 13 with geofenced_count 1; 13-1=12, geofenced vehicles explain arith diff, no flip.",
+  "agree": true
+ },
+ {
+  "system_id": "bicimad_madrid",
+  "family": "PBSC",
+  "station_id": "1569",
+  "name": "163 - Metro Acacias",
+  "is_virtual_station": false,
+  "gbfs_version": "3.0",
+  "total_t0": 8,
+  "type_sum_t0": 11,
+  "total_t1": 8,
+  "type_sum_t1": 11,
+  "types_t1": [
+   {
+    "vehicle_type_id": "EFIT",
+    "count": 11,
+    "form_factor": "bicycle",
+    "geofenced_count": 3
+   }
+  ],
+  "last_reported": 1798154950,
+  "feed_updated": 1798155094,
+  "audit_class": "arith_no_flip",
+  "manual_note": "bicimad Acacias: total 8, EFIT 11, geofenced 3; exact geofence reconciliation, arith-only agreed.",
+  "agree": true
+ },
+ {
+  "system_id": "lyft_chi",
+  "family": "Lyft",
+  "station_id": "a3a5d8db-a135-11e9-9cda-0a87ae2ba916",
+  "name": "Damen Ave & Division St",
+  "is_virtual_station": null,
+  "gbfs_version": "2.3",
+  "total_t0": 12,
+  "type_sum_t0": 13,
+  "total_t1": 12,
+  "type_sum_t1": 13,
+  "types_t1": [
+   {
+    "vehicle_type_id": "1",
+    "count": 1,
+    "form_factor": "bicycle"
+   },
+   {
+    "vehicle_type_id": "2",
+    "count": 11,
+    "form_factor": "bicycle"
+   },
+   {
+    "vehicle_type_id": "3",
+    "count": 1,
+    "form_factor": "scooter"
+   }
+  ],
+  "last_reported": 1798155562,
+  "feed_updated": 1798155646,
+  "audit_class": "arith_no_flip",
+  "manual_note": "Divvy Damen Ave: bicycles 1+11=12=total, plus scooter 1; arith diff is scooter excluded from total, no boolean flip.",
+  "agree": true
+ },
+ {
+  "system_id": "lyft_chi",
+  "family": "Lyft",
+  "station_id": "a3a4203a-a135-11e9-9cda-0a87ae2ba916",
+  "name": "Dearborn St & Adams St 1",
+  "is_virtual_station": null,
+  "gbfs_version": "2.3",
+  "total_t0": 1,
+  "type_sum_t0": 2,
+  "total_t1": 1,
+  "type_sum_t1": 2,
+  "types_t1": [
+   {
+    "vehicle_type_id": "1",
+    "count": 1,
+    "form_factor": "bicycle"
+   },
+   {
+    "vehicle_type_id": "2",
+    "count": 0,
+    "form_factor": "bicycle"
+   },
+   {
+    "vehicle_type_id": "3",
+    "count": 1,
+    "form_factor": "scooter"
+   }
+  ],
+  "last_reported": 1798155579,
+  "feed_updated": 1798155646,
+  "audit_class": "arith_no_flip",
+  "manual_note": "Divvy Dearborn: bicycle 1 = total 1, scooter 1 extra; arith-only, boolean agrees available.",
+  "agree": true
+ },
+ {
+  "system_id": "velo_modalis_angouleme",
+  "family": "gbfs.partners.fifteen.eu",
+  "station_id": "st_d0lktacmemg60qg04kog",
+  "name": "Soyaux - Jaufertie",
+  "is_virtual_station": false,
+  "gbfs_version": "3.0",
+  "total_t0": 4,
+  "type_sum_t0": 3,
+  "total_t1": 4,
+  "type_sum_t1": 3,
+  "types_t1": [
+   {
+    "vehicle_type_id": "1",
+    "count": 3,
+    "form_factor": "bicycle"
+   }
+  ],
+  "last_reported": 1798155396,
+  "feed_updated": 1798155396,
+  "audit_class": "arith_no_flip",
+  "manual_note": "Fifteen Soyaux physical: total 4 vs type sum 3; reverse-direction arith diff, both positive so no flip.",
+  "agree": true
+ },
+ {
+  "system_id": "velo_modalis_angouleme",
+  "family": "gbfs.partners.fifteen.eu",
+  "station_id": "st_d0lkta124m7ivabeoh30",
+  "name": "Puymoyen - Mairie",
+  "is_virtual_station": false,
+  "gbfs_version": "3.0",
+  "total_t0": 12,
+  "type_sum_t0": 10,
+  "total_t1": 10,
+  "type_sum_t1": 8,
+  "types_t1": [
+   {
+    "vehicle_type_id": "1",
+    "count": 8,
+    "form_factor": "bicycle"
+   }
+  ],
+  "last_reported": 1798155396,
+  "feed_updated": 1798155396,
+  "audit_class": "arith_no_flip",
+  "manual_note": "Fifteen Puymoyen: total fell 12->10, type sum 10->8; persistent +2 gap, no flip.",
+  "agree": true
+ },
+ {
+  "system_id": "velo_modalis_angouleme",
+  "family": "gbfs.partners.fifteen.eu",
+  "station_id": "st_d0lkt8kmemg60qg04img",
+  "name": "Angoul\u00eame - 3 Ch\u00eanes",
+  "is_virtual_station": false,
+  "gbfs_version": "3.0",
+  "total_t0": 11,
+  "type_sum_t0": 10,
+  "total_t1": 11,
+  "type_sum_t1": 10,
+  "types_t1": [
+   {
+    "vehicle_type_id": "1",
+    "count": 10,
+    "form_factor": "bicycle"
+   }
+  ],
+  "last_reported": 1798155396,
+  "feed_updated": 1798155396,
+  "audit_class": "arith_no_flip",
+  "manual_note": "Fifteen Angouleme 3 Chenes: total 11 vs sum 10 stable; arith-only agreed.",
+  "agree": true
+ },
+ {
+  "system_id": "levelo_inurba_marseille",
+  "family": "gbfs.omega.fifteen.eu",
+  "station_id": "ce4bh412rcd13ifvqds0",
+  "name": "Notre-Dame - Vauban",
+  "is_virtual_station": false,
+  "gbfs_version": "3.0",
+  "total_t0": 4,
+  "type_sum_t0": 5,
+  "total_t1": 5,
+  "type_sum_t1": 6,
+  "types_t1": [
+   {
+    "vehicle_type_id": "1",
+    "count": 0,
+    "form_factor": "bicycle"
+   },
+   {
+    "vehicle_type_id": "2",
+    "count": 0,
+    "form_factor": "bicycle"
+   },
+   {
+    "vehicle_type_id": "4",
+    "count": 6,
+    "form_factor": "bicycle"
+   },
+   {
+    "vehicle_type_id": "5",
+    "count": 0,
+    "form_factor": "bicycle"
+   },
+   {
+    "vehicle_type_id": "6",
+    "count": 0,
+    "form_factor": "bicycle"
+   },
+   {
+    "vehicle_type_id": "7",
+    "count": 0,
+    "form_factor": "bicycle"
+   },
+   {
+    "vehicle_type_id": "10",
+    "count": 0,
+    "form_factor": "bicycle"
+   },
+   {
+    "vehicle_type_id": "14",
+    "count": 0,
+    "form_factor": "bicycle"
+   },
+   {
+    "vehicle_type_id": "15",
+    "count": 0,
+    "form_factor": "bicycle"
+   }
+  ],
+  "last_reported": 1798155286,
+  "feed_updated": 1798155286,
+  "audit_class": "arith_no_flip",
+  "manual_note": "Marseille Notre-Dame Vauban: nine type rows, only type 4 count 6, total 5; arith diff with many zero rows, no flip.",
+  "agree": true
+ },
+ {
+  "system_id": "lyft_chi",
+  "family": "Lyft",
+  "station_id": "a3b35e21-a135-11e9-9cda-0a87ae2ba916",
+  "name": "Orleans St & Chestnut St (NEXT Apts)",
+  "is_virtual_station": null,
+  "gbfs_version": "2.3",
+  "total_t0": 9,
+  "type_sum_t0": 17,
+  "total_t1": 9,
+  "type_sum_t1": 17,
+  "types_t1": [
+   {
+    "vehicle_type_id": "1",
+    "count": 5,
+    "form_factor": "bicycle"
+   },
+   {
+    "vehicle_type_id": "2",
+    "count": 4,
+    "form_factor": "bicycle"
+   },
+   {
+    "vehicle_type_id": "3",
+    "count": 8,
+    "form_factor": "scooter"
+   }
+  ],
+  "last_reported": 1798155628,
+  "feed_updated": 1798155646,
+  "audit_class": "arith_no_flip",
+  "manual_note": "Divvy Orleans St: bicycles 5+4=9=total, scooters 8 extra; large arith gap, boolean still agrees.",
+  "agree": true
+ },
+ {
+  "system_id": "lyft_chi",
+  "family": "Lyft",
+  "station_id": "a3aa91f4-a135-11e9-9cda-0a87ae2ba916",
+  "name": "Southport Ave & Diversey Pkwy",
+  "is_virtual_station": null,
+  "gbfs_version": "2.3",
+  "total_t0": 7,
+  "type_sum_t0": 8,
+  "total_t1": 7,
+  "type_sum_t1": 8,
+  "types_t1": [
+   {
+    "vehicle_type_id": "1",
+    "count": 2,
+    "form_factor": "bicycle"
+   },
+   {
+    "vehicle_type_id": "2",
+    "count": 5,
+    "form_factor": "bicycle"
+   },
+   {
+    "vehicle_type_id": "3",
+    "count": 1,
+    "form_factor": "scooter"
+   }
+  ],
+  "last_reported": 1798155558,
+  "feed_updated": 1798155646,
+  "audit_class": "arith_no_flip",
+  "manual_note": "Divvy Southport: bicycles 2+5=7=total, scooter 1; arith-only scooter pattern again.",
+  "agree": true
+ },
+ {
+  "system_id": "dott-copenhagen",
+  "family": "Dott",
+  "station_id": "244f33f0-2be7-4dc8-abab-8b47b6b5f980",
+  "name": "PRI-0679",
+  "is_virtual_station": true,
+  "total_t1": 0,
+  "type_sum_t1": 32,
+  "types_t1": [
+   {
+    "vehicle_type_id": "dott_bicycle",
+    "count": 32,
+    "form_factor": "bicycle"
+   }
+  ],
+  "stale": true,
+  "unresolved": false,
+  "last_reported": 1796542043,
+  "feed_updated": 1798155092,
+  "audit_class": "excluded",
+  "manual_note": "Excluded Copenhagen PRI-0679: total 0 vs 32 bicycles but stale last_reported; exclusion from strict agreed, would flip if added.",
+  "agree": true
+ },
+ {
+  "system_id": "dott-region-h",
+  "family": "Dott",
+  "station_id": "4592867a-0d12-4474-b03b-221f426b55bc",
+  "name": "678 Ballerup super Arena 2",
+  "is_virtual_station": true,
+  "total_t1": 0,
+  "type_sum_t1": 10,
+  "types_t1": [
+   {
+    "vehicle_type_id": "dott_bicycle",
+    "count": 10,
+    "form_factor": "bicycle"
+   }
+  ],
+  "stale": true,
+  "unresolved": false,
+  "last_reported": 1797354238,
+  "feed_updated": 1798155013,
+  "audit_class": "excluded",
+  "manual_note": "Excluded Ballerup Arena: 0 vs 10 bicycles, stale; exclusion agreed.",
+  "agree": true
+ },
+ {
+  "system_id": "dott-milton-keynes",
+  "family": "Dott",
+  "station_id": "e4dcfcd5-2dd6-48cc-8d64-09b77dadab10",
+  "name": "Point 489",
+  "is_virtual_station": true,
+  "total_t1": 0,
+  "type_sum_t1": 6,
+  "types_t1": [
+   {
+    "vehicle_type_id": "dott_scooter",
+    "count": 3,
+    "form_factor": "scooter"
+   },
+   {
+    "vehicle_type_id": "dott_bicycle",
+    "count": 3,
+    "form_factor": "bicycle"
+   }
+  ],
+  "stale": true,
+  "unresolved": false,
+  "last_reported": 1782932421,
+  "feed_updated": 1798155499,
+  "audit_class": "excluded",
+  "manual_note": "Excluded Milton Keynes Point 489: 3+3 vs total 0, stale; exclusion agreed.",
+  "agree": true
+ },
+ {
+  "system_id": "citiz_grand_est",
+  "family": "backend.citiz.fr",
+  "station_id": "225",
+  "name": "Briand",
+  "is_virtual_station": false,
+  "total_t1": 1,
+  "type_sum_t1": 1,
+  "types_t1": [
+   {
+    "vehicle_type_id": "19",
+    "count": 1,
+    "form_factor": "car"
+   }
+  ],
+  "stale": true,
+  "unresolved": false,
+  "last_reported": 1797238929,
+  "feed_updated": 1798155060,
+  "audit_class": "excluded",
+  "manual_note": "Excluded Citiz Briand physical car: 1/1 consistent but stale; exclusion is about freshness not disagreement.",
+  "agree": true
+ },
+ {
+  "system_id": "dott-abu-dhabi",
+  "family": "Dott",
+  "station_id": "2d65947f-062a-43ef-afd3-90cd1c22ae88",
+  "name": "New1 MZ2 - 22",
+  "is_virtual_station": true,
+  "total_t1": 0,
+  "type_sum_t1": 1,
+  "types_t1": [
+   {
+    "vehicle_type_id": "dott_scooter",
+    "count": 1,
+    "form_factor": "scooter"
+   }
+  ],
+  "stale": true,
+  "unresolved": false,
+  "last_reported": 1789388145,
+  "feed_updated": 1798154736,
+  "audit_class": "excluded",
+  "manual_note": "Excluded Dott Abu Dhabi New1: scooter 1 vs total 0, stale; exclusion agreed.",
+  "agree": true
+ },
+ {
+  "system_id": "dott-bordeaux",
+  "family": "Dott",
+  "station_id": "29624451-ea9f-4802-9386-58c320874940",
+  "name": "124 Cours de l'Yser",
+  "is_virtual_station": true,
+  "total_t1": 0,
+  "type_sum_t1": 4,
+  "types_t1": [
+   {
+    "vehicle_type_id": "dott_bicycle",
+    "count": 4,
+    "form_factor": "bicycle"
+   }
+  ],
+  "stale": true,
+  "unresolved": false,
+  "last_reported": 1797345661,
+  "feed_updated": 1798155245,
+  "audit_class": "excluded",
+  "manual_note": "Excluded Bordeaux Cours de l'Yser: 4 bicycles vs 0, stale; exclusion agreed.",
+  "agree": true
+ },
+ {
+  "system_id": "dott-milton-keynes",
+  "family": "Dott",
+  "station_id": "c18f15c5-011d-4cb4-97bf-9f18ea3d02d0",
+  "name": "Point 1949",
+  "is_virtual_station": true,
+  "total_t1": 0,
+  "type_sum_t1": 6,
+  "types_t1": [
+   {
+    "vehicle_type_id": "dott_scooter",
+    "count": 3,
+    "form_factor": "scooter"
+   },
+   {
+    "vehicle_type_id": "dott_bicycle",
+    "count": 3,
+    "form_factor": "bicycle"
+   }
+  ],
+  "stale": true,
+  "unresolved": false,
+  "last_reported": 1792850779,
+  "feed_updated": 1798155499,
+  "audit_class": "excluded",
+  "manual_note": "Excluded Milton Keynes Point 1949: 3+3 vs 0, stale; exclusion agreed.",
+  "agree": true
+ },
+ {
+  "system_id": "donkey_barcelona",
+  "family": "stables.donkey.bike",
+  "station_id": "33759",
+  "name": "Parc Ciutadella - lado Arco",
+  "is_virtual_station": true,
+  "total_t1": 0,
+  "type_sum_t1": 0,
+  "types_t1": [
+   {
+    "vehicle_type_id": "bike",
+    "count": 0,
+    "form_factor": "bicycle"
+   }
+  ],
+  "stale": true,
+  "unresolved": false,
+  "last_reported": 1794413463,
+  "feed_updated": 1798155097,
+  "audit_class": "excluded",
+  "manual_note": "Excluded Donkey Barcelona Ciutadella: 0/0 consistent but stale; correctly kept out of strict denom.",
+  "agree": true
+ },
+ {
+  "system_id": "dott-charleroi",
+  "family": "Dott",
+  "station_id": "a2c419b0-0704-47af-b115-8188d4a30038",
+  "name": "parking",
+  "is_virtual_station": true,
+  "total_t1": 0,
+  "type_sum_t1": 5,
+  "types_t1": [
+   {
+    "vehicle_type_id": "dott_scooter",
+    "count": 5,
+    "form_factor": "scooter"
+   }
+  ],
+  "stale": true,
+  "unresolved": false,
+  "last_reported": 1797436667,
+  "feed_updated": 1798154788,
+  "audit_class": "excluded",
+  "manual_note": "Excluded Charleroi 'parking': 5 scooters vs total 0, stale (pilot example); exclusion agreed.",
+  "agree": true
+ },
+ {
+  "system_id": "dott-copenhagen",
+  "family": "Dott",
+  "station_id": "4af0367f-3b55-4515-94d3-08678673eaa8",
+  "name": "INT-1741",
+  "is_virtual_station": true,
+  "total_t1": 0,
+  "type_sum_t1": 8,
+  "types_t1": [
+   {
+    "vehicle_type_id": "dott_bicycle",
+    "count": 8,
+    "form_factor": "bicycle"
+   }
+  ],
+  "stale": true,
+  "unresolved": false,
+  "last_reported": 1797434197,
+  "feed_updated": 1798155092,
+  "audit_class": "excluded",
+  "manual_note": "Excluded Copenhagen INT-1741: 8 bicycles vs total 0, stale; exclusion agreed.",
+  "agree": true
+ }
+]

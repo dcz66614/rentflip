@@ -1,0 +1,995 @@
+{
+ "frame_systems": 1291,
+ "t0_fetched_at": 1798154710,
+ "t1_fetched_at": 1798155756,
+ "t0_fetched_iso_utc": "2026-12-24T23:25:10Z",
+ "t1_fetched_iso_utc": "2026-12-24T23:42:36Z",
+ "gap_seconds": 1046,
+ "status_t0": {
+  "ok": 849,
+  "error": 114,
+  "no_station_status": 328
+ },
+ "status_t1": {
+  "ok": 850,
+  "error": 113,
+  "no_station_status": 328
+ },
+ "advancing_systems": 833,
+ "eligible_systems_both": 517,
+ "advancing_eligible_systems": 512,
+ "denom_stations": 147901,
+ "persistent_flip": 31948,
+ "headline_rate_pct": 21.6009,
+ "cluster_se_system_pct": 7.8041,
+ "cluster_se_family_pct": 17.815,
+ "flip_t0": 31979,
+ "flip_t1": 31968,
+ "arith_no_flip_t1": 536,
+ "flip_systems": [
+  {
+   "system_id": "dott-paris",
+   "family": "Dott",
+   "denom": 12265,
+   "persistent_flip": 12168
+  },
+  {
+   "system_id": "dott-bordeaux",
+   "family": "Dott",
+   "denom": 2373,
+   "persistent_flip": 2367
+  },
+  {
+   "system_id": "dott-brussels",
+   "family": "Dott",
+   "denom": 2329,
+   "persistent_flip": 2295
+  },
+  {
+   "system_id": "dott-ghent",
+   "family": "Dott",
+   "denom": 2270,
+   "persistent_flip": 2220
+  },
+  {
+   "system_id": "dott-copenhagen",
+   "family": "Dott",
+   "denom": 1729,
+   "persistent_flip": 1705
+  },
+  {
+   "system_id": "dott-lyon",
+   "family": "Dott",
+   "denom": 1614,
+   "persistent_flip": 1578
+  },
+  {
+   "system_id": "dott-tel-aviv",
+   "family": "Dott",
+   "denom": 1512,
+   "persistent_flip": 1512
+  },
+  {
+   "system_id": "dott-bristol",
+   "family": "Dott",
+   "denom": 1207,
+   "persistent_flip": 1176
+  },
+  {
+   "system_id": "dott-liege",
+   "family": "Dott",
+   "denom": 783,
+   "persistent_flip": 783
+  },
+  {
+   "system_id": "dott-charleroi",
+   "family": "Dott",
+   "denom": 669,
+   "persistent_flip": 669
+  },
+  {
+   "system_id": "dott-region-h",
+   "family": "Dott",
+   "denom": 580,
+   "persistent_flip": 568
+  },
+  {
+   "system_id": "dott-berlin",
+   "family": "Dott",
+   "denom": 548,
+   "persistent_flip": 548
+  },
+  {
+   "system_id": "dott-colchester",
+   "family": "Dott",
+   "denom": 491,
+   "persistent_flip": 483
+  },
+  {
+   "system_id": "dott-abu-dhabi",
+   "family": "Dott",
+   "denom": 433,
+   "persistent_flip": 433
+  },
+  {
+   "system_id": "dott-munich",
+   "family": "Dott",
+   "denom": 424,
+   "persistent_flip": 424
+  },
+  {
+   "system_id": "dott-munster",
+   "family": "Dott",
+   "denom": 380,
+   "persistent_flip": 380
+  },
+  {
+   "system_id": "dott-nottingham",
+   "family": "Dott",
+   "denom": 370,
+   "persistent_flip": 364
+  },
+  {
+   "system_id": "dott-milton-keynes",
+   "family": "Dott",
+   "denom": 262,
+   "persistent_flip": 261
+  },
+  {
+   "system_id": "dott-dubai",
+   "family": "Dott",
+   "denom": 225,
+   "persistent_flip": 225
+  },
+  {
+   "system_id": "dott-bath",
+   "family": "Dott",
+   "denom": 222,
+   "persistent_flip": 212
+  },
+  {
+   "system_id": "dott-cologne",
+   "family": "Dott",
+   "denom": 186,
+   "persistent_flip": 185
+  },
+  {
+   "system_id": "dott-leipzig",
+   "family": "Dott",
+   "denom": 137,
+   "persistent_flip": 137
+  },
+  {
+   "system_id": "clem-france",
+   "family": "Clem",
+   "denom": 425,
+   "persistent_flip": 112
+  },
+  {
+   "system_id": "dott-st.-gallen",
+   "family": "Dott",
+   "denom": 109,
+   "persistent_flip": 109
+  },
+  {
+   "system_id": "dott-siemu",
+   "family": "Dott",
+   "denom": 105,
+   "persistent_flip": 105
+  },
+  {
+   "system_id": "dott-rorschach",
+   "family": "Dott",
+   "denom": 104,
+   "persistent_flip": 104
+  },
+  {
+   "system_id": "dott-mons",
+   "family": "Dott",
+   "denom": 99,
+   "persistent_flip": 86
+  },
+  {
+   "system_id": "dott-zurich",
+   "family": "Dott",
+   "denom": 76,
+   "persistent_flip": 76
+  },
+  {
+   "system_id": "dott-bourgoin-jallieu",
+   "family": "Dott",
+   "denom": 67,
+   "persistent_flip": 67
+  },
+  {
+   "system_id": "dott-versailles-grand-parc",
+   "family": "Dott",
+   "denom": 62,
+   "persistent_flip": 62
+  },
+  {
+   "system_id": "dott-hannover",
+   "family": "Dott",
+   "denom": 60,
+   "persistent_flip": 60
+  },
+  {
+   "system_id": "dott-essen",
+   "family": "Dott",
+   "denom": 52,
+   "persistent_flip": 52
+  },
+  {
+   "system_id": "dott-roskilde",
+   "family": "Dott",
+   "denom": 49,
+   "persistent_flip": 49
+  },
+  {
+   "system_id": "dott-stuttgart",
+   "family": "Dott",
+   "denom": 44,
+   "persistent_flip": 44
+  },
+  {
+   "system_id": "dott-karlsruhe",
+   "family": "Dott",
+   "denom": 32,
+   "persistent_flip": 32
+  },
+  {
+   "system_id": "dott-heidelberg",
+   "family": "Dott",
+   "denom": 30,
+   "persistent_flip": 30
+  },
+  {
+   "system_id": "dott-heilbronn",
+   "family": "Dott",
+   "denom": 30,
+   "persistent_flip": 30
+  },
+  {
+   "system_id": "dott-friedrichshafen",
+   "family": "Dott",
+   "denom": 27,
+   "persistent_flip": 27
+  },
+  {
+   "system_id": "dott-basel",
+   "family": "Dott",
+   "denom": 26,
+   "persistent_flip": 26
+  },
+  {
+   "system_id": "dott-aachen",
+   "family": "Dott",
+   "denom": 25,
+   "persistent_flip": 25
+  },
+  {
+   "system_id": "dott-kaiserslautern",
+   "family": "Dott",
+   "denom": 25,
+   "persistent_flip": 25
+  },
+  {
+   "system_id": "dott-sbf",
+   "family": "Dott",
+   "denom": 21,
+   "persistent_flip": 21
+  },
+  {
+   "system_id": "dott-romanshorn",
+   "family": "Dott",
+   "denom": 20,
+   "persistent_flip": 20
+  },
+  {
+   "system_id": "dott-ludwigsburg",
+   "family": "Dott",
+   "denom": 17,
+   "persistent_flip": 17
+  },
+  {
+   "system_id": "clem-remi",
+   "family": "Clem",
+   "denom": 60,
+   "persistent_flip": 14
+  },
+  {
+   "system_id": "dott-riyadh",
+   "family": "Dott",
+   "denom": 10,
+   "persistent_flip": 10
+  },
+  {
+   "system_id": "lyft_chi",
+   "family": "Lyft",
+   "denom": 1182,
+   "persistent_flip": 10
+  },
+  {
+   "system_id": "dott-brunel-university",
+   "family": "Dott",
+   "denom": 8,
+   "persistent_flip": 8
+  },
+  {
+   "system_id": "dott-ras-al-khaimah",
+   "family": "Dott",
+   "denom": 8,
+   "persistent_flip": 8
+  },
+  {
+   "system_id": "dott-langenfeld",
+   "family": "Dott",
+   "denom": 7,
+   "persistent_flip": 7
+  },
+  {
+   "system_id": "dott-dubai-hills",
+   "family": "Dott",
+   "denom": 5,
+   "persistent_flip": 5
+  },
+  {
+   "system_id": "dott-potsdam",
+   "family": "Dott",
+   "denom": 5,
+   "persistent_flip": 5
+  },
+  {
+   "system_id": "dott-sharjah",
+   "family": "Dott",
+   "denom": 5,
+   "persistent_flip": 5
+  },
+  {
+   "system_id": "bicimad_madrid",
+   "family": "PBSC",
+   "denom": 669,
+   "persistent_flip": 2
+  },
+  {
+   "system_id": "dott-bochum",
+   "family": "Dott",
+   "denom": 1,
+   "persistent_flip": 1
+  },
+  {
+   "system_id": "velo_modalis_angouleme",
+   "family": "Fifteen",
+   "denom": 57,
+   "persistent_flip": 1
+  }
+ ],
+ "flip_system_count": 56,
+ "flip_families": {
+  "PBSC": 1,
+  "Clem": 2,
+  "Dott": 51,
+  "Lyft": 1,
+  "Fifteen": 1
+ },
+ "by_family": {
+  "Dott": {
+   "denom": 32138,
+   "persistent_flip": 31809,
+   "rate_pct": 98.9763
+  },
+  "Clem": {
+   "denom": 485,
+   "persistent_flip": 126,
+   "rate_pct": 25.9794
+  },
+  "Lyft": {
+   "denom": 5139,
+   "persistent_flip": 10,
+   "rate_pct": 0.1946
+  },
+  "PBSC": {
+   "denom": 6165,
+   "persistent_flip": 2,
+   "rate_pct": 0.0324
+  },
+  "Fifteen": {
+   "denom": 1734,
+   "persistent_flip": 1,
+   "rate_pct": 0.0577
+  },
+  "abmitlara": {
+   "denom": 15,
+   "persistent_flip": 0,
+   "rate_pct": 0.0
+  },
+  "ecovelo": {
+   "denom": 890,
+   "persistent_flip": 0,
+   "rate_pct": 0.0
+  },
+  "donkey": {
+   "denom": 7489,
+   "persistent_flip": 0,
+   "rate_pct": 0.0
+  },
+  "velobixi": {
+   "denom": 262,
+   "persistent_flip": 0,
+   "rate_pct": 0.0
+  },
+  "Bolt": {
+   "denom": 6,
+   "persistent_flip": 0,
+   "rate_pct": 0.0
+  },
+  "cykl": {
+   "denom": 14,
+   "persistent_flip": 0,
+   "rate_pct": 0.0
+  },
+  "optymo": {
+   "denom": 16,
+   "persistent_flip": 0,
+   "rate_pct": 0.0
+  },
+  "cyclocity": {
+   "denom": 2317,
+   "persistent_flip": 0,
+   "rate_pct": 0.0
+  },
+  "urbansharing": {
+   "denom": 2654,
+   "persistent_flip": 0,
+   "rate_pct": 0.0
+  },
+  "web": {
+   "denom": 1228,
+   "persistent_flip": 0,
+   "rate_pct": 0.0
+  },
+  "Bird": {
+   "denom": 11384,
+   "persistent_flip": 0,
+   "rate_pct": 0.0
+  },
+  "delijn": {
+   "denom": 268,
+   "persistent_flip": 0,
+   "rate_pct": 0.0
+  },
+  "mobidata-bw": {
+   "denom": 6716,
+   "persistent_flip": 0,
+   "rate_pct": 0.0
+  },
+  "car-ship": {
+   "denom": 11,
+   "persistent_flip": 0,
+   "rate_pct": 0.0
+  },
+  "citiz": {
+   "denom": 17,
+   "persistent_flip": 0,
+   "rate_pct": 0.0
+  },
+  "TIER": {
+   "denom": 1,
+   "persistent_flip": 0,
+   "rate_pct": 0.0
+  },
+  "rideflamingo": {
+   "denom": 119,
+   "persistent_flip": 0,
+   "rate_pct": 0.0
+  },
+  "ganxeta": {
+   "denom": 23,
+   "persistent_flip": 0,
+   "rate_pct": 0.0
+  },
+  "odpt": {
+   "denom": 15611,
+   "persistent_flip": 0,
+   "rate_pct": 0.0
+  },
+  "entur": {
+   "denom": 2074,
+   "persistent_flip": 0,
+   "rate_pct": 0.0
+  },
+  "Lime": {
+   "denom": 10530,
+   "persistent_flip": 0,
+   "rate_pct": 0.0
+  },
+  "linkalock": {
+   "denom": 119,
+   "persistent_flip": 0,
+   "rate_pct": 0.0
+  },
+  "moqo": {
+   "denom": 10,
+   "persistent_flip": 0,
+   "rate_pct": 0.0
+  },
+  "mobility-parc": {
+   "denom": 36,
+   "persistent_flip": 0,
+   "rate_pct": 0.0
+  },
+  "nextbike": {
+   "denom": 10908,
+   "persistent_flip": 0,
+   "rate_pct": 0.0
+  },
+  "share-birrer": {
+   "denom": 24,
+   "persistent_flip": 0,
+   "rate_pct": 0.0
+  },
+  "ilevia": {
+   "denom": 263,
+   "persistent_flip": 0,
+   "rate_pct": 0.0
+  },
+  "saint-etienne-metropole": {
+   "denom": 104,
+   "persistent_flip": 0,
+   "rate_pct": 0.0
+  },
+  "mecatran": {
+   "denom": 220,
+   "persistent_flip": 0,
+   "rate_pct": 0.0
+  },
+  "Voi": {
+   "denom": 28911,
+   "persistent_flip": 0,
+   "rate_pct": 0.0
+  }
+ },
+ "by_virtual": {
+  "unknown": {
+   "denom": 31856,
+   "persistent_flip": 136,
+   "rate_pct": 0.4269
+  },
+  "physical": {
+   "denom": 18654,
+   "persistent_flip": 3,
+   "rate_pct": 0.0161
+  },
+  "virtual": {
+   "denom": 97391,
+   "persistent_flip": 31809,
+   "rate_pct": 32.6611
+  }
+ },
+ "by_version": {
+  "2.1": {
+   "denom": 14,
+   "persistent_flip": 0,
+   "rate_pct": 0.0
+  },
+  "2.2": {
+   "denom": 12115,
+   "persistent_flip": 0,
+   "rate_pct": 0.0
+  },
+  "2.3": {
+   "denom": 107069,
+   "persistent_flip": 31819,
+   "rate_pct": 29.7182
+  },
+  "3.0": {
+   "denom": 28569,
+   "persistent_flip": 129,
+   "rate_pct": 0.4515
+  },
+  "3.1": {
+   "denom": 134,
+   "persistent_flip": 0,
+   "rate_pct": 0.0
+  }
+ },
+ "by_direction": {
+  "total0_type_pos": 31947,
+  "total_pos_type0": 1
+ },
+ "by_form_factor_flip_stations": {
+  "bicycle": 25418,
+  "car": 126,
+  "scooter": 12345
+ },
+ "largest_family": "Dott",
+ "excluding_largest_family": {
+  "denom": 115763,
+  "persistent_flip": 139,
+  "rate_pct": 0.1201
+ },
+ "excluding_dott_and_clem": {
+  "denom": 115278,
+  "persistent_flip": 13,
+  "rate_pct": 0.0113
+ },
+ "system_level_rate_pct": 10.9375,
+ "exclusions_t1": {
+  "stale": 19990,
+  "unresolved": 14
+ },
+ "sensitivities": {
+  "add_stale": {
+   "denom": 167522,
+   "persistent_flip": 43545,
+   "rate_pct": 25.9936,
+   "delta_pp_vs_headline": 4.3927,
+   "excluding_largest_family": {
+    "denom": 123763,
+    "persistent_flip": 144,
+    "rate_pct": 0.1164
+   }
+  },
+  "add_unresolved": {
+   "denom": 147915,
+   "persistent_flip": 31948,
+   "rate_pct": 21.5989,
+   "delta_pp_vs_headline": -0.002,
+   "excluding_largest_family": {
+    "denom": 115777,
+    "persistent_flip": 139,
+    "rate_pct": 0.1201
+   }
+  },
+  "absent_flags_eligible": {
+   "denom": 147901,
+   "persistent_flip": 31948,
+   "rate_pct": 21.6009,
+   "delta_pp_vs_headline": 0.0,
+   "excluding_largest_family": {
+    "denom": 115763,
+    "persistent_flip": 139,
+    "rate_pct": 0.1201
+   }
+  }
+ },
+ "nonadvancing_eligible_stations_t0": 4159,
+ "nonadvancing_attrition_bound_pct": [
+  21.0101,
+  23.7452
+ ],
+ "system_manski": {
+  "potential_systems": 964,
+  "known_no_station_systems": 327,
+  "flip_systems": 56,
+  "known_nonflip_systems": 777,
+  "unknown_systems": 131,
+  "bounds_pct": [
+   5.8091,
+   19.3983
+  ],
+  "fetch_error_systems_either_snapshot": 114
+ },
+ "examples_non_dott": [
+  {
+   "system_id": "bicimad_madrid",
+   "family": "PBSC",
+   "station_id": "1965",
+   "name": "482 - Metro Pueblo Nuevo",
+   "is_virtual_station": false,
+   "direction": "total0_type_pos",
+   "total_t0": 0,
+   "type_sum_t0": 1,
+   "total_t1": 0,
+   "type_sum_t1": 1,
+   "types": [
+    {
+     "vehicle_type_id": "EFIT",
+     "count": 1,
+     "form_factor": "bicycle",
+     "geofenced_count": 1
+    }
+   ]
+  },
+  {
+   "system_id": "bicimad_madrid",
+   "family": "PBSC",
+   "station_id": "1501",
+   "name": "98 - Plaza de Felipe II",
+   "is_virtual_station": false,
+   "direction": "total0_type_pos",
+   "total_t0": 0,
+   "type_sum_t0": 1,
+   "total_t1": 0,
+   "type_sum_t1": 1,
+   "types": [
+    {
+     "vehicle_type_id": "EFIT",
+     "count": 1,
+     "form_factor": "bicycle",
+     "geofenced_count": 1
+    }
+   ]
+  },
+  {
+   "system_id": "clem-france",
+   "family": "Clem",
+   "station_id": "clem-23789",
+   "name": "REMI - Brou",
+   "is_virtual_station": null,
+   "direction": "total0_type_pos",
+   "total_t0": 0,
+   "type_sum_t0": 1,
+   "total_t1": 0,
+   "type_sum_t1": 1,
+   "types": [
+    {
+     "vehicle_type_id": "peugeot-208",
+     "count": 1,
+     "form_factor": "car"
+    }
+   ]
+  },
+  {
+   "system_id": "clem-france",
+   "family": "Clem",
+   "station_id": "clem-23985",
+   "name": "MOUVAUTO - CAPSO - THEROUANNE MAIRIE",
+   "is_virtual_station": null,
+   "direction": "total0_type_pos",
+   "total_t0": 0,
+   "type_sum_t0": 1,
+   "total_t1": 0,
+   "type_sum_t1": 1,
+   "types": [
+    {
+     "vehicle_type_id": "peugeot-208",
+     "count": 1,
+     "form_factor": "car"
+    }
+   ]
+  },
+  {
+   "system_id": "clem-france",
+   "family": "Clem",
+   "station_id": "clem-2305",
+   "name": "LUMBRES Bonningues- VAE 2 - CCPL-M-16",
+   "is_virtual_station": null,
+   "direction": "total0_type_pos",
+   "total_t0": 0,
+   "type_sum_t0": 1,
+   "total_t1": 0,
+   "type_sum_t1": 1,
+   "types": [
+    {
+     "vehicle_type_id": "renault-zoe",
+     "count": 1,
+     "form_factor": "car"
+    }
+   ]
+  },
+  {
+   "system_id": "clem-france",
+   "family": "Clem",
+   "station_id": "clem-26040",
+   "name": "Residence Rive Nature 3 1",
+   "is_virtual_station": null,
+   "direction": "total0_type_pos",
+   "total_t0": 0,
+   "type_sum_t0": 1,
+   "total_t1": 0,
+   "type_sum_t1": 1,
+   "types": [
+    {
+     "vehicle_type_id": "renault-zoe",
+     "count": 1,
+     "form_factor": "car"
+    }
+   ]
+  },
+  {
+   "system_id": "clem-france",
+   "family": "Clem",
+   "station_id": "clem-24421",
+   "name": "Spassighjalta - Ciniccia 2",
+   "is_virtual_station": null,
+   "direction": "total0_type_pos",
+   "total_t0": 0,
+   "type_sum_t0": 1,
+   "total_t1": 0,
+   "type_sum_t1": 1,
+   "types": [
+    {
+     "vehicle_type_id": "renault-zoe",
+     "count": 1,
+     "form_factor": "car"
+    }
+   ]
+  },
+  {
+   "system_id": "lyft_chi",
+   "family": "Lyft",
+   "station_id": "a3a5bf01-a135-11e9-9cda-0a87ae2ba916",
+   "name": "Rush St & Hubbard St",
+   "is_virtual_station": null,
+   "direction": "total0_type_pos",
+   "total_t0": 0,
+   "type_sum_t0": 3,
+   "total_t1": 0,
+   "type_sum_t1": 3,
+   "types": [
+    {
+     "vehicle_type_id": "1",
+     "count": 0,
+     "form_factor": "bicycle"
+    },
+    {
+     "vehicle_type_id": "2",
+     "count": 0,
+     "form_factor": "bicycle"
+    },
+    {
+     "vehicle_type_id": "3",
+     "count": 3,
+     "form_factor": "scooter"
+    }
+   ]
+  },
+  {
+   "system_id": "lyft_chi",
+   "family": "Lyft",
+   "station_id": "2170720668030248368",
+   "name": "Milwaukee Ave & Wolfram St",
+   "is_virtual_station": null,
+   "direction": "total0_type_pos",
+   "total_t0": 0,
+   "type_sum_t0": 2,
+   "total_t1": 0,
+   "type_sum_t1": 2,
+   "types": [
+    {
+     "vehicle_type_id": "1",
+     "count": 0,
+     "form_factor": "bicycle"
+    },
+    {
+     "vehicle_type_id": "2",
+     "count": 0,
+     "form_factor": "bicycle"
+    },
+    {
+     "vehicle_type_id": "3",
+     "count": 2,
+     "form_factor": "scooter"
+    }
+   ]
+  },
+  {
+   "system_id": "lyft_chi",
+   "family": "Lyft",
+   "station_id": "2116172334493307456",
+   "name": "Green St & Chicago Ave",
+   "is_virtual_station": null,
+   "direction": "total0_type_pos",
+   "total_t0": 0,
+   "type_sum_t0": 5,
+   "total_t1": 0,
+   "type_sum_t1": 5,
+   "types": [
+    {
+     "vehicle_type_id": "1",
+     "count": 0,
+     "form_factor": "bicycle"
+    },
+    {
+     "vehicle_type_id": "2",
+     "count": 0,
+     "form_factor": "bicycle"
+    },
+    {
+     "vehicle_type_id": "3",
+     "count": 5,
+     "form_factor": "scooter"
+    }
+   ]
+  },
+  {
+   "system_id": "lyft_chi",
+   "family": "Lyft",
+   "station_id": "a3a6054c-a135-11e9-9cda-0a87ae2ba916",
+   "name": "Clybourn Ave & Division St",
+   "is_virtual_station": null,
+   "direction": "total0_type_pos",
+   "total_t0": 0,
+   "type_sum_t0": 6,
+   "total_t1": 0,
+   "type_sum_t1": 6,
+   "types": [
+    {
+     "vehicle_type_id": "1",
+     "count": 0,
+     "form_factor": "bicycle"
+    },
+    {
+     "vehicle_type_id": "2",
+     "count": 0,
+     "form_factor": "bicycle"
+    },
+    {
+     "vehicle_type_id": "3",
+     "count": 6,
+     "form_factor": "scooter"
+    }
+   ]
+  },
+  {
+   "system_id": "lyft_chi",
+   "family": "Lyft",
+   "station_id": "a3a46896-a135-11e9-9cda-0a87ae2ba916",
+   "name": "Wells St & Randolph St",
+   "is_virtual_station": null,
+   "direction": "total0_type_pos",
+   "total_t0": 0,
+   "type_sum_t0": 2,
+   "total_t1": 0,
+   "type_sum_t1": 2,
+   "types": [
+    {
+     "vehicle_type_id": "1",
+     "count": 0,
+     "form_factor": "bicycle"
+    },
+    {
+     "vehicle_type_id": "2",
+     "count": 0,
+     "form_factor": "bicycle"
+    },
+    {
+     "vehicle_type_id": "3",
+     "count": 2,
+     "form_factor": "scooter"
+    }
+   ]
+  },
+  {
+   "system_id": "velo_modalis_angouleme",
+   "family": "Fifteen",
+   "station_id": "st_d0lkt9smemg60qg04jog",
+   "name": "Linars - 4 routes",
+   "is_virtual_station": false,
+   "direction": "total_pos_type0",
+   "total_t0": 1,
+   "type_sum_t0": 0,
+   "total_t1": 1,
+   "type_sum_t1": 0,
+   "types": [
+    {
+     "vehicle_type_id": "1",
+     "count": 0,
+     "form_factor": "bicycle"
+    }
+   ]
+  }
+ ],
+ "reverse_flip_examples": [
+  {
+   "system_id": "velo_modalis_angouleme",
+   "family": "Fifteen",
+   "station_id": "st_d0lkt9smemg60qg04jog",
+   "name": "Linars - 4 routes",
+   "is_virtual_station": false,
+   "direction": "total_pos_type0",
+   "total_t0": 1,
+   "type_sum_t0": 0,
+   "total_t1": 1,
+   "type_sum_t1": 0,
+   "types": [
+    {
+     "vehicle_type_id": "1",
+     "count": 0,
+     "form_factor": "bicycle"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1382 @@
+{
+ "frame_systems": 1291,
+ "t0_fetched_at": 1798154710,
+ "t1_fetched_at": 1798155756,
+ "gap_seconds": 1046,
+ "status_t0": {
+  "ok": 849,
+  "error": 114,
+  "no_station_status": 328
+ },
+ "status_t1": {
+  "ok": 850,
+  "error": 113,
+  "no_station_status": 328
+ },
+ "eligible_systems_both": 517,
+ "advancing_systems": 512,
+ "denom_stations": 147901,
+ "persistent_flip": 31948,
+ "headline_rate_pct": 21.6009,
+ "cluster_se_pct": 7.8041,
+ "cluster_ci95_pct": [
+  6.3053,
+  36.8966
+ ],
+ "flip_t0": 31979,
+ "flip_t1": 31968,
+ "arith_no_flip_t1": 536,
+ "flip_systems": [
+  {
+   "system_id": "dott-paris",
+   "family": "Dott",
+   "denom": 12265,
+   "persistent_flip": 12168
+  },
+  {
+   "system_id": "dott-bordeaux",
+   "family": "Dott",
+   "denom": 2373,
+   "persistent_flip": 2367
+  },
+  {
+   "system_id": "dott-brussels",
+   "family": "Dott",
+   "denom": 2329,
+   "persistent_flip": 2295
+  },
+  {
+   "system_id": "dott-ghent",
+   "family": "Dott",
+   "denom": 2270,
+   "persistent_flip": 2220
+  },
+  {
+   "system_id": "dott-copenhagen",
+   "family": "Dott",
+   "denom": 1729,
+   "persistent_flip": 1705
+  },
+  {
+   "system_id": "dott-lyon",
+   "family": "Dott",
+   "denom": 1614,
+   "persistent_flip": 1578
+  },
+  {
+   "system_id": "dott-tel-aviv",
+   "family": "Dott",
+   "denom": 1512,
+   "persistent_flip": 1512
+  },
+  {
+   "system_id": "dott-bristol",
+   "family": "Dott",
+   "denom": 1207,
+   "persistent_flip": 1176
+  },
+  {
+   "system_id": "dott-liege",
+   "family": "Dott",
+   "denom": 783,
+   "persistent_flip": 783
+  },
+  {
+   "system_id": "dott-charleroi",
+   "family": "Dott",
+   "denom": 669,
+   "persistent_flip": 669
+  },
+  {
+   "system_id": "dott-region-h",
+   "family": "Dott",
+   "denom": 580,
+   "persistent_flip": 568
+  },
+  {
+   "system_id": "dott-berlin",
+   "family": "Dott",
+   "denom": 548,
+   "persistent_flip": 548
+  },
+  {
+   "system_id": "dott-colchester",
+   "family": "Dott",
+   "denom": 491,
+   "persistent_flip": 483
+  },
+  {
+   "system_id": "dott-abu-dhabi",
+   "family": "Dott",
+   "denom": 433,
+   "persistent_flip": 433
+  },
+  {
+   "system_id": "dott-munich",
+   "family": "Dott",
+   "denom": 424,
+   "persistent_flip": 424
+  },
+  {
+   "system_id": "dott-munster",
+   "family": "Dott",
+   "denom": 380,
+   "persistent_flip": 380
+  },
+  {
+   "system_id": "dott-nottingham",
+   "family": "Dott",
+   "denom": 370,
+   "persistent_flip": 364
+  },
+  {
+   "system_id": "dott-milton-keynes",
+   "family": "Dott",
+   "denom": 262,
+   "persistent_flip": 261
+  },
+  {
+   "system_id": "dott-dubai",
+   "family": "Dott",
+   "denom": 225,
+   "persistent_flip": 225
+  },
+  {
+   "system_id": "dott-bath",
+   "family": "Dott",
+   "denom": 222,
+   "persistent_flip": 212
+  },
+  {
+   "system_id": "dott-cologne",
+   "family": "Dott",
+   "denom": 186,
+   "persistent_flip": 185
+  },
+  {
+   "system_id": "dott-leipzig",
+   "family": "Dott",
+   "denom": 137,
+   "persistent_flip": 137
+  },
+  {
+   "system_id": "clem-france",
+   "family": "Clem",
+   "denom": 425,
+   "persistent_flip": 112
+  },
+  {
+   "system_id": "dott-st.-gallen",
+   "family": "Dott",
+   "denom": 109,
+   "persistent_flip": 109
+  },
+  {
+   "system_id": "dott-siemu",
+   "family": "Dott",
+   "denom": 105,
+   "persistent_flip": 105
+  },
+  {
+   "system_id": "dott-rorschach",
+   "family": "Dott",
+   "denom": 104,
+   "persistent_flip": 104
+  },
+  {
+   "system_id": "dott-mons",
+   "family": "Dott",
+   "denom": 99,
+   "persistent_flip": 86
+  },
+  {
+   "system_id": "dott-zurich",
+   "family": "Dott",
+   "denom": 76,
+   "persistent_flip": 76
+  },
+  {
+   "system_id": "dott-bourgoin-jallieu",
+   "family": "Dott",
+   "denom": 67,
+   "persistent_flip": 67
+  },
+  {
+   "system_id": "dott-versailles-grand-parc",
+   "family": "Dott",
+   "denom": 62,
+   "persistent_flip": 62
+  },
+  {
+   "system_id": "dott-hannover",
+   "family": "Dott",
+   "denom": 60,
+   "persistent_flip": 60
+  },
+  {
+   "system_id": "dott-essen",
+   "family": "Dott",
+   "denom": 52,
+   "persistent_flip": 52
+  },
+  {
+   "system_id": "dott-roskilde",
+   "family": "Dott",
+   "denom": 49,
+   "persistent_flip": 49
+  },
+  {
+   "system_id": "dott-stuttgart",
+   "family": "Dott",
+   "denom": 44,
+   "persistent_flip": 44
+  },
+  {
+   "system_id": "dott-karlsruhe",
+   "family": "Dott",
+   "denom": 32,
+   "persistent_flip": 32
+  },
+  {
+   "system_id": "dott-heidelberg",
+   "family": "Dott",
+   "denom": 30,
+   "persistent_flip": 30
+  },
+  {
+   "system_id": "dott-heilbronn",
+   "family": "Dott",
+   "denom": 30,
+   "persistent_flip": 30
+  },
+  {
+   "system_id": "dott-friedrichshafen",
+   "family": "Dott",
+   "denom": 27,
+   "persistent_flip": 27
+  },
+  {
+   "system_id": "dott-basel",
+   "family": "Dott",
+   "denom": 26,
+   "persistent_flip": 26
+  },
+  {
+   "system_id": "dott-aachen",
+   "family": "Dott",
+   "denom": 25,
+   "persistent_flip": 25
+  },
+  {
+   "system_id": "dott-kaiserslautern",
+   "family": "Dott",
+   "denom": 25,
+   "persistent_flip": 25
+  },
+  {
+   "system_id": "dott-sbf",
+   "family": "Dott",
+   "denom": 21,
+   "persistent_flip": 21
+  },
+  {
+   "system_id": "dott-romanshorn",
+   "family": "Dott",
+   "denom": 20,
+   "persistent_flip": 20
+  },
+  {
+   "system_id": "dott-ludwigsburg",
+   "family": "Dott",
+   "denom": 17,
+   "persistent_flip": 17
+  },
+  {
+   "system_id": "clem-remi",
+   "family": "Clem",
+   "denom": 60,
+   "persistent_flip": 14
+  },
+  {
+   "system_id": "dott-riyadh",
+   "family": "Dott",
+   "denom": 10,
+   "persistent_flip": 10
+  },
+  {
+   "system_id": "lyft_chi",
+   "family": "Lyft",
+   "denom": 1182,
+   "persistent_flip": 10
+  },
+  {
+   "system_id": "dott-brunel-university",
+   "family": "Dott",
+   "denom": 8,
+   "persistent_flip": 8
+  },
+  {
+   "system_id": "dott-ras-al-khaimah",
+   "family": "Dott",
+   "denom": 8,
+   "persistent_flip": 8
+  },
+  {
+   "system_id": "dott-langenfeld",
+   "family": "Dott",
+   "denom": 7,
+   "persistent_flip": 7
+  },
+  {
+   "system_id": "dott-dubai-hills",
+   "family": "Dott",
+   "denom": 5,
+   "persistent_flip": 5
+  },
+  {
+   "system_id": "dott-potsdam",
+   "family": "Dott",
+   "denom": 5,
+   "persistent_flip": 5
+  },
+  {
+   "system_id": "dott-sharjah",
+   "family": "Dott",
+   "denom": 5,
+   "persistent_flip": 5
+  },
+  {
+   "system_id": "bicimad_madrid",
+   "family": "PBSC",
+   "denom": 669,
+   "persistent_flip": 2
+  },
+  {
+   "system_id": "dott-bochum",
+   "family": "Dott",
+   "denom": 1,
+   "persistent_flip": 1
+  },
+  {
+   "system_id": "velo_modalis_angouleme",
+   "family": "gbfs.partners.fifteen.eu",
+   "denom": 57,
+   "persistent_flip": 1
+  }
+ ],
+ "flip_system_count": 56,
+ "flip_families": {
+  "PBSC": 1,
+  "Clem": 2,
+  "Dott": 51,
+  "Lyft": 1,
+  "gbfs.partners.fifteen.eu": 1
+ },
+ "by_family": {
+  "Dott": {
+   "denom": 32138,
+   "persistent_flip": 31809,
+   "rate_pct": 98.9763
+  },
+  "Clem": {
+   "denom": 485,
+   "persistent_flip": 126,
+   "rate_pct": 25.9794
+  },
+  "Lyft": {
+   "denom": 4267,
+   "persistent_flip": 10,
+   "rate_pct": 0.2344
+  },
+  "PBSC": {
+   "denom": 6165,
+   "persistent_flip": 2,
+   "rate_pct": 0.0324
+  },
+  "gbfs.partners.fifteen.eu": {
+   "denom": 1165,
+   "persistent_flip": 1,
+   "rate_pct": 0.0858
+  },
+  "abmitlara.de": {
+   "denom": 15,
+   "persistent_flip": 0,
+   "rate_pct": 0.0
+  },
+  "api.gbfs.v3.0.ecovelo.mobi": {
+   "denom": 890,
+   "persistent_flip": 0,
+   "rate_pct": 0.0
+  },
+  "stables.donkey.bike": {
+   "denom": 7489,
+   "persistent_flip": 0,
+   "rate_pct": 0.0
+  },
+  "gbfs.velobixi.com": {
+   "denom": 262,
+   "persistent_flip": 0,
+   "rate_pct": 0.0
+  },
+  "mds.bolt.eu": {
+   "denom": 6,
+   "persistent_flip": 0,
+   "rate_pct": 0.0
+  },
+  "www.cykl.nl": {
+   "denom": 14,
+   "persistent_flip": 0,
+   "rate_pct": 0.0
+  },
+  "gbfs.kappa.fifteen.eu": {
+   "denom": 260,
+   "persistent_flip": 0,
+   "rate_pct": 0.0
+  },
+  "data.optymo.fr": {
+   "denom": 16,
+   "persistent_flip": 0,
+   "rate_pct": 0.0
+  },
+  "api.cyclocity.fr": {
+   "denom": 2317,
+   "persistent_flip": 0,
+   "rate_pct": 0.0
+  },
+  "gbfs.urbansharing.com": {
+   "denom": 2654,
+   "persistent_flip": 0,
+   "rate_pct": 0.0
+  },
+  "beryl-gbfs-production.web.app": {
+   "denom": 1228,
+   "persistent_flip": 0,
+   "rate_pct": 0.0
+  },
+  "Bird": {
+   "denom": 11384,
+   "persistent_flip": 0,
+   "rate_pct": 0.0
+  },
+  "api.delijn.be": {
+   "denom": 268,
+   "persistent_flip": 0,
+   "rate_pct": 0.0
+  },
+  "gbfs.capitalbikeshare.com": {
+   "denom": 872,
+   "persistent_flip": 0,
+   "rate_pct": 0.0
+  },
+  "api.mobidata-bw.de": {
+   "denom": 7102,
+   "persistent_flip": 0,
+   "rate_pct": 0.0
+  },
+  "app.car-ship.jetzt": {
+   "denom": 11,
+   "persistent_flip": 0,
+   "rate_pct": 0.0
+  },
+  "backend.citiz.fr": {
+   "denom": 17,
+   "persistent_flip": 0,
+   "rate_pct": 0.0
+  },
+  "TIER": {
+   "denom": 1,
+   "persistent_flip": 0,
+   "rate_pct": 0.0
+  },
+  "data.rideflamingo.com": {
+   "denom": 119,
+   "persistent_flip": 0,
+   "rate_pct": 0.0
+  },
+  "gbfs.ganxeta.cat": {
+   "denom": 23,
+   "persistent_flip": 0,
+   "rate_pct": 0.0
+  },
+  "gbfs.graoulib.fifteen.eu": {
+   "denom": 58,
+   "persistent_flip": 0,
+   "rate_pct": 0.0
+  },
+  "api-public.odpt.org": {
+   "denom": 15611,
+   "persistent_flip": 0,
+   "rate_pct": 0.0
+  },
+  "api.entur.io": {
+   "denom": 2074,
+   "persistent_flip": 0,
+   "rate_pct": 0.0
+  },
+  "gbfs.omega.fifteen.eu": {
+   "denom": 226,
+   "persistent_flip": 0,
+   "rate_pct": 0.0
+  },
+  "Lime": {
+   "denom": 10497,
+   "persistent_flip": 0,
+   "rate_pct": 0.0
+  },
+  "app.linkalock.com": {
+   "denom": 119,
+   "persistent_flip": 0,
+   "rate_pct": 0.0
+  },
+  "portal.moqo.de": {
+   "denom": 10,
+   "persistent_flip": 0,
+   "rate_pct": 0.0
+  },
+  "www.mobility-parc.net": {
+   "denom": 36,
+   "persistent_flip": 0,
+   "rate_pct": 0.0
+  },
+  "nextbike": {
+   "denom": 10908,
+   "persistent_flip": 0,
+   "rate_pct": 0.0
+  },
+  "www.share-birrer.ch": {
+   "denom": 24,
+   "persistent_flip": 0,
+   "rate_pct": 0.0
+  },
+  "media.ilevia.fr": {
+   "denom": 263,
+   "persistent_flip": 0,
+   "rate_pct": 0.0
+  },
+  "api.saint-etienne-metropole.fr": {
+   "denom": 104,
+   "persistent_flip": 0,
+   "rate_pct": 0.0
+  },
+  "bdx.mecatran.com": {
+   "denom": 220,
+   "persistent_flip": 0,
+   "rate_pct": 0.0
+  },
+  "gbfs.theta.fifteen.eu": {
+   "denom": 25,
+   "persistent_flip": 0,
+   "rate_pct": 0.0
+  },
+  "Voi": {
+   "denom": 28558,
+   "persistent_flip": 0,
+   "rate_pct": 0.0
+  }
+ },
+ "by_virtual": {
+  "unknown": {
+   "denom": 31856,
+   "persistent_flip": 136,
+   "rate_pct": 0.4269
+  },
+  "physical": {
+   "denom": 18654,
+   "persistent_flip": 3,
+   "rate_pct": 0.0161
+  },
+  "virtual": {
+   "denom": 97391,
+   "persistent_flip": 31809,
+   "rate_pct": 32.6611
+  }
+ },
+ "by_version": {
+  "3.1": {
+   "denom": 134,
+   "persistent_flip": 0
+  },
+  "3.0": {
+   "denom": 28569,
+   "persistent_flip": 129
+  },
+  "2.2": {
+   "denom": 12115,
+   "persistent_flip": 0
+  },
+  "2.1": {
+   "denom": 14,
+   "persistent_flip": 0
+  },
+  "2.3": {
+   "denom": 107069,
+   "persistent_flip": 31819
+  }
+ },
+ "by_direction": {
+  "total0_type_pos": 31947,
+  "total_pos_type0": 1
+ },
+ "by_form_factor_flip_stations": {
+  "bicycle": 25418,
+  "car": 126,
+  "scooter": 12345
+ },
+ "largest_family": "Dott",
+ "excluding_largest_family": {
+  "denom": 115763,
+  "persistent_flip": 139,
+  "rate_pct": 0.1201
+ },
+ "system_level_rate_pct": 10.9375,
+ "exclusions_t1": {
+  "stale": 19990,
+  "unresolved": 14
+ },
+ "sensitivities": {
+  "add_stale": {
+   "denom": 163123,
+   "persistent_flip": 43537,
+   "rate_pct": 26.6897
+  },
+  "add_unresolved": {
+   "denom": 147914,
+   "persistent_flip": 31948,
+   "rate_pct": 21.599
+  },
+  "absent_flags_eligible": {
+   "denom": 147901,
+   "persistent_flip": 31948,
+   "rate_pct": 21.6009
+  }
+ },
+ "nonadvancing_eligible_stations_t0": 4159,
+ "manski_rate_pct": [
+  21.0101,
+  23.7452
+ ],
+ "examples_non_dott": [
+  {
+   "system_id": "bicimad_madrid",
+   "family": "PBSC",
+   "station_id": "1501",
+   "name": "98 - Plaza de Felipe II",
+   "is_virtual_station": false,
+   "total_t0": 0,
+   "type_sum_t0": 1,
+   "total_t1": 0,
+   "type_sum_t1": 1,
+   "types": [
+    {
+     "vehicle_type_id": "EFIT",
+     "count": 1,
+     "form_factor": "bicycle",
+     "geofenced_count": 1
+    }
+   ]
+  },
+  {
+   "system_id": "bicimad_madrid",
+   "family": "PBSC",
+   "station_id": "1965",
+   "name": "482 - Metro Pueblo Nuevo",
+   "is_virtual_station": false,
+   "total_t0": 0,
+   "type_sum_t0": 1,
+   "total_t1": 0,
+   "type_sum_t1": 1,
+   "types": [
+    {
+     "vehicle_type_id": "EFIT",
+     "count": 1,
+     "form_factor": "bicycle",
+     "geofenced_count": 1
+    }
+   ]
+  },
+  {
+   "system_id": "clem-france",
+   "family": "Clem",
+   "station_id": "clem-26013",
+   "name": "Res Promenade des jardins",
+   "is_virtual_station": null,
+   "total_t0": 0,
+   "type_sum_t0": 1,
+   "total_t1": 0,
+   "type_sum_t1": 1,
+   "types": [
+    {
+     "vehicle_type_id": "peugeot-208",
+     "count": 1,
+     "form_factor": "car"
+    }
+   ]
+  },
+  {
+   "system_id": "clem-france",
+   "family": "Clem",
+   "station_id": "clem-2284",
+   "name": "LUMBRES Seninghem - VAE 1 - CCPL-M-13",
+   "is_virtual_station": null,
+   "total_t0": 0,
+   "type_sum_t0": 1,
+   "total_t1": 0,
+   "type_sum_t1": 1,
+   "types": [
+    {
+     "vehicle_type_id": "renault-zoe",
+     "count": 1,
+     "form_factor": "car"
+    }
+   ]
+  },
+  {
+   "system_id": "clem-france",
+   "family": "Clem",
+   "station_id": "clem-20601",
+   "name": "456.BZH - Questembert Co - Twingo bleue",
+   "is_virtual_station": null,
+   "total_t0": 0,
+   "type_sum_t0": 1,
+   "total_t1": 0,
+   "type_sum_t1": 1,
+   "types": [
+    {
+     "vehicle_type_id": "renault-twingo",
+     "count": 1,
+     "form_factor": "car"
+    }
+   ]
+  },
+  {
+   "system_id": "clem-france",
+   "family": "Clem",
+   "station_id": "clem-26061",
+   "name": "ESTUAIRE St Ciers sur Gironde 2",
+   "is_virtual_station": null,
+   "total_t0": 0,
+   "type_sum_t0": 1,
+   "total_t1": 0,
+   "type_sum_t1": 1,
+   "types": [
+    {
+     "vehicle_type_id": "renault-zoe",
+     "count": 1,
+     "form_factor": "car"
+    }
+   ]
+  },
+  {
+   "system_id": "clem-france",
+   "family": "Clem",
+   "station_id": "clem-20634",
+   "name": "REMI - Plou - Brouillamnon",
+   "is_virtual_station": null,
+   "total_t0": 0,
+   "type_sum_t0": 1,
+   "total_t1": 0,
+   "type_sum_t1": 1,
+   "types": [
+    {
+     "vehicle_type_id": "peugeot-e208",
+     "count": 1,
+     "form_factor": "car"
+    }
+   ]
+  },
+  {
+   "system_id": "clem-france",
+   "family": "Clem",
+   "station_id": "clem-1934",
+   "name": "Lantenne Vertiere - Salle Polyvalente - e-NV 200",
+   "is_virtual_station": null,
+   "total_t0": 0,
+   "type_sum_t0": 1,
+   "total_t1": 0,
+   "type_sum_t1": 1,
+   "types": [
+    {
+     "vehicle_type_id": "nissan-e-nv200",
+     "count": 1,
+     "form_factor": "car"
+    }
+   ]
+  },
+  {
+   "system_id": "clem-france",
+   "family": "Clem",
+   "station_id": "clem-2306",
+   "name": "LUMBRES Zudausques - VAE 1 - CCPL-M-8",
+   "is_virtual_station": null,
+   "total_t0": 0,
+   "type_sum_t0": 1,
+   "total_t1": 0,
+   "type_sum_t1": 1,
+   "types": [
+    {
+     "vehicle_type_id": "renault-zoe",
+     "count": 1,
+     "form_factor": "car"
+    }
+   ]
+  },
+  {
+   "system_id": "clem-france",
+   "family": "Clem",
+   "station_id": "clem-24265",
+   "name": "MILLANDY - Meudon 2",
+   "is_virtual_station": null,
+   "total_t0": 0,
+   "type_sum_t0": 1,
+   "total_t1": 0,
+   "type_sum_t1": 1,
+   "types": [
+    {
+     "vehicle_type_id": "renault-zoe",
+     "count": 1,
+     "form_factor": "car"
+    }
+   ]
+  },
+  {
+   "system_id": "clem-france",
+   "family": "Clem",
+   "station_id": "clem-24057",
+   "name": "Bugey Sud - Belley 1",
+   "is_virtual_station": null,
+   "total_t0": 0,
+   "type_sum_t0": 1,
+   "total_t1": 0,
+   "type_sum_t1": 1,
+   "types": [
+    {
+     "vehicle_type_id": "peugeot-208",
+     "count": 1,
+     "form_factor": "car"
+    }
+   ]
+  },
+  {
+   "system_id": "clem-france",
+   "family": "Clem",
+   "station_id": "clem-26034",
+   "name": "Residence Rive Nature 2 1",
+   "is_virtual_station": null,
+   "total_t0": 0,
+   "type_sum_t0": 1,
+   "total_t1": 0,
+   "type_sum_t1": 1,
+   "types": [
+    {
+     "vehicle_type_id": "renault-zoe",
+     "count": 1,
+     "form_factor": "car"
+    }
+   ]
+  },
+  {
+   "system_id": "clem-france",
+   "family": "Clem",
+   "station_id": "clem-26049",
+   "name": "Residence Rive Nature 5 2",
+   "is_virtual_station": null,
+   "total_t0": 0,
+   "type_sum_t0": 1,
+   "total_t1": 0,
+   "type_sum_t1": 1,
+   "types": [
+    {
+     "vehicle_type_id": "renault-zoe",
+     "count": 1,
+     "form_factor": "car"
+    }
+   ]
+  },
+  {
+   "system_id": "clem-france",
+   "family": "Clem",
+   "station_id": "clem-24395",
+   "name": "St Germain Laye - Res Armagis 2",
+   "is_virtual_station": null,
+   "total_t0": 0,
+   "type_sum_t0": 1,
+   "total_t1": 0,
+   "type_sum_t1": 1,
+   "types": [
+    {
+     "vehicle_type_id": "renault-zoe",
+     "count": 1,
+     "form_factor": "car"
+    }
+   ]
+  },
+  {
+   "system_id": "clem-france",
+   "family": "Clem",
+   "station_id": "clem-26052",
+   "name": "Residence Rive Nature 5 1",
+   "is_virtual_station": null,
+   "total_t0": 0,
+   "type_sum_t0": 1,
+   "total_t1": 0,
+   "type_sum_t1": 1,
+   "types": [
+    {
+     "vehicle_type_id": "renault-zoe",
+     "count": 1,
+     "form_factor": "car"
+    }
+   ]
+  },
+  {
+   "system_id": "clem-france",
+   "family": "Clem",
+   "station_id": "clem-1068",
+   "name": "AUTOFREE61 Lyautey Alencon Zoe (40)",
+   "is_virtual_station": null,
+   "total_t0": 0,
+   "type_sum_t0": 1,
+   "total_t1": 0,
+   "type_sum_t1": 1,
+   "types": [
+    {
+     "vehicle_type_id": "renault-zoe",
+     "count": 1,
+     "form_factor": "car"
+    }
+   ]
+  },
+  {
+   "system_id": "clem-france",
+   "family": "Clem",
+   "station_id": "clem-23789",
+   "name": "REMI - Brou",
+   "is_virtual_station": null,
+   "total_t0": 0,
+   "type_sum_t0": 1,
+   "total_t1": 0,
+   "type_sum_t1": 1,
+   "types": [
+    {
+     "vehicle_type_id": "peugeot-208",
+     "count": 1,
+     "form_factor": "car"
+    }
+   ]
+  },
+  {
+   "system_id": "clem-france",
+   "family": "Clem",
+   "station_id": "clem-19166",
+   "name": "MOUVNGO - Sable-sur-Sarthe - Place de la gare",
+   "is_virtual_station": null,
+   "total_t0": 0,
+   "type_sum_t0": 1,
+   "total_t1": 0,
+   "type_sum_t1": 1,
+   "types": [
+    {
+     "vehicle_type_id": "renault-zoe",
+     "count": 1,
+     "form_factor": "car"
+    }
+   ]
+  },
+  {
+   "system_id": "clem-france",
+   "family": "Clem",
+   "station_id": "clem-20600",
+   "name": "456.BZH - Questembert Co - Twingo Blanche",
+   "is_virtual_station": null,
+   "total_t0": 0,
+   "type_sum_t0": 1,
+   "total_t1": 0,
+   "type_sum_t1": 1,
+   "types": [
+    {
+     "vehicle_type_id": "renault-twingo",
+     "count": 1,
+     "form_factor": "car"
+    }
+   ]
+  },
+  {
+   "system_id": "clem-france",
+   "family": "Clem",
+   "station_id": "clem-24419",
+   "name": "Spassighjalta - Ciniccia 1",
+   "is_virtual_station": null,
+   "total_t0": 0,
+   "type_sum_t0": 1,
+   "total_t1": 0,
+   "type_sum_t1": 1,
+   "types": [
+    {
+     "vehicle_type_id": "renault-e-tech",
+     "count": 1,
+     "form_factor": "car"
+    }
+   ]
+  },
+  {
+   "system_id": "clem-france",
+   "family": "Clem",
+   "station_id": "clem-26031",
+   "name": "Residence Rive Nature 2 2",
+   "is_virtual_station": null,
+   "total_t0": 0,
+   "type_sum_t0": 1,
+   "total_t1": 0,
+   "type_sum_t1": 1,
+   "types": [
+    {
+     "vehicle_type_id": "renault-zoe",
+     "count": 1,
+     "form_factor": "car"
+    }
+   ]
+  },
+  {
+   "system_id": "clem-france",
+   "family": "Clem",
+   "station_id": "clem-20602",
+   "name": "OPAC de l Oise - Les Jardins Bourdais - Margency",
+   "is_virtual_station": null,
+   "total_t0": 0,
+   "type_sum_t0": 1,
+   "total_t1": 0,
+   "type_sum_t1": 1,
+   "types": [
+    {
+     "vehicle_type_id": "renault-zoe",
+     "count": 1,
+     "form_factor": "car"
+    }
+   ]
+  },
+  {
+   "system_id": "clem-france",
+   "family": "Clem",
+   "station_id": "clem-24075",
+   "name": "Le clos saint louis 2 2",
+   "is_virtual_station": null,
+   "total_t0": 0,
+   "type_sum_t0": 1,
+   "total_t1": 0,
+   "type_sum_t1": 1,
+   "types": [
+    {
+     "vehicle_type_id": "renault-zoe",
+     "count": 1,
+     "form_factor": "car"
+    }
+   ]
+  },
+  {
+   "system_id": "clem-france",
+   "family": "Clem",
+   "station_id": "clem-2266",
+   "name": "LUMBRES Wavrans - VAE 3 - CCPL-M-7",
+   "is_virtual_station": null,
+   "total_t0": 0,
+   "type_sum_t0": 1,
+   "total_t1": 0,
+   "type_sum_t1": 1,
+   "types": [
+    {
+     "vehicle_type_id": "renault-zoe",
+     "count": 1,
+     "form_factor": "car"
+    }
+   ]
+  },
+  {
+   "system_id": "clem-france",
+   "family": "Clem",
+   "station_id": "clem-1935",
+   "name": "Lantenne Vertiere - Salle Polyvalente - Zoe",
+   "is_virtual_station": null,
+   "total_t0": 0,
+   "type_sum_t0": 1,
+   "total_t1": 0,
+   "type_sum_t1": 1,
+   "types": [
+    {
+     "vehicle_type_id": "renault-zoe",
+     "count": 1,
+     "form_factor": "car"
+    }
+   ]
+  },
+  {
+   "system_id": "clem-france",
+   "family": "Clem",
+   "station_id": "clem-24429",
+   "name": "Domaine du Parc Mansart 2 2",
+   "is_virtual_station": null,
+   "total_t0": 0,
+   "type_sum_t0": 1,
+   "total_t1": 0,
+   "type_sum_t1": 1,
+   "types": [
+    {
+     "vehicle_type_id": "renault-zoe",
+     "count": 1,
+     "form_factor": "car"
+    }
+   ]
+  },
+  {
+   "system_id": "clem-france",
+   "family": "Clem",
+   "station_id": "clem-2283",
+   "name": "Lumbres - VAE 4 - CCPL-M-4",
+   "is_virtual_station": null,
+   "total_t0": 0,
+   "type_sum_t0": 1,
+   "total_t1": 0,
+   "type_sum_t1": 1,
+   "types": [
+    {
+     "vehicle_type_id": "renault-zoe",
+     "count": 1,
+     "form_factor": "car"
+    }
+   ]
+  },
+  {
+   "system_id": "clem-france",
+   "family": "Clem",
+   "station_id": "clem-24069",
+   "name": "Le clos saint louis 1 1",
+   "is_virtual_station": null,
+   "total_t0": 0,
+   "type_sum_t0": 1,
+   "total_t1": 0,
+   "type_sum_t1": 1,
+   "types": [
+    {
+     "vehicle_type_id": "mg-mg4",
+     "count": 1,
+     "form_factor": "car"
+    }
+   ]
+  },
+  {
+   "system_id": "clem-france",
+   "family": "Clem",
+   "station_id": "clem-24059",
+   "name": "Bugey Sud - Belley 2",
+   "is_virtual_station": null,
+   "total_t0": 0,
+   "type_sum_t0": 1,
+   "total_t1": 0,
+   "type_sum_t1": 1,
+   "types": [
+    {
+     "vehicle_type_id": "peugeot-e-rifter",
+     "count": 1,
+     "form_factor": "car"
+    }
+   ]
+  },
+  {
+   "system_id": "clem-france",
+   "family": "Clem",
+   "station_id": "clem-1764",
+   "name": "MOUVNGO - Le Lude",
+   "is_virtual_station": null,
+   "total_t0": 0,
+   "type_sum_t0": 1,
+   "total_t1": 0,
+   "type_sum_t1": 1,
+   "types": [
+    {
+     "vehicle_type_id": "renault-zoe",
+     "count": 1,
+     "form_factor": "car"
+    }
+   ]
+  },
+  {
+   "system_id": "clem-france",
+   "family": "Clem",
+   "station_id": "clem-24263",
+   "name": "MILLANDY - Meudon 1",
+   "is_virtual_station": null,
+   "total_t0": 0,
+   "type_sum_t0": 1,
+   "total_t1": 0,
+   "type_sum_t1": 1,
+   "types": [
+    {
+     "vehicle_type_id": "ds-3-crossback-ds-3-e-tense",
+     "count": 1,
+     "form_factor": "car"
+    }
+   ]
+  },
+  {
+   "system_id": "clem-france",
+   "family": "Clem",
+   "station_id": "clem-23951",
+   "name": "Saint-Eloy Voiturette HF-405-KT",
+   "is_virtual_station": null,
+   "total_t0": 0,
+   "type_sum_t0": 1,
+   "total_t1": 0,
+   "type_sum_t1": 1,
+   "types": [
+    {
+     "vehicle_type_id": "aixam-e-minauto",
+     "count": 1,
+     "form_factor": "car"
+    }
+   ]
+  },
+  {
+   "system_id": "clem-france",
+   "family": "Clem",
+   "station_id": "clem-20954",
+   "name": "City Mobilit\u00e9 - Pointe Simon 1 1",
+   "is_virtual_station": null,
+   "total_t0": 0,
+   "type_sum_t0": 1,
+   "total_t1": 0,
+   "type_sum_t1": 1,
+   "types": [
+    {
+     "vehicle_type_id": "dacia-spring",
+     "count": 1,
+     "form_factor": "car"
+    }
+   ]
+  },
+  {
+   "system_id": "clem-france",
+   "family": "Clem",
+   "station_id": "clem-19170",
+   "name": "MOUVNGO - Sable Pkg Michel Vielle Zoe",
+   "is_virtual_station": null,
+   "total_t0": 0,
+   "type_sum_t0": 1,
+   "total_t1": 0,
+   "type_sum_t1": 1,
+   "types": [
+    {
+     "vehicle_type_id": "nissan-micra",
+     "count": 1,
+     "form_factor": "car"
+    }
+   ]
+  },
+  {
+   "system_id": "clem-france",
+   "family": "Clem",
+   "station_id": "clem-23948",
+   "name": "Ambert Scooter HC-065-LJ",
+   "is_virtual_station": null,
+   "total_t0": 0,
+   "type_sum_t0": 1,
+   "total_t1": 0,
+   "type_sum_t1": 1,
+   "types": [
+    {
+     "vehicle_type_id": "renault-zoe",
+     "count": 1,
+     "form_factor": "car"
+    }
+   ]
+  },
+  {
+   "system_id": "clem-france",
+   "family": "Clem",
+   "station_id": "clem-20936",
+   "name": "Nuances / STATION N\u00b005 - PK RDC N\u00b010 Zoe-EH-765-VT",
+   "is_virtual_station": null,
+   "total_t0": 0,
+   "type_sum_t0": 1,
+   "total_t1": 0,
+   "type_sum_t1": 1,
+   "types": [
+    {
+     "vehicle_type_id": "renault-zoe",
+     "count": 1,
+     "form_factor": "car"
+    }
+   ]
+  },
+  {
+   "system_id": "clem-france",
+   "family": "Clem",
+   "station_id": "clem-21484",
+   "name": "Mont-Dore Voiture FG-024-EA",
+   "is_virtual_station": null,
+   "total_t0": 0,
+   "type_sum_t0": 1,
+   "total_t1": 0,
+   "type_sum_t1": 1,
+   "types": [
+    {
+     "vehicle_type_id": "renault-modus",
+     "count": 1,
+     "form_factor": "car"
+    }
+   ]
+  },
+  {
+   "system_id": "clem-france",
+   "family": "Clem",
+   "station_id": "clem-26040",
+   "name": "Residence Rive Nature 3 1",
+   "is_virtual_station": null,
+   "total_t0": 0,
+   "type_sum_t0": 1,
+   "total_t1": 0,
+   "type_sum_t1": 1,
+   "types": [
+    {
+     "vehicle_type_id": "renault-zoe",
+     "count": 1,
+     "form_factor": "car"
+    }
+   ]
+  },
+  {
+   "system_id": "clem-france",
+   "family": "Clem",
+   "station_id": "clem-24461",
+   "name": "PIERREFITTE NINJA 1",
+   "is_virtual_station": null,
+   "total_t0": 0,
+   "type_sum_t0": 1,
+   "total_t1": 0,
+   "type_sum_t1": 1,
+   "types": [
+    {
+     "vehicle_type_id": "renault-zoe",
+     "count": 1,
+     "form_factor": "car"
+    }
+   ]
+  },
+  {
+   "system_id": "clem-france",
+   "family": "Clem",
+   "station_id": "clem-24121",
+   "name": "NiVa Chatillon en Bazois",
+   "is_virtual_station": null,
+   "total_t0": 0,
+   "type_sum_t0": 1,
+   "total_t1": 0,
+   "type_sum_t1": 1,
+   "types": [
+    {
+     "vehicle_type_id": "peugeot-208",
+     "count": 1,
+     "form_factor": "car"
+    }
+   ]
+  }
+ ]
+}

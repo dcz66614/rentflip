@@ -1,0 +1,201 @@
+[
+ {
+  "system_id": "bicimad_madrid",
+  "name": "bicimad",
+  "country": "ES",
+  "versions": "1.1 ; 2.3 ; 3.0",
+  "status": "ok",
+  "feeds": [
+   "gbfs_versions",
+   "geofencing_zones",
+   "station_information",
+   "station_status",
+   "system_information",
+   "system_pricing_plans",
+   "system_regions",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:03:56Z",
+  "ttl": 8,
+  "n_stations": 682,
+  "eligible": 670,
+  "arith_diff": 143,
+  "flip": 3,
+  "examples": [
+   {
+    "station_id": "1501",
+    "name": [
+     {
+      "text": "98 - Plaza de Felipe II",
+      "language": "en"
+     },
+     {
+      "text": "98 - Plaza de Felipe II",
+      "language": "fr"
+     },
+     {
+      "text": "98 - Plaza de Felipe II",
+      "language": "nl"
+     },
+     {
+      "text": "98 - Plaza de Felipe II",
+      "language": "es"
+     }
+    ],
+    "is_virtual_station": false,
+    "total": 0,
+    "type_sum": 1,
+    "types": [
+     {
+      "vehicle_type_id": "EFIT",
+      "count": 1,
+      "geofenced_count": 1
+     }
+    ],
+    "last_reported": "2026-12-24T23:03:38.146Z"
+   },
+   {
+    "station_id": "1965",
+    "name": [
+     {
+      "text": "482 - Metro Pueblo Nuevo",
+      "language": "en"
+     },
+     {
+      "text": "482 - Metro Pueblo Nuevo",
+      "language": "fr"
+     },
+     {
+      "text": "482 - Metro Pueblo Nuevo",
+      "language": "nl"
+     },
+     {
+      "text": "482 - Metro Pueblo Nuevo",
+      "language": "es"
+     }
+    ],
+    "is_virtual_station": false,
+    "total": 0,
+    "type_sum": 1,
+    "types": [
+     {
+      "vehicle_type_id": "EFIT",
+      "count": 1,
+      "geofenced_count": 1
+     }
+    ],
+    "last_reported": "2026-12-24T23:03:09.377Z"
+   },
+   {
+    "station_id": "2477",
+    "name": [
+     {
+      "text": "Parking Recoletos - Estaci\u00f3n Virtual",
+      "language": "en"
+     },
+     {
+      "text": "Parking Recoletos - Estaci\u00f3n Virtual",
+      "language": "fr"
+     },
+     {
+      "text": "Parking Recoletos - Estaci\u00f3n Virtual",
+      "language": "nl"
+     },
+     {
+      "text": "Parking Recoletos - Estaci\u00f3n Virtual",
+      "language": "es"
+     }
+    ],
+    "is_virtual_station": true,
+    "total": 0,
+    "type_sum": 2,
+    "types": [
+     {
+      "vehicle_type_id": "EFIT",
+      "count": 2,
+      "geofenced_count": 2
+     }
+    ],
+    "last_reported": "1970-01-01T00:00:00Z"
+   }
+  ]
+ },
+ {
+  "system_id": "clem-france",
+  "name": "Clem",
+  "country": "FR",
+  "versions": "3.0",
+  "status": "ok",
+  "feeds": [
+   "station_information",
+   "station_status",
+   "system_information",
+   "vehicle_types"
+  ],
+  "last_updated": "2026-12-24T23:03:26.000Z",
+  "ttl": 60,
+  "n_stations": 425,
+  "eligible": 425,
+  "arith_diff": 114,
+  "flip": 114,
+  "examples": [
+   {
+    "station_id": "clem-26064",
+    "name": [
+     {
+      "text": "ESTUAIRE St Ciers sur Gironde 1",
+      "language": "fr"
+     }
+    ],
+    "is_virtual_station": null,
+    "total": 0,
+    "type_sum": 1,
+    "types": [
+     {
+      "vehicle_type_id": "dacia-spring",
+      "count": 1
+     }
+    ],
+    "last_reported": "2026-12-24T23:03:57.091Z"
+   },
+   {
+    "station_id": "clem-26061",
+    "name": [
+     {
+      "text": "ESTUAIRE St Ciers sur Gironde 2",
+      "language": "fr"
+     }
+    ],
+    "is_virtual_station": null,
+    "total": 0,
+    "type_sum": 1,
+    "types": [
+     {
+      "vehicle_type_id": "renault-zoe",
+      "count": 1
+     }
+    ],
+    "last_reported": "2026-12-24T23:03:57.091Z"
+   },
+   {
+    "station_id": "clem-26055",
+    "name": [
+     {
+      "text": "Falaise rue marche POTIGNY -Spring",
+      "language": "fr"
+     }
+    ],
+    "is_virtual_station": null,
+    "total": 0,
+    "type_sum": 1,
+    "types": [
+     {
+      "vehicle_type_id": "dacia-spring",
+      "count": 1
+     }
+    ],
+    "last_reported": "2026-12-24T23:03:57.091Z"
+   }
+  ]
+ }
+]

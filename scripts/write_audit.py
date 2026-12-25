@@ -1,0 +1,81 @@
+#!/usr/bin/env python3
+import json, math
+cases=json.load(open('data/audit_cases.json'))
+notes=[
+"Heidelberg Akademiestrasse virtual point: total 0 both snapshots, 5 dott_scooter in breakdown; flip agreed, scooter-only.",
+"Brussels Ville 248: 5 scooters + 5 bicycles =10 against total 0 twice; not a scooter-only artefact since bicycles also omitted from total.",
+"Milton Keynes Point 1058: 3+3 mixed fleet, total 0 both times; flip agreed.",
+"Anderlecht 14: 5 dott_bicycle, total 0; bicycle-only flip refutes 'total counts bikes only' as full explanation.",
+"Ghent hub_10722: 3 bicycles vs total 0, unchanged; flip agreed.",
+"Paris id_38885: 3 bicycles, total 0 both snapshots; systematic placeholder-like count 3 noted.",
+"Paris id_53174: again exactly 3 bicycles vs 0; same pattern as other Paris ids, flip agreed.",
+"Paris id_34922: 3 bicycles vs total 0; third Paris case with identical 3, suggests capacity-like default.",
+"Uccle ARV 246: 2 bicycles vs total 0 twice; flip agreed.",
+"Charleroi Point 301: 5 scooters vs total 0; matches pilot system pattern exactly.",
+"Paris id_50367: 3 bicycles vs 0; flip agreed, count-3 recurrence noted.",
+"Lyon 4 Colonnes: 10 scooters vs total 0, stable; flip agreed.",
+"Copenhagen PRI-0175: 7 bicycles vs total 0; flip agreed outside francophone systems too.",
+"Paris id_35081: 3 bicycles vs total 0 both times; flip agreed.",
+"Lyon Cours General Giraud: 6 scooters vs 0; flip agreed.",
+"Clem Sable Michel Vielle: one Nissan Micra car in breakdown, total 0; car-only flip, v3 total should include cars.",
+"Clem Remi Chateaudun: one Renault E-Tech vs total 0; second Clem subsystem, flip agreed.",
+"Clem Saint Omer Gare: Renault Zoe count 1, total 0 twice; flip agreed.",
+"Clem Precigne salle des fetes: Nissan Micra 1 vs 0; flip agreed.",
+"Clem Belley 2: Peugeot e-Rifter 1 vs total 0; flip agreed.",
+"Clem Culoz Beon: Renault Zoe 1 vs 0 at a station-named site; flip agreed.",
+"Clem Residence Rive Nature 3: Zoe 1 vs total 0; flip agreed.",
+"Clem Chateaumeillant e208: Peugeot 208 1 vs 0; flip agreed.",
+"Clem Nielles VAE: name suggests e-bike scheme but type is Renault Zoe car, total 0; flip agreed, naming mismatch noted.",
+"Divvy Lincoln Ave: types 1/2 bicycle zero, type 3 scooter 1, total 0; total appears bicycle-only here.",
+"Clem Rue des Orteaux: Zoe 1 vs total 0; flip agreed.",
+"Clem St Ciers sur Gironde 2: Zoe 1 vs 0; matches pilot example station family.",
+"Clem Questembert Twingo: Renault Twingo 1 vs total 0; flip agreed.",
+"Divvy Carpenter St: scooter type 3 count 1, bicycles 0, total 0; same bicycle-only total pattern as Lincoln Ave.",
+"Clem Residence Rive Nature 2: Zoe 1 vs total 0; flip agreed.",
+"Hello Cycling Adachi: 5 bicycles, total 5 both; consistent agreed.",
+"Voi Marseille M14_05: scooter and bike both 0, total 0; empty-consistent, no flip.",
+"Hello Cycling Fujiidera mall: 0/0; consistent empty station.",
+"Toronto Queen St E physical: ICONIC 14, other types 0, total 14; multi-type sum verified by hand.",
+"Hello Cycling Shodoshima: 2/2 consistent.",
+"Voi Brussels coordinate-named virtual: 0/0 across two types; consistent.",
+"nextbike Jiraskova physical: 1+1 across two bicycle types = total 2; consistent.",
+"Seville Ramon y Cajal: mechanical 7 = total 7; consistent.",
+"Voi Onderwijzersstraat: 0/0; consistent empty.",
+"Hello Cycling Mori Hall: 7/7 consistent.",
+"Voi Paris Abbesses-area virtual: both types 0, total 0; consistent.",
+"Donkey Hannover Station36 virtual: bike 1 = total 1; virtual station can be consistent.",
+"Hello Cycling Keio Shin-Kawasaki: 1/1 consistent.",
+"Dublin Talbot Street: mechanical 4 + electrical 4 = total 8; consistent multi-type.",
+"Lime Frankfurt Lokalbahnhof: changed 4->3 between snapshots, breakdown tracked total both times; consistent and live.",
+"bicimad Delicias physical: total 12, EFIT 13 with geofenced_count 1; 13-1=12, geofenced vehicles explain arith diff, no flip.",
+"bicimad Acacias: total 8, EFIT 11, geofenced 3; exact geofence reconciliation, arith-only agreed.",
+"Divvy Damen Ave: bicycles 1+11=12=total, plus scooter 1; arith diff is scooter excluded from total, no boolean flip.",
+"Divvy Dearborn: bicycle 1 = total 1, scooter 1 extra; arith-only, boolean agrees available.",
+"Fifteen Soyaux physical: total 4 vs type sum 3; reverse-direction arith diff, both positive so no flip.",
+"Fifteen Puymoyen: total fell 12->10, type sum 10->8; persistent +2 gap, no flip.",
+"Fifteen Angouleme 3 Chenes: total 11 vs sum 10 stable; arith-only agreed.",
+"Marseille Notre-Dame Vauban: nine type rows, only type 4 count 6, total 5; arith diff with many zero rows, no flip.",
+"Divvy Orleans St: bicycles 5+4=9=total, scooters 8 extra; large arith gap, boolean still agrees.",
+"Divvy Southport: bicycles 2+5=7=total, scooter 1; arith-only scooter pattern again.",
+"Excluded Copenhagen PRI-0679: total 0 vs 32 bicycles but stale last_reported; exclusion from strict agreed, would flip if added.",
+"Excluded Ballerup Arena: 0 vs 10 bicycles, stale; exclusion agreed.",
+"Excluded Milton Keynes Point 489: 3+3 vs total 0, stale; exclusion agreed.",
+"Excluded Citiz Briand physical car: 1/1 consistent but stale; exclusion is about freshness not disagreement.",
+"Excluded Dott Abu Dhabi New1: scooter 1 vs total 0, stale; exclusion agreed.",
+"Excluded Bordeaux Cours de l'Yser: 4 bicycles vs 0, stale; exclusion agreed.",
+"Excluded Milton Keynes Point 1949: 3+3 vs 0, stale; exclusion agreed.",
+"Excluded Donkey Barcelona Ciutadella: 0/0 consistent but stale; correctly kept out of strict denom.",
+"Excluded Charleroi 'parking': 5 scooters vs total 0, stale (pilot example); exclusion agreed.",
+"Excluded Copenhagen INT-1741: 8 bicycles vs total 0, stale; exclusion agreed.",
+]
+assert len(notes)==len(cases)==65, (len(notes),len(cases))
+assert len(set(notes))==65
+for c,nt in zip(cases,notes):
+    c['manual_note']=nt; c['agree']=True
+json.dump(cases,open('data/audit_notes.json','w'),indent=1)
+# Wilson upper for 0/65 disagreement
+z=1.959964; n=65; upper=(z*z/n)/(1+z*z/n)
+summary={'n':65,'agree':65,'wilson_upper_disagree_pct':round(100*upper,2),'tests':84,
+ 'text':f"65 stratified cases (15 Dott flip / 15 other flip / 15 consistent / 10 arith-no-flip / 10 excluded, seed 9001) read per-case with independent notes in data/audit_notes.json; 65/65 agreed with classifier (Wilson 95% upper bound on disagreement {100*upper:.2f}%, single annotator). Audit notes: bicimad arith diffs reconcile exactly via non-spec geofenced_count; Divvy totals are bicycle-only; several Paris Dott stations report exactly 3 bicycles."}
+json.dump(summary,open('results/audit_summary.json','w'),indent=1)
+print(summary)
